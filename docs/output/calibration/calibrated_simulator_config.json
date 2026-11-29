@@ -5,15 +5,15 @@
     "base_goals_std": 6.95302543126042,
     "dispersion_k": 14.433101914969484,
     "base_draw_rate": 0.05319148936170213,
-    "draw_elo_sensitivity": 0.0012438399852958107,
+    "draw_elo_sensitivity": 0.0012438399852957777,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.533912193716506,
-      "coef_linear": -0.0012438399852958107,
-      "coef_quadratic": -1.012985312269351e-05
+      "intercept": -2.5339121937165086,
+      "coef_linear": -0.0012438399852957777,
+      "coef_quadratic": -1.0129853122693575e-05
     },
-    "margin_elo_slope": 0.009641156062274957,
-    "margin_elo_intercept": 6.190264294838702,
+    "margin_elo_slope": 0.009641156062274963,
+    "margin_elo_intercept": 6.190264294838701,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
@@ -67,8 +67,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.004246974282398775,
-    "margin_elo_intercept": 5.009618996927997,
+    "margin_elo_slope": 0.004246974282398771,
+    "margin_elo_intercept": 5.009618996927998,
     "elo_adjustment_limit": 0.5,
     "base_score": 9.945512820512821,
     "sigma": 4.672983494194595,
@@ -91,15 +91,15 @@
     "base_goals_std": 2.2667505144450377,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10526315789473684,
-    "draw_elo_sensitivity": 0.010730864491743401,
+    "draw_elo_sensitivity": 0.010730864491743352,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5286039269729996,
-      "coef_linear": 0.010730864491743401,
-      "coef_quadratic": -4.035631152934609e-05
+      "intercept": -2.5286039269729956,
+      "coef_linear": 0.010730864491743352,
+      "coef_quadratic": -4.035631152934591e-05
     },
-    "margin_elo_slope": 0.001384252760035222,
-    "margin_elo_intercept": 2.9459886366388273,
+    "margin_elo_slope": 0.0013842527600352213,
+    "margin_elo_intercept": 2.9459886366388277,
     "elo_adjustment_limit": 1.0,
     "division_params": {
       "1": {
@@ -144,12 +144,12 @@
     "base_goals_std": 2.8017797673797884,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.09930715935334873,
-    "draw_elo_sensitivity": 0.0016258289941551726,
+    "draw_elo_sensitivity": 0.0016258289941551572,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -1.739867527534251,
-      "coef_linear": -0.0016258289941551726,
-      "coef_quadratic": -1.7638213626830065e-05
+      "intercept": -1.739867527534252,
+      "coef_linear": -0.0016258289941551572,
+      "coef_quadratic": -1.7638213626830177e-05
     },
     "margin_elo_slope": 0.005651840423543983,
     "margin_elo_intercept": 2.9531416240934716,
@@ -180,7 +180,7 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.001057563862710781,
+    "margin_elo_slope": 0.0010575638627107805,
     "margin_elo_intercept": 1.578384726976543,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
