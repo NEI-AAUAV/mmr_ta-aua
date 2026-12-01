@@ -169,8 +169,8 @@
   },
   "VOLEIBOL FEMININO": {
     "sport_type": "volei",
-    "base_goals": 1.1412429378531073,
-    "base_goals_std": 0.9158643429315916,
+    "base_goals": 1.1412742382271468,
+    "base_goals_std": 0.9158424271599305,
     "dispersion_k": 10.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0010575638627107805,
-    "margin_elo_intercept": 1.578384726976543,
+    "margin_elo_slope": 0.0009730006764996216,
+    "margin_elo_intercept": 1.5869616211854496,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -189,12 +189,12 @@
     "elo_divisor": 600,
     "division_params": {
       "1": {
-        "base_goals": 1.1146496815286624,
+        "base_goals": 1.1134969325153374,
         "dispersion_k": 10.0,
         "base_draw_rate": 0.0
       },
       "2": {
-        "base_goals": 1.1624365482233503,
+        "base_goals": 1.1641414141414141,
         "dispersion_k": 10.0,
         "base_draw_rate": 0.0
       }

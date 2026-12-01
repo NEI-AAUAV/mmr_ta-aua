@@ -1,124 +1,154 @@
 ﻿team,scenario_key,stage_game1,opponent_game1,p_win_game1,p_draw_game1,p_loss_game1,stage_game2,opponent_game2,p_win_game2,p_draw_game2,p_loss_game2,p_cenario,p_passa_cenario_cond
-Administração Pública,LM:Economia|LM:Eng. Física,LM,Economia,95.8406,0.0000,4.1594,LM,Eng. Física,97.0537,0.0000,2.9463,5.7700,93.0676
-Administração Pública,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,97.6190,0.0000,2.3810,LM,Eng. Física,96.4286,0.0000,3.5714,3.3600,94.0476
-Administração Pública,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.2400,100.0000
-Administração Pública,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0200,100.0000
-Administração Pública,LM:Economia|LM:Eng. Computacional,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0200,100.0000
-Administração Pública,LM:Economia|LM:Bioquímica,LM,Economia,100.0000,0.0000,0.0000,LM,Bioquímica,100.0000,0.0000,0.0000,0.0100,100.0000
-Bioquímica,LM:Economia|LM:Ciências Biomédicas,LM,Economia,33.3333,0.0000,66.6667,LM,Ciências Biomédicas,33.3333,0.0000,66.6667,0.0300,33.3333
-Bioquímica,LM:Eng. Civil|LM:Línguas e Relações Empresariais,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Línguas e Relações Empresariais,100.0000,0.0000,0.0000,0.0100,100.0000
-Bioquímica,LM:Economia|LM:Administração Pública,LM,Economia,100.0000,0.0000,0.0000,LM,Administração Pública,0.0000,0.0000,100.0000,0.0100,0.0000
+Administração Pública,LM:Economia|LM:Eng. Física,LM,Economia,96.1165,0.0000,3.8835,LM,Eng. Física,95.8738,0.0000,4.1262,4.1200,91.9903
+Administração Pública,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,95.9016,0.0000,4.0984,LM,Eng. Física,97.1311,0.0000,2.8689,2.4400,93.0328
+Administração Pública,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,92.8571,0.0000,7.1429,LM,Eng. Física,100.0000,0.0000,0.0000,0.1400,92.8571
+Administração Pública,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0700,100.0000
+Administração Pública,LM:Economia|LM:Eng. Computacional,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0300,100.0000
+Bioquímica,LM:Eng. Civil|LM:Eng. Biomédica,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Biomédica,50.0000,0.0000,50.0000,0.0200,50.0000
+Bioquímica,LM:Eng. Civil|LM:Línguas e Relações Empresariais,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Línguas e Relações Empresariais,50.0000,0.0000,50.0000,0.0200,50.0000
+Bioquímica,LM:Economia|LM:Contabilidade,LM,Economia,100.0000,0.0000,0.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0200,0.0000
+Bioquímica,LM:Eng. Civil|LM:Ciências do Mar,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0100,0.0000
+Bioquímica,LM:Economia|LM:Línguas e Relações Empresariais,LM,Economia,100.0000,0.0000,0.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0100,0.0000
 Bioquímica,LM:Economia|LM:Eng. Biomédica,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Biomédica,100.0000,0.0000,0.0000,0.0100,100.0000
-Bioquímica,LM:Economia|LM:Contabilidade,LM,Economia,100.0000,0.0000,0.0000,LM,Contabilidade,100.0000,0.0000,0.0000,0.0100,100.0000
-Bioquímica,LM:Eng. Civil|LM:Contabilidade,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0100,0.0000
-Ciências Biomédicas,LM:Economia|LM:Eng. Física,LM,Economia,78.5532,0.0000,21.4468,LM,Eng. Física,78.5023,0.0000,21.4977,19.6300,62.8120
-Ciências Biomédicas,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,81.2709,0.0000,18.7291,LM,Eng. Física,77.0903,0.0000,22.9097,11.9600,63.7124
-Ciências Biomédicas,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,88.4615,0.0000,11.5385,LM,Eng. Física,76.9231,0.0000,23.0769,0.5200,73.0769
-Ciências Biomédicas,LM:Economia|LM:Eng. Computacional,LM,Economia,62.5000,0.0000,37.5000,LM,Eng. Computacional,87.5000,0.0000,12.5000,0.2400,54.1667
-Ciências Biomédicas,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,85.7143,0.0000,14.2857,0.0700,85.7143
-Ciências Biomédicas,LM:Economia|LM:Bioquímica,LM,Economia,66.6667,0.0000,33.3333,LM,Bioquímica,66.6667,0.0000,33.3333,0.0300,33.3333
-Ciências do Mar,LM:Economia|LM:Eng. Física,LM,Economia,83.5616,0.0000,16.4384,LM,Eng. Física,84.9315,0.0000,15.0685,0.7300,72.6027
-Ciências do Mar,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,84.7826,0.0000,15.2174,LM,Eng. Física,84.7826,0.0000,15.2174,0.4600,73.9130
-Ciências do Mar,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,0.0000,0.0000,100.0000,LM,Eng. Computacional,0.0000,0.0000,100.0000,0.0100,0.0000
-Ciências do Mar,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,0.0000,0.0000,100.0000,0.0100,0.0000
-Contabilidade,LM:Economia|LM:Eng. Física,LM,Economia,78.1499,0.0000,21.8501,LM,Eng. Física,76.0766,0.0000,23.9234,6.2700,61.4035
-Contabilidade,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,81.3602,0.0000,18.6398,LM,Eng. Física,79.8489,0.0000,20.1511,3.9700,65.9950
-Contabilidade,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,96.6667,0.0000,3.3333,LM,Eng. Física,83.3333,0.0000,16.6667,0.3000,80.0000
-Contabilidade,LM:Economia|LM:Eng. Computacional,LM,Economia,62.5000,0.0000,37.5000,LM,Eng. Computacional,87.5000,0.0000,12.5000,0.0800,50.0000
-Contabilidade,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,66.6667,0.0000,33.3333,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0300,66.6667
-Contabilidade,LM:Economia|LM:Bioquímica,LM,Economia,100.0000,0.0000,0.0000,LM,Bioquímica,0.0000,0.0000,100.0000,0.0100,0.0000
-Contabilidade,LM:Eng. Civil|LM:Bioquímica,LM,Eng. Civil,0.0000,0.0000,100.0000,LM,Bioquímica,100.0000,0.0000,0.0000,0.0100,100.0000
-Contabilidade,LM:Gestão Comercial|LM:Eng. Computacional,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0100,100.0000
-Economia,LM:Eng. Física|LM:Eng. Biomédica,LM,Eng. Física,50.4523,0.0000,49.5477,LM,Eng. Biomédica,13.0151,0.0000,86.9849,19.9000,12.2613
-Economia,LM:Eng. Física|LM:Ciências Biomédicas,LM,Eng. Física,51.5028,0.0000,48.4972,LM,Ciências Biomédicas,21.4468,0.0000,78.5532,19.6300,19.0525
-Economia,LM:Eng. Física|LM:Línguas e Relações Empresariais,LM,Eng. Física,49.7854,0.0000,50.2146,LM,Línguas e Relações Empresariais,2.7182,0.0000,97.2818,6.9900,2.7182
-Economia,LM:Eng. Física|LM:Contabilidade,LM,Eng. Física,48.8038,0.0000,51.1962,LM,Contabilidade,21.8501,0.0000,78.1499,6.2700,18.9793
-Economia,LM:Eng. Física|LM:Administração Pública,LM,Eng. Física,52.5130,0.0000,47.4870,LM,Administração Pública,4.1594,0.0000,95.8406,5.7700,4.1594
-Economia,LM:Eng. Física|LM:Ciências do Mar,LM,Eng. Física,57.5342,0.0000,42.4658,LM,Ciências do Mar,16.4384,0.0000,83.5616,0.7300,16.4384
-Economia,LM:Eng. Computacional|LM:Ciências Biomédicas,LM,Eng. Computacional,75.0000,0.0000,25.0000,LM,Ciências Biomédicas,37.5000,0.0000,62.5000,0.2400,37.5000
-Economia,LM:Eng. Computacional|LM:Eng. Biomédica,LM,Eng. Computacional,60.0000,0.0000,40.0000,LM,Eng. Biomédica,10.0000,0.0000,90.0000,0.2000,10.0000
-Economia,LM:Eng. Física|LM:Física,LM,Eng. Física,62.5000,0.0000,37.5000,LM,Física,0.0000,0.0000,100.0000,0.1600,0.0000
-Economia,LM:Eng. Computacional|LM:Contabilidade,LM,Eng. Computacional,37.5000,0.0000,62.5000,LM,Contabilidade,37.5000,0.0000,62.5000,0.0800,37.5000
-Economia,LM:Eng. Computacional|LM:Línguas e Relações Empresariais,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0500,0.0000
-Economia,LM:Bioquímica|LM:Ciências Biomédicas,LM,Bioquímica,66.6667,0.0000,33.3333,LM,Ciências Biomédicas,33.3333,0.0000,66.6667,0.0300,33.3333
-Economia,LM:Eng. Computacional|LM:Administração Pública,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Administração Pública,0.0000,0.0000,100.0000,0.0200,0.0000
-Economia,LM:Bioquímica|LM:Administração Pública,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Administração Pública,0.0000,0.0000,100.0000,0.0100,0.0000
+Ciências Biomédicas,LM:Economia|LM:Eng. Física,LM,Economia,78.9625,0.0000,21.0375,LM,Eng. Física,78.0980,0.0000,21.9020,10.4100,63.0163
+Ciências Biomédicas,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,83.8473,0.0000,16.1527,LM,Eng. Física,77.6799,0.0000,22.3201,6.8100,65.7856
+Ciências Biomédicas,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,87.5000,0.0000,12.5000,LM,Eng. Física,80.0000,0.0000,20.0000,0.4000,70.0000
+Ciências Biomédicas,LM:Economia|LM:Eng. Computacional,LM,Economia,75.0000,0.0000,25.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.1200,75.0000
+Ciências Biomédicas,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,90.0000,0.0000,10.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.1000,90.0000
+Ciências Biomédicas,LM:Gestão Comercial|LM:Eng. Computacional,LM,Gestão Comercial,0.0000,0.0000,100.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0100,0.0000
+Ciências do Mar,LM:Economia|LM:Eng. Física,LM,Economia,83.4302,0.0000,16.5698,LM,Eng. Física,79.6512,0.0000,20.3488,3.4400,64.8256
+Ciências do Mar,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,85.9813,0.0000,14.0187,LM,Eng. Física,84.5794,0.0000,15.4206,2.1400,73.3645
+Ciências do Mar,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,88.8889,0.0000,11.1111,0.0900,88.8889
+Ciências do Mar,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,87.5000,0.0000,12.5000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0800,87.5000
+Ciências do Mar,LM:Economia|LM:Eng. Computacional,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Computacional,80.0000,0.0000,20.0000,0.0500,80.0000
+Ciências do Mar,LM:Eng. Civil|LM:Bioquímica,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Bioquímica,100.0000,0.0000,0.0000,0.0100,100.0000
+Ciências do Mar,LM:Gestão Comercial|LM:Eng. Computacional,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0100,100.0000
+Contabilidade,LM:Economia|LM:Eng. Física,LM,Economia,85.3731,0.0000,14.6269,LM,Eng. Física,85.6716,0.0000,14.3284,6.7000,74.4776
+Contabilidade,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,88.8078,0.0000,11.1922,LM,Eng. Física,87.1046,0.0000,12.8954,4.1100,77.8589
+Contabilidade,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,86.3636,0.0000,13.6364,LM,Eng. Física,86.3636,0.0000,13.6364,0.2200,77.2727
+Contabilidade,LM:Economia|LM:Eng. Computacional,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0600,100.0000
+Contabilidade,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0500,100.0000
+Contabilidade,LM:Economia|LM:Bioquímica,LM,Economia,100.0000,0.0000,0.0000,LM,Bioquímica,100.0000,0.0000,0.0000,0.0200,100.0000
+Economia,LM:Eng. Física|LM:Línguas e Relações Empresariais,LM,Eng. Física,50.4621,0.0000,49.5379,LM,Línguas e Relações Empresariais,11.3986,0.0000,88.6014,16.2300,11.1522
+Economia,LM:Eng. Física|LM:Eng. Biomédica,LM,Eng. Física,49.8810,0.0000,50.1190,LM,Eng. Biomédica,10.4679,0.0000,89.5321,12.6100,10.1507
+Economia,LM:Eng. Física|LM:Ciências Biomédicas,LM,Eng. Física,49.6638,0.0000,50.3362,LM,Ciências Biomédicas,21.0375,0.0000,78.9625,10.4100,18.9241
+Economia,LM:Eng. Física|LM:Contabilidade,LM,Eng. Física,50.5970,0.0000,49.4030,LM,Contabilidade,14.6269,0.0000,85.3731,6.7000,12.9851
+Economia,LM:Eng. Física|LM:Eng. e Gestão Industrial,LM,Eng. Física,50.0000,0.0000,50.0000,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,4.6000,0.0000
+Economia,LM:Eng. Física|LM:Administração Pública,LM,Eng. Física,50.4854,0.0000,49.5146,LM,Administração Pública,3.8835,0.0000,96.1165,4.1200,3.8835
+Economia,LM:Eng. Física|LM:Ciências do Mar,LM,Eng. Física,49.1279,0.0000,50.8721,LM,Ciências do Mar,16.5698,0.0000,83.4302,3.4400,17.1512
+Economia,LM:Eng. Física|LM:Física,LM,Eng. Física,46.9136,0.0000,53.0864,LM,Física,2.4691,0.0000,97.5309,0.8100,2.4691
+Economia,LM:Eng. Computacional|LM:Línguas e Relações Empresariais,LM,Eng. Computacional,77.7778,0.0000,22.2222,LM,Línguas e Relações Empresariais,5.5556,0.0000,94.4444,0.1800,5.5556
+Economia,LM:Eng. Computacional|LM:Eng. Biomédica,LM,Eng. Computacional,64.2857,0.0000,35.7143,LM,Eng. Biomédica,7.1429,0.0000,92.8571,0.1400,7.1429
+Economia,LM:Eng. Física|LM:Eng. Informática,LM,Eng. Física,58.3333,0.0000,41.6667,LM,Eng. Informática,0.0000,0.0000,100.0000,0.1200,0.0000
+Economia,LM:Eng. Computacional|LM:Ciências Biomédicas,LM,Eng. Computacional,66.6667,0.0000,33.3333,LM,Ciências Biomédicas,25.0000,0.0000,75.0000,0.1200,16.6667
+Economia,LM:Eng. Computacional|LM:Contabilidade,LM,Eng. Computacional,83.3333,0.0000,16.6667,LM,Contabilidade,0.0000,0.0000,100.0000,0.0600,0.0000
+Economia,LM:Eng. Computacional|LM:Ciências do Mar,LM,Eng. Computacional,80.0000,0.0000,20.0000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0500,20.0000
+Economia,LM:Eng. Computacional|LM:Administração Pública,LM,Eng. Computacional,66.6667,0.0000,33.3333,LM,Administração Pública,0.0000,0.0000,100.0000,0.0300,0.0000
+Economia,LM:Eng. Computacional|LM:Eng. e Gestão Industrial,LM,Eng. Computacional,66.6667,0.0000,33.3333,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.0300,0.0000
+Economia,LM:Bioquímica|LM:Contabilidade,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0200,0.0000
+Economia,LM:Bioquímica|LM:Línguas e Relações Empresariais,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0100,0.0000
 Economia,LM:Bioquímica|LM:Eng. Biomédica,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0100,0.0000
-Economia,LM:Gestão|LM:Eng. Biomédica,LM,Gestão,100.0000,0.0000,0.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0100,0.0000
-Economia,LM:Bioquímica|LM:Contabilidade,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0100,0.0000
-Eng. Biomédica,LM:Economia|LM:Eng. Física,LM,Economia,86.9849,0.0000,13.0151,LM,Eng. Física,86.9347,0.0000,13.0653,19.9000,75.5276
-Eng. Biomédica,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,91.8448,0.0000,8.1552,LM,Eng. Física,88.8361,0.0000,11.1639,12.6300,81.9477
-Eng. Biomédica,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,93.4783,0.0000,6.5217,LM,Eng. Física,88.0435,0.0000,11.9565,0.9200,82.6087
-Eng. Biomédica,LM:Economia|LM:Eng. Computacional,LM,Economia,90.0000,0.0000,10.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.2000,90.0000
-Eng. Biomédica,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.1400,100.0000
-Eng. Biomédica,LM:Gestão Comercial|LM:Eng. Computacional,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0200,100.0000
+Eng. Biomédica,LM:Economia|LM:Eng. Física,LM,Economia,89.5321,0.0000,10.4679,LM,Eng. Física,89.8493,0.0000,10.1507,12.6100,80.5710
+Eng. Biomédica,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,91.0995,0.0000,8.9005,LM,Eng. Física,89.6597,0.0000,10.3403,7.6400,81.5445
+Eng. Biomédica,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,91.8367,0.0000,8.1633,LM,Eng. Física,89.7959,0.0000,10.2041,0.4900,81.6327
+Eng. Biomédica,LM:Economia|LM:Eng. Computacional,LM,Economia,92.8571,0.0000,7.1429,LM,Eng. Computacional,85.7143,0.0000,14.2857,0.1400,78.5714
+Eng. Biomédica,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,90.9091,0.0000,9.0909,0.1100,90.9091
+Eng. Biomédica,LM:Eng. Civil|LM:Bioquímica,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Bioquímica,50.0000,0.0000,50.0000,0.0200,50.0000
 Eng. Biomédica,LM:Economia|LM:Bioquímica,LM,Economia,100.0000,0.0000,0.0000,LM,Bioquímica,0.0000,0.0000,100.0000,0.0100,0.0000
-Eng. Biomédica,LM:Economia|LM:Gestão,LM,Economia,100.0000,0.0000,0.0000,LM,Gestão,100.0000,0.0000,0.0000,0.0100,100.0000
-Eng. Civil,LM:Eng. Física|LM:Eng. Biomédica,LM,Eng. Física,46.7142,0.0000,53.2858,LM,Eng. Biomédica,8.1552,0.0000,91.8448,12.6300,7.9968
-Eng. Civil,LM:Eng. Física|LM:Ciências Biomédicas,LM,Eng. Física,46.4047,0.0000,53.5953,LM,Ciências Biomédicas,18.7291,0.0000,81.2709,11.9600,16.3043
-Eng. Civil,LM:Eng. Física|LM:Línguas e Relações Empresariais,LM,Eng. Física,46.2343,0.0000,53.7657,LM,Línguas e Relações Empresariais,0.4184,0.0000,99.5816,4.7800,0.4184
-Eng. Civil,LM:Eng. Física|LM:Contabilidade,LM,Eng. Física,47.3552,0.0000,52.6448,LM,Contabilidade,18.6398,0.0000,81.3602,3.9700,17.6322
-Eng. Civil,LM:Eng. Física|LM:Administração Pública,LM,Eng. Física,45.5357,0.0000,54.4643,LM,Administração Pública,2.3810,0.0000,97.6190,3.3600,2.3810
-Eng. Civil,LM:Eng. Física|LM:Ciências do Mar,LM,Eng. Física,45.6522,0.0000,54.3478,LM,Ciências do Mar,15.2174,0.0000,84.7826,0.4600,15.2174
-Eng. Civil,LM:Eng. Computacional|LM:Eng. Biomédica,LM,Eng. Computacional,50.0000,0.0000,50.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.1400,0.0000
-Eng. Civil,LM:Eng. Computacional|LM:Ciências Biomédicas,LM,Eng. Computacional,42.8571,0.0000,57.1429,LM,Ciências Biomédicas,0.0000,0.0000,100.0000,0.0700,0.0000
-Eng. Civil,LM:Eng. Física|LM:Física,LM,Eng. Física,33.3333,0.0000,66.6667,LM,Física,0.0000,0.0000,100.0000,0.0600,0.0000
-Eng. Civil,LM:Eng. Computacional|LM:Línguas e Relações Empresariais,LM,Eng. Computacional,50.0000,0.0000,50.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0400,0.0000
-Eng. Civil,LM:Eng. Computacional|LM:Contabilidade,LM,Eng. Computacional,33.3333,0.0000,66.6667,LM,Contabilidade,33.3333,0.0000,66.6667,0.0300,33.3333
-Eng. Civil,LM:Eng. Computacional|LM:Administração Pública,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Administração Pública,0.0000,0.0000,100.0000,0.0200,0.0000
-Eng. Civil,LM:Bioquímica|LM:Línguas e Relações Empresariais,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0100,0.0000
-Eng. Civil,LM:Eng. Computacional|LM:Ciências do Mar,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Ciências do Mar,100.0000,0.0000,0.0000,0.0100,100.0000
-Eng. Civil,LM:Bioquímica|LM:Contabilidade,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Contabilidade,100.0000,0.0000,0.0000,0.0100,0.0000
-Eng. Computacional,LM:Economia|LM:Ciências Biomédicas,LM,Economia,25.0000,0.0000,75.0000,LM,Ciências Biomédicas,12.5000,0.0000,87.5000,0.2400,8.3333
-Eng. Computacional,LM:Economia|LM:Eng. Biomédica,LM,Economia,40.0000,0.0000,60.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.2000,0.0000
-Eng. Computacional,LM:Eng. Civil|LM:Eng. Biomédica,LM,Eng. Civil,50.0000,0.0000,50.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.1400,0.0000
-Eng. Computacional,LM:Economia|LM:Contabilidade,LM,Economia,62.5000,0.0000,37.5000,LM,Contabilidade,12.5000,0.0000,87.5000,0.0800,12.5000
-Eng. Computacional,LM:Eng. Civil|LM:Ciências Biomédicas,LM,Eng. Civil,57.1429,0.0000,42.8571,LM,Ciências Biomédicas,14.2857,0.0000,85.7143,0.0700,14.2857
-Eng. Computacional,LM:Economia|LM:Línguas e Relações Empresariais,LM,Economia,0.0000,0.0000,100.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0500,0.0000
-Eng. Computacional,LM:Eng. Civil|LM:Línguas e Relações Empresariais,LM,Eng. Civil,50.0000,0.0000,50.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0400,0.0000
-Eng. Computacional,LM:Eng. Civil|LM:Contabilidade,LM,Eng. Civil,66.6667,0.0000,33.3333,LM,Contabilidade,0.0000,0.0000,100.0000,0.0300,0.0000
-Eng. Computacional,LM:Eng. Civil|LM:Administração Pública,LM,Eng. Civil,0.0000,0.0000,100.0000,LM,Administração Pública,0.0000,0.0000,100.0000,0.0200,0.0000
-Eng. Computacional,LM:Economia|LM:Administração Pública,LM,Economia,0.0000,0.0000,100.0000,LM,Administração Pública,0.0000,0.0000,100.0000,0.0200,0.0000
-Eng. Computacional,LM:Gestão Comercial|LM:Eng. Biomédica,LM,Gestão Comercial,50.0000,0.0000,50.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0200,0.0000
-Eng. Computacional,LM:Eng. Civil|LM:Ciências do Mar,LM,Eng. Civil,0.0000,0.0000,100.0000,LM,Ciências do Mar,100.0000,0.0000,0.0000,0.0100,0.0000
-Eng. Computacional,LM:Gestão Comercial|LM:Línguas e Relações Empresariais,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0100,0.0000
-Eng. Computacional,LM:Gestão Comercial|LM:Contabilidade,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0100,0.0000
-Eng. Física,LM:Economia|LM:Eng. Biomédica,LM,Economia,49.5477,0.0000,50.4523,LM,Eng. Biomédica,13.0653,0.0000,86.9347,19.9000,12.2111
-Eng. Física,LM:Economia|LM:Ciências Biomédicas,LM,Economia,48.4972,0.0000,51.5028,LM,Ciências Biomédicas,21.4977,0.0000,78.5023,19.6300,18.1355
-Eng. Física,LM:Eng. Civil|LM:Eng. Biomédica,LM,Eng. Civil,53.2858,0.0000,46.7142,LM,Eng. Biomédica,11.1639,0.0000,88.8361,12.6300,10.0554
-Eng. Física,LM:Eng. Civil|LM:Ciências Biomédicas,LM,Eng. Civil,53.5953,0.0000,46.4047,LM,Ciências Biomédicas,22.9097,0.0000,77.0903,11.9600,19.9833
-Eng. Física,LM:Economia|LM:Línguas e Relações Empresariais,LM,Economia,50.2146,0.0000,49.7854,LM,Línguas e Relações Empresariais,2.0029,0.0000,97.9971,6.9900,2.0029
-Eng. Física,LM:Economia|LM:Contabilidade,LM,Economia,51.1962,0.0000,48.8038,LM,Contabilidade,23.9234,0.0000,76.0766,6.2700,19.6172
-Eng. Física,LM:Economia|LM:Administração Pública,LM,Economia,47.4870,0.0000,52.5130,LM,Administração Pública,2.9463,0.0000,97.0537,5.7700,2.7730
-Eng. Física,LM:Eng. Civil|LM:Línguas e Relações Empresariais,LM,Eng. Civil,53.7657,0.0000,46.2343,LM,Línguas e Relações Empresariais,1.0460,0.0000,98.9540,4.7800,1.0460
-Eng. Física,LM:Eng. Civil|LM:Contabilidade,LM,Eng. Civil,52.6448,0.0000,47.3552,LM,Contabilidade,20.1511,0.0000,79.8489,3.9700,16.3728
-Eng. Física,LM:Eng. Civil|LM:Administração Pública,LM,Eng. Civil,54.4643,0.0000,45.5357,LM,Administração Pública,3.5714,0.0000,96.4286,3.3600,3.5714
-Eng. Física,LM:Gestão Comercial|LM:Eng. Biomédica,LM,Gestão Comercial,60.8696,0.0000,39.1304,LM,Eng. Biomédica,11.9565,0.0000,88.0435,0.9200,10.8696
-Eng. Física,LM:Economia|LM:Ciências do Mar,LM,Economia,42.4658,0.0000,57.5342,LM,Ciências do Mar,15.0685,0.0000,84.9315,0.7300,10.9589
-Eng. Física,LM:Gestão Comercial|LM:Ciências Biomédicas,LM,Gestão Comercial,63.4615,0.0000,36.5385,LM,Ciências Biomédicas,23.0769,0.0000,76.9231,0.5200,19.2308
-Eng. Física,LM:Eng. Civil|LM:Ciências do Mar,LM,Eng. Civil,54.3478,0.0000,45.6522,LM,Ciências do Mar,15.2174,0.0000,84.7826,0.4600,10.8696
-Eng. Física,LM:Gestão Comercial|LM:Línguas e Relações Empresariais,LM,Gestão Comercial,74.1935,0.0000,25.8065,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.3100,0.0000
-Eng. Física,LM:Gestão Comercial|LM:Contabilidade,LM,Gestão Comercial,73.3333,0.0000,26.6667,LM,Contabilidade,16.6667,0.0000,83.3333,0.3000,16.6667
-Eng. Física,LM:Gestão Comercial|LM:Administração Pública,LM,Gestão Comercial,70.8333,0.0000,29.1667,LM,Administração Pública,0.0000,0.0000,100.0000,0.2400,0.0000
-Eng. Física,LM:Economia|LM:Física,LM,Economia,37.5000,0.0000,62.5000,LM,Física,6.2500,0.0000,93.7500,0.1600,6.2500
-Eng. Física,LM:Eng. Civil|LM:Física,LM,Eng. Civil,66.6667,0.0000,33.3333,LM,Física,0.0000,0.0000,100.0000,0.0600,0.0000
-Eng. Física,LM:Gestão Comercial|LM:Ciências do Mar,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Ciências do Mar,100.0000,0.0000,0.0000,0.0100,100.0000
-Física,LM:Economia|LM:Eng. Física,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Física,93.7500,0.0000,6.2500,0.1600,93.7500
-Física,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.0600,100.0000
-Gestão,LM:Economia|LM:Eng. Biomédica,LM,Economia,0.0000,0.0000,100.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0100,0.0000
-Gestão Comercial,LM:Eng. Física|LM:Eng. Biomédica,LM,Eng. Física,39.1304,0.0000,60.8696,LM,Eng. Biomédica,6.5217,0.0000,93.4783,0.9200,6.5217
-Gestão Comercial,LM:Eng. Física|LM:Ciências Biomédicas,LM,Eng. Física,36.5385,0.0000,63.4615,LM,Ciências Biomédicas,11.5385,0.0000,88.4615,0.5200,7.6923
-Gestão Comercial,LM:Eng. Física|LM:Línguas e Relações Empresariais,LM,Eng. Física,25.8065,0.0000,74.1935,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.3100,0.0000
-Gestão Comercial,LM:Eng. Física|LM:Contabilidade,LM,Eng. Física,26.6667,0.0000,73.3333,LM,Contabilidade,3.3333,0.0000,96.6667,0.3000,3.3333
-Gestão Comercial,LM:Eng. Física|LM:Administração Pública,LM,Eng. Física,29.1667,0.0000,70.8333,LM,Administração Pública,0.0000,0.0000,100.0000,0.2400,0.0000
-Gestão Comercial,LM:Eng. Computacional|LM:Eng. Biomédica,LM,Eng. Computacional,50.0000,0.0000,50.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0200,0.0000
-Gestão Comercial,LM:Eng. Física|LM:Ciências do Mar,LM,Eng. Física,0.0000,0.0000,100.0000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0100,0.0000
-Gestão Comercial,LM:Eng. Computacional|LM:Línguas e Relações Empresariais,LM,Eng. Computacional,0.0000,0.0000,100.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0100,0.0000
-Gestão Comercial,LM:Eng. Computacional|LM:Contabilidade,LM,Eng. Computacional,0.0000,0.0000,100.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0100,0.0000
-Línguas e Relações Empresariais,LM:Economia|LM:Eng. Física,LM,Economia,97.2818,0.0000,2.7182,LM,Eng. Física,97.9971,0.0000,2.0029,6.9900,95.2790
-Línguas e Relações Empresariais,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,99.5816,0.0000,0.4184,LM,Eng. Física,98.9540,0.0000,1.0460,4.7800,98.5356
-Línguas e Relações Empresariais,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.3100,100.0000
-Línguas e Relações Empresariais,LM:Economia|LM:Eng. Computacional,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0500,100.0000
-Línguas e Relações Empresariais,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0400,100.0000
-Línguas e Relações Empresariais,LM:Eng. Civil|LM:Bioquímica,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Bioquímica,0.0000,0.0000,100.0000,0.0100,0.0000
-Línguas e Relações Empresariais,LM:Gestão Comercial|LM:Eng. Computacional,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0100,100.0000
+Eng. Biomédica,LM:Gestão Comercial|LM:Eng. Computacional,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0100,100.0000
+Eng. Civil,LM:Eng. Física|LM:Línguas e Relações Empresariais,LM,Eng. Física,47.9452,0.0000,52.0548,LM,Línguas e Relações Empresariais,7.1233,0.0000,92.8767,10.9500,7.0320
+Eng. Civil,LM:Eng. Física|LM:Eng. Biomédica,LM,Eng. Física,46.7277,0.0000,53.2723,LM,Eng. Biomédica,8.9005,0.0000,91.0995,7.6400,8.7696
+Eng. Civil,LM:Eng. Física|LM:Ciências Biomédicas,LM,Eng. Física,45.6681,0.0000,54.3319,LM,Ciências Biomédicas,16.1527,0.0000,83.8473,6.8100,14.8311
+Eng. Civil,LM:Eng. Física|LM:Contabilidade,LM,Eng. Física,48.6618,0.0000,51.3382,LM,Contabilidade,11.1922,0.0000,88.8078,4.1100,10.4623
+Eng. Civil,LM:Eng. Física|LM:Eng. e Gestão Industrial,LM,Eng. Física,45.9854,0.0000,54.0146,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,2.7400,0.0000
+Eng. Civil,LM:Eng. Física|LM:Administração Pública,LM,Eng. Física,44.6721,0.0000,55.3279,LM,Administração Pública,4.0984,0.0000,95.9016,2.4400,4.0984
+Eng. Civil,LM:Eng. Física|LM:Ciências do Mar,LM,Eng. Física,50.0000,0.0000,50.0000,LM,Ciências do Mar,14.0187,0.0000,85.9813,2.1400,12.6168
+Eng. Civil,LM:Eng. Física|LM:Física,LM,Eng. Física,47.0588,0.0000,52.9412,LM,Física,0.0000,0.0000,100.0000,0.5100,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Línguas e Relações Empresariais,LM,Eng. Computacional,46.1538,0.0000,53.8462,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.1300,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Eng. Biomédica,LM,Eng. Computacional,72.7273,0.0000,27.2727,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.1100,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Ciências Biomédicas,LM,Eng. Computacional,70.0000,0.0000,30.0000,LM,Ciências Biomédicas,10.0000,0.0000,90.0000,0.1000,10.0000
+Eng. Civil,LM:Eng. Computacional|LM:Ciências do Mar,LM,Eng. Computacional,62.5000,0.0000,37.5000,LM,Ciências do Mar,12.5000,0.0000,87.5000,0.0800,12.5000
+Eng. Civil,LM:Eng. Física|LM:Eng. Informática,LM,Eng. Física,62.5000,0.0000,37.5000,LM,Eng. Informática,0.0000,0.0000,100.0000,0.0800,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Administração Pública,LM,Eng. Computacional,42.8571,0.0000,57.1429,LM,Administração Pública,0.0000,0.0000,100.0000,0.0700,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Contabilidade,LM,Eng. Computacional,60.0000,0.0000,40.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0500,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Eng. e Gestão Industrial,LM,Eng. Computacional,0.0000,0.0000,100.0000,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.0300,0.0000
+Eng. Civil,LM:Bioquímica|LM:Eng. Biomédica,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0200,0.0000
+Eng. Civil,LM:Bioquímica|LM:Línguas e Relações Empresariais,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.0200,0.0000
+Eng. Civil,LM:Bioquímica|LM:Ciências do Mar,LM,Bioquímica,0.0000,0.0000,100.0000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Civil,LM:Eng. Computacional|LM:Física,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Física,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Computacional,LM:Economia|LM:Línguas e Relações Empresariais,LM,Economia,22.2222,0.0000,77.7778,LM,Línguas e Relações Empresariais,0.0000,0.0000,100.0000,0.1800,0.0000
+Eng. Computacional,LM:Economia|LM:Eng. Biomédica,LM,Economia,35.7143,0.0000,64.2857,LM,Eng. Biomédica,14.2857,0.0000,85.7143,0.1400,14.2857
+Eng. Computacional,LM:Eng. Civil|LM:Línguas e Relações Empresariais,LM,Eng. Civil,53.8462,0.0000,46.1538,LM,Línguas e Relações Empresariais,15.3846,0.0000,84.6154,0.1300,15.3846
+Eng. Computacional,LM:Economia|LM:Ciências Biomédicas,LM,Economia,33.3333,0.0000,66.6667,LM,Ciências Biomédicas,0.0000,0.0000,100.0000,0.1200,8.3333
+Eng. Computacional,LM:Eng. Civil|LM:Eng. Biomédica,LM,Eng. Civil,27.2727,0.0000,72.7273,LM,Eng. Biomédica,9.0909,0.0000,90.9091,0.1100,9.0909
+Eng. Computacional,LM:Eng. Civil|LM:Ciências Biomédicas,LM,Eng. Civil,30.0000,0.0000,70.0000,LM,Ciências Biomédicas,0.0000,0.0000,100.0000,0.1000,0.0000
+Eng. Computacional,LM:Eng. Civil|LM:Ciências do Mar,LM,Eng. Civil,37.5000,0.0000,62.5000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0800,0.0000
+Eng. Computacional,LM:Eng. Civil|LM:Administração Pública,LM,Eng. Civil,57.1429,0.0000,42.8571,LM,Administração Pública,0.0000,0.0000,100.0000,0.0700,0.0000
+Eng. Computacional,LM:Economia|LM:Contabilidade,LM,Economia,16.6667,0.0000,83.3333,LM,Contabilidade,0.0000,0.0000,100.0000,0.0600,0.0000
+Eng. Computacional,LM:Economia|LM:Ciências do Mar,LM,Economia,20.0000,0.0000,80.0000,LM,Ciências do Mar,20.0000,0.0000,80.0000,0.0500,0.0000
+Eng. Computacional,LM:Eng. Civil|LM:Contabilidade,LM,Eng. Civil,40.0000,0.0000,60.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0500,0.0000
+Eng. Computacional,LM:Economia|LM:Administração Pública,LM,Economia,33.3333,0.0000,66.6667,LM,Administração Pública,0.0000,0.0000,100.0000,0.0300,0.0000
+Eng. Computacional,LM:Eng. Civil|LM:Eng. e Gestão Industrial,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.0300,0.0000
+Eng. Computacional,LM:Economia|LM:Eng. e Gestão Industrial,LM,Economia,33.3333,0.0000,66.6667,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.0300,0.0000
+Eng. Computacional,LM:Gestão Comercial|LM:Ciências Biomédicas,LM,Gestão Comercial,0.0000,0.0000,100.0000,LM,Ciências Biomédicas,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Computacional,LM:Gestão Comercial|LM:Ciências do Mar,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Computacional,LM:Eng. Civil|LM:Física,LM,Eng. Civil,0.0000,0.0000,100.0000,LM,Física,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Computacional,LM:Gestão Comercial|LM:Eng. Biomédica,LM,Gestão Comercial,0.0000,0.0000,100.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Física,LM:Economia|LM:Línguas e Relações Empresariais,LM,Economia,49.5379,0.0000,50.4621,LM,Línguas e Relações Empresariais,10.8441,0.0000,89.1559,16.2300,9.3654
+Eng. Física,LM:Economia|LM:Eng. Biomédica,LM,Economia,50.1190,0.0000,49.8810,LM,Eng. Biomédica,10.1507,0.0000,89.8493,12.6100,9.2784
+Eng. Física,LM:Eng. Civil|LM:Línguas e Relações Empresariais,LM,Eng. Civil,52.0548,0.0000,47.9452,LM,Línguas e Relações Empresariais,10.3196,0.0000,89.6804,10.9500,9.5890
+Eng. Física,LM:Economia|LM:Ciências Biomédicas,LM,Economia,50.3362,0.0000,49.6638,LM,Ciências Biomédicas,21.9020,0.0000,78.0980,10.4100,18.0596
+Eng. Física,LM:Eng. Civil|LM:Eng. Biomédica,LM,Eng. Civil,53.2723,0.0000,46.7277,LM,Eng. Biomédica,10.3403,0.0000,89.6597,7.6400,9.6859
+Eng. Física,LM:Eng. Civil|LM:Ciências Biomédicas,LM,Eng. Civil,54.3319,0.0000,45.6681,LM,Ciências Biomédicas,22.3201,0.0000,77.6799,6.8100,19.3833
+Eng. Física,LM:Economia|LM:Contabilidade,LM,Economia,49.4030,0.0000,50.5970,LM,Contabilidade,14.3284,0.0000,85.6716,6.7000,12.5373
+Eng. Física,LM:Economia|LM:Eng. e Gestão Industrial,LM,Economia,50.0000,0.0000,50.0000,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,4.6000,0.0000
+Eng. Física,LM:Economia|LM:Administração Pública,LM,Economia,49.5146,0.0000,50.4854,LM,Administração Pública,4.1262,0.0000,95.8738,4.1200,4.1262
+Eng. Física,LM:Eng. Civil|LM:Contabilidade,LM,Eng. Civil,51.3382,0.0000,48.6618,LM,Contabilidade,12.8954,0.0000,87.1046,4.1100,11.6788
+Eng. Física,LM:Economia|LM:Ciências do Mar,LM,Economia,50.8721,0.0000,49.1279,LM,Ciências do Mar,20.3488,0.0000,79.6512,3.4400,18.0233
+Eng. Física,LM:Eng. Civil|LM:Eng. e Gestão Industrial,LM,Eng. Civil,54.0146,0.0000,45.9854,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,2.7400,0.0000
+Eng. Física,LM:Eng. Civil|LM:Administração Pública,LM,Eng. Civil,55.3279,0.0000,44.6721,LM,Administração Pública,2.8689,0.0000,97.1311,2.4400,2.8689
+Eng. Física,LM:Eng. Civil|LM:Ciências do Mar,LM,Eng. Civil,50.0000,0.0000,50.0000,LM,Ciências do Mar,15.4206,0.0000,84.5794,2.1400,14.0187
+Eng. Física,LM:Economia|LM:Física,LM,Economia,53.0864,0.0000,46.9136,LM,Física,4.9383,0.0000,95.0617,0.8100,4.9383
+Eng. Física,LM:Gestão Comercial|LM:Línguas e Relações Empresariais,LM,Gestão Comercial,64.2857,0.0000,35.7143,LM,Línguas e Relações Empresariais,4.2857,0.0000,95.7143,0.7000,4.2857
+Eng. Física,LM:Eng. Civil|LM:Física,LM,Eng. Civil,52.9412,0.0000,47.0588,LM,Física,1.9608,0.0000,98.0392,0.5100,1.9608
+Eng. Física,LM:Gestão Comercial|LM:Eng. Biomédica,LM,Gestão Comercial,48.9796,0.0000,51.0204,LM,Eng. Biomédica,10.2041,0.0000,89.7959,0.4900,10.2041
+Eng. Física,LM:Gestão Comercial|LM:Ciências Biomédicas,LM,Gestão Comercial,65.0000,0.0000,35.0000,LM,Ciências Biomédicas,20.0000,0.0000,80.0000,0.4000,20.0000
+Eng. Física,LM:Gestão Comercial|LM:Contabilidade,LM,Gestão Comercial,63.6364,0.0000,36.3636,LM,Contabilidade,13.6364,0.0000,86.3636,0.2200,13.6364
+Eng. Física,LM:Gestão Comercial|LM:Eng. e Gestão Industrial,LM,Gestão Comercial,60.0000,0.0000,40.0000,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.1500,0.0000
+Eng. Física,LM:Gestão Comercial|LM:Administração Pública,LM,Gestão Comercial,64.2857,0.0000,35.7143,LM,Administração Pública,0.0000,0.0000,100.0000,0.1400,0.0000
+Eng. Física,LM:Economia|LM:Eng. Informática,LM,Economia,41.6667,0.0000,58.3333,LM,Eng. Informática,0.0000,0.0000,100.0000,0.1200,0.0000
+Eng. Física,LM:Gestão Comercial|LM:Ciências do Mar,LM,Gestão Comercial,77.7778,0.0000,22.2222,LM,Ciências do Mar,11.1111,0.0000,88.8889,0.0900,11.1111
+Eng. Física,LM:Eng. Civil|LM:Eng. Informática,LM,Eng. Civil,37.5000,0.0000,62.5000,LM,Eng. Informática,0.0000,0.0000,100.0000,0.0800,0.0000
+Eng. Física,LM:Gestão Comercial|LM:Física,LM,Gestão Comercial,66.6667,0.0000,33.3333,LM,Física,0.0000,0.0000,100.0000,0.0300,0.0000
+Eng. Física,LM:Gestão Comercial|LM:Eng. Informática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Informática,0.0000,0.0000,100.0000,0.0100,0.0000
+Eng. Informática,LM:Economia|LM:Eng. Física,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.1200,100.0000
+Eng. Informática,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.0800,100.0000
+Eng. Informática,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.0100,100.0000
+Eng. e Gestão Industrial,LM:Economia|LM:Eng. Física,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,4.6000,100.0000
+Eng. e Gestão Industrial,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,2.7400,100.0000
+Eng. e Gestão Industrial,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.1500,100.0000
+Eng. e Gestão Industrial,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0300,100.0000
+Eng. e Gestão Industrial,LM:Economia|LM:Eng. Computacional,LM,Economia,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0300,100.0000
+Física,LM:Economia|LM:Eng. Física,LM,Economia,97.5309,0.0000,2.4691,LM,Eng. Física,95.0617,0.0000,4.9383,0.8100,92.5926
+Física,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Física,98.0392,0.0000,1.9608,0.5100,98.0392
+Física,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Física,100.0000,0.0000,0.0000,0.0300,100.0000
+Física,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.0100,100.0000
+Gestão Comercial,LM:Eng. Física|LM:Línguas e Relações Empresariais,LM,Eng. Física,35.7143,0.0000,64.2857,LM,Línguas e Relações Empresariais,2.8571,0.0000,97.1429,0.7000,2.8571
+Gestão Comercial,LM:Eng. Física|LM:Eng. Biomédica,LM,Eng. Física,51.0204,0.0000,48.9796,LM,Eng. Biomédica,8.1633,0.0000,91.8367,0.4900,8.1633
+Gestão Comercial,LM:Eng. Física|LM:Ciências Biomédicas,LM,Eng. Física,35.0000,0.0000,65.0000,LM,Ciências Biomédicas,12.5000,0.0000,87.5000,0.4000,10.0000
+Gestão Comercial,LM:Eng. Física|LM:Contabilidade,LM,Eng. Física,36.3636,0.0000,63.6364,LM,Contabilidade,13.6364,0.0000,86.3636,0.2200,9.0909
+Gestão Comercial,LM:Eng. Física|LM:Eng. e Gestão Industrial,LM,Eng. Física,40.0000,0.0000,60.0000,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.1500,0.0000
+Gestão Comercial,LM:Eng. Física|LM:Administração Pública,LM,Eng. Física,35.7143,0.0000,64.2857,LM,Administração Pública,7.1429,0.0000,92.8571,0.1400,7.1429
+Gestão Comercial,LM:Eng. Física|LM:Ciências do Mar,LM,Eng. Física,22.2222,0.0000,77.7778,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0900,0.0000
+Gestão Comercial,LM:Eng. Física|LM:Física,LM,Eng. Física,33.3333,0.0000,66.6667,LM,Física,0.0000,0.0000,100.0000,0.0300,0.0000
+Gestão Comercial,LM:Eng. Computacional|LM:Ciências Biomédicas,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Ciências Biomédicas,100.0000,0.0000,0.0000,0.0100,100.0000
+Gestão Comercial,LM:Eng. Computacional|LM:Ciências do Mar,LM,Eng. Computacional,0.0000,0.0000,100.0000,LM,Ciências do Mar,0.0000,0.0000,100.0000,0.0100,0.0000
+Gestão Comercial,LM:Eng. Física|LM:Eng. Informática,LM,Eng. Física,0.0000,0.0000,100.0000,LM,Eng. Informática,0.0000,0.0000,100.0000,0.0100,0.0000
+Gestão Comercial,LM:Eng. Computacional|LM:Eng. Biomédica,LM,Eng. Computacional,100.0000,0.0000,0.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0100,0.0000
+Línguas e Relações Empresariais,LM:Economia|LM:Eng. Física,LM,Economia,88.6014,0.0000,11.3986,LM,Eng. Física,89.1559,0.0000,10.8441,16.2300,79.4824
+Línguas e Relações Empresariais,LM:Eng. Civil|LM:Eng. Física,LM,Eng. Civil,92.8767,0.0000,7.1233,LM,Eng. Física,89.6804,0.0000,10.3196,10.9500,83.3790
+Línguas e Relações Empresariais,LM:Gestão Comercial|LM:Eng. Física,LM,Gestão Comercial,97.1429,0.0000,2.8571,LM,Eng. Física,95.7143,0.0000,4.2857,0.7000,92.8571
+Línguas e Relações Empresariais,LM:Economia|LM:Eng. Computacional,LM,Economia,94.4444,0.0000,5.5556,LM,Eng. Computacional,100.0000,0.0000,0.0000,0.1800,94.4444
+Línguas e Relações Empresariais,LM:Eng. Civil|LM:Eng. Computacional,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Eng. Computacional,84.6154,0.0000,15.3846,0.1300,84.6154
+Línguas e Relações Empresariais,LM:Eng. Civil|LM:Bioquímica,LM,Eng. Civil,100.0000,0.0000,0.0000,LM,Bioquímica,50.0000,0.0000,50.0000,0.0200,50.0000
+Línguas e Relações Empresariais,LM:Economia|LM:Bioquímica,LM,Economia,100.0000,0.0000,0.0000,LM,Bioquímica,100.0000,0.0000,0.0000,0.0100,100.0000
