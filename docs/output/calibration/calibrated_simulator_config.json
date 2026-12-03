@@ -1,19 +1,19 @@
 {
   "ANDEBOL MISTO": {
     "sport_type": "andebol",
-    "base_goals": 20.166666666666668,
-    "base_goals_std": 6.95302543126042,
-    "dispersion_k": 14.433101914969484,
-    "base_draw_rate": 0.05319148936170213,
-    "draw_elo_sensitivity": 0.0012438399852958107,
+    "base_goals": 20.133802816901408,
+    "base_goals_std": 6.942651270612991,
+    "dispersion_k": 14.443144530732324,
+    "base_draw_rate": 0.0528169014084507,
+    "draw_elo_sensitivity": 0.0017243071217885259,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.533912193716506,
-      "coef_linear": -0.0012438399852958107,
-      "coef_quadratic": -1.012985312269351e-05
+      "intercept": -2.5296657955337363,
+      "coef_linear": -0.0017243071217885259,
+      "coef_quadratic": -7.842944992565733e-06
     },
-    "margin_elo_slope": 0.009641156062274957,
-    "margin_elo_intercept": 6.190264294838702,
+    "margin_elo_slope": 0.00950149089322704,
+    "margin_elo_intercept": 6.16887988137256,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
@@ -22,9 +22,9 @@
         "base_draw_rate": 0.06944444444444445
       },
       "2": {
-        "base_goals": 18.38768115942029,
-        "dispersion_k": 13.677865019662613,
-        "base_draw_rate": 0.036231884057971016
+        "base_goals": 18.34642857142857,
+        "dispersion_k": 13.822253451927061,
+        "base_draw_rate": 0.03571428571428571
       }
     }
   },

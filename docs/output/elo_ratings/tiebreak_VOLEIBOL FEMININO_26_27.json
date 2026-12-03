@@ -12,10 +12,10 @@
       "tie_points": 3,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Design",
-        "Gestão",
         "Gestão e Planeamento em Turismo",
-        "Eng. e Gestão Industrial"
+        "Eng. e Gestão Industrial",
+        "Design",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -88,8 +88,8 @@
       "tie_points": 0,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. Informática",
-        "Eng. Física"
+        "Eng. Física",
+        "Eng. Informática"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -103,7 +103,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Eng. Informática",
+          "team": "Eng. Física",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -115,7 +115,7 @@
           }
         },
         {
-          "team": "Eng. Física",
+          "team": "Eng. Informática",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -138,10 +138,10 @@
       "tie_points": 2,
       "tie_type": "mini_league",
       "tied_teams": [
+        "Ciências Biomédicas B",
         "Música",
-        "Gestão Comercial",
         "Línguas e Relações Empresariais",
-        "Ciências Biomédicas B"
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -155,7 +155,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Música",
+          "team": "Ciências Biomédicas B",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -167,7 +167,7 @@
           }
         },
         {
-          "team": "Gestão Comercial",
+          "team": "Música",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -191,7 +191,7 @@
           }
         },
         {
-          "team": "Ciências Biomédicas B",
+          "team": "Gestão Comercial",
           "rank_in_tiebreak": 4,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -214,10 +214,10 @@
       "tie_points": 1,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Administração Pública",
+        "Eng. Biomédica",
         "Eng. Computadores e Telemática",
         "Matemática",
-        "Eng. Biomédica"
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -231,7 +231,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Administração Pública",
+          "team": "Eng. Biomédica",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -267,7 +267,7 @@
           }
         },
         {
-          "team": "Eng. Biomédica",
+          "team": "Administração Pública",
           "rank_in_tiebreak": 4,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -290,8 +290,8 @@
       "tie_points": 2,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "MTC",
-        "Marketing"
+        "Marketing",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -305,7 +305,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "MTC",
+          "team": "Marketing",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -317,7 +317,7 @@
           }
         },
         {
-          "team": "Marketing",
+          "team": "MTC",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -340,8 +340,8 @@
       "tie_points": 1,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Geologia",
-        "Tradução"
+        "Tradução",
+        "Geologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -355,7 +355,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Geologia",
+          "team": "Tradução",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -367,7 +367,7 @@
           }
         },
         {
-          "team": "Tradução",
+          "team": "Geologia",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -390,10 +390,10 @@
       "tie_type": "mini_league",
       "tie_points": 3,
       "tied_teams": [
-        "Design",
-        "Gestão",
         "Gestão e Planeamento em Turismo",
-        "Eng. e Gestão Industrial"
+        "Eng. e Gestão Industrial",
+        "Design",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -423,10 +423,10 @@
       "tie_type": "mini_league",
       "tie_points": 3,
       "tied_teams": [
-        "Design",
-        "Gestão",
         "Gestão e Planeamento em Turismo",
-        "Eng. e Gestão Industrial"
+        "Eng. e Gestão Industrial",
+        "Design",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -456,10 +456,10 @@
       "tie_type": "mini_league",
       "tie_points": 3,
       "tied_teams": [
-        "Design",
-        "Gestão",
         "Gestão e Planeamento em Turismo",
-        "Eng. e Gestão Industrial"
+        "Eng. e Gestão Industrial",
+        "Design",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -489,10 +489,10 @@
       "tie_type": "mini_league",
       "tie_points": 3,
       "tied_teams": [
-        "Design",
-        "Gestão",
         "Gestão e Planeamento em Turismo",
-        "Eng. e Gestão Industrial"
+        "Eng. e Gestão Industrial",
+        "Design",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -515,15 +515,15 @@
       "rank_in_tiebreak": 4,
       "final_position": 8
     },
-    "1ª Divisão::Eng. Informática": {
+    "1ª Divisão::Eng. Física": {
       "event_id": 2,
       "ranking_key": "1ª Divisão",
-      "team": "Eng. Informática",
+      "team": "Eng. Física",
       "tie_type": "head_to_head",
       "tie_points": 0,
       "tied_teams": [
-        "Eng. Informática",
-        "Eng. Física"
+        "Eng. Física",
+        "Eng. Informática"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -546,15 +546,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 11
     },
-    "1ª Divisão::Eng. Física": {
+    "1ª Divisão::Eng. Informática": {
       "event_id": 2,
       "ranking_key": "1ª Divisão",
-      "team": "Eng. Física",
+      "team": "Eng. Informática",
       "tie_type": "head_to_head",
       "tie_points": 0,
       "tied_teams": [
-        "Eng. Informática",
-        "Eng. Física"
+        "Eng. Física",
+        "Eng. Informática"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -577,17 +577,17 @@
       "rank_in_tiebreak": 2,
       "final_position": 12
     },
-    "2ª Divisão - Grupo A::Música": {
+    "2ª Divisão - Grupo A::Ciências Biomédicas B": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Música",
+      "team": "Ciências Biomédicas B",
       "tie_type": "mini_league",
       "tie_points": 2,
       "tied_teams": [
+        "Ciências Biomédicas B",
         "Música",
-        "Gestão Comercial",
         "Línguas e Relações Empresariais",
-        "Ciências Biomédicas B"
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -610,17 +610,17 @@
       "rank_in_tiebreak": 1,
       "final_position": 2
     },
-    "2ª Divisão - Grupo A::Gestão Comercial": {
+    "2ª Divisão - Grupo A::Música": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Gestão Comercial",
+      "team": "Música",
       "tie_type": "mini_league",
       "tie_points": 2,
       "tied_teams": [
+        "Ciências Biomédicas B",
         "Música",
-        "Gestão Comercial",
         "Línguas e Relações Empresariais",
-        "Ciências Biomédicas B"
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -650,10 +650,10 @@
       "tie_type": "mini_league",
       "tie_points": 2,
       "tied_teams": [
+        "Ciências Biomédicas B",
         "Música",
-        "Gestão Comercial",
         "Línguas e Relações Empresariais",
-        "Ciências Biomédicas B"
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -676,17 +676,17 @@
       "rank_in_tiebreak": 3,
       "final_position": 4
     },
-    "2ª Divisão - Grupo A::Ciências Biomédicas B": {
+    "2ª Divisão - Grupo A::Gestão Comercial": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Ciências Biomédicas B",
+      "team": "Gestão Comercial",
       "tie_type": "mini_league",
       "tie_points": 2,
       "tied_teams": [
+        "Ciências Biomédicas B",
         "Música",
-        "Gestão Comercial",
         "Línguas e Relações Empresariais",
-        "Ciências Biomédicas B"
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -709,17 +709,17 @@
       "rank_in_tiebreak": 4,
       "final_position": 5
     },
-    "2ª Divisão - Grupo A::Administração Pública": {
+    "2ª Divisão - Grupo A::Eng. Biomédica": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Administração Pública",
+      "team": "Eng. Biomédica",
       "tie_type": "mini_league",
       "tie_points": 1,
       "tied_teams": [
-        "Administração Pública",
+        "Eng. Biomédica",
         "Eng. Computadores e Telemática",
         "Matemática",
-        "Eng. Biomédica"
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -749,10 +749,10 @@
       "tie_type": "mini_league",
       "tie_points": 1,
       "tied_teams": [
-        "Administração Pública",
+        "Eng. Biomédica",
         "Eng. Computadores e Telemática",
         "Matemática",
-        "Eng. Biomédica"
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -782,10 +782,10 @@
       "tie_type": "mini_league",
       "tie_points": 1,
       "tied_teams": [
-        "Administração Pública",
+        "Eng. Biomédica",
         "Eng. Computadores e Telemática",
         "Matemática",
-        "Eng. Biomédica"
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -808,17 +808,17 @@
       "rank_in_tiebreak": 3,
       "final_position": 8
     },
-    "2ª Divisão - Grupo A::Eng. Biomédica": {
+    "2ª Divisão - Grupo A::Administração Pública": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Eng. Biomédica",
+      "team": "Administração Pública",
       "tie_type": "mini_league",
       "tie_points": 1,
       "tied_teams": [
-        "Administração Pública",
+        "Eng. Biomédica",
         "Eng. Computadores e Telemática",
         "Matemática",
-        "Eng. Biomédica"
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -841,15 +841,15 @@
       "rank_in_tiebreak": 4,
       "final_position": 9
     },
-    "2ª Divisão - Grupo B::MTC": {
+    "2ª Divisão - Grupo B::Marketing": {
       "event_id": 5,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "MTC",
+      "team": "Marketing",
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "MTC",
-        "Marketing"
+        "Marketing",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -872,15 +872,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 2
     },
-    "2ª Divisão - Grupo B::Marketing": {
+    "2ª Divisão - Grupo B::MTC": {
       "event_id": 5,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Marketing",
+      "team": "MTC",
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "MTC",
-        "Marketing"
+        "Marketing",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -903,15 +903,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 3
     },
-    "2ª Divisão - Grupo B::Geologia": {
+    "2ª Divisão - Grupo B::Tradução": {
       "event_id": 6,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Geologia",
+      "team": "Tradução",
       "tie_type": "head_to_head",
       "tie_points": 1,
       "tied_teams": [
-        "Geologia",
-        "Tradução"
+        "Tradução",
+        "Geologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -934,15 +934,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 4
     },
-    "2ª Divisão - Grupo B::Tradução": {
+    "2ª Divisão - Grupo B::Geologia": {
       "event_id": 6,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Tradução",
+      "team": "Geologia",
       "tie_type": "head_to_head",
       "tie_points": 1,
       "tied_teams": [
-        "Geologia",
-        "Tradução"
+        "Tradução",
+        "Geologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
