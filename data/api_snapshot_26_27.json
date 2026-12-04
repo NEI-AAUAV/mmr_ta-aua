@@ -3612,7 +3612,7 @@
   "match_id": "26dc974c-6d10-4841-a8a2-2ca4f4c8badc",
   "modality_id": "fb11566f-c7b6-409e-8ad1-f4c50704837f",
   "modality_name": "Futebol 7 Masculino",
-  "occurrence_count": 0,
+  "occurrence_count": 1,
   "participant_count": 2,
   "participants": [
    {
@@ -3632,18 +3632,18 @@
   ],
   "results": [
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 0,
+    "outcome_metadata": {},
     "participant_id": "a4e7eb9e-0252-44eb-80c5-334265cf1689",
     "position": null,
-    "score": null
+    "score": 0
    },
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 3,
+    "outcome_metadata": {},
     "participant_id": "3bc8fe6e-1e47-4966-b41f-76c6c155b178",
     "position": null,
-    "score": null
+    "score": 3
    }
   ],
   "start_time": "2026-12-03T22:15:00Z",

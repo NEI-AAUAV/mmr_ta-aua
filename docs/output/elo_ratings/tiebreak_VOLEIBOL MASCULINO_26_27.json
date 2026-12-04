@@ -12,8 +12,8 @@
       "tie_points": 2,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Línguas e Relações Empresariais",
-        "Ciências Biomédicas"
+        "Ciências Biomédicas",
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -62,8 +62,8 @@
       "tie_points": 1,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Ciências do Mar",
-        "Eng. Biomédica"
+        "Eng. Biomédica",
+        "Ciências do Mar"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -77,7 +77,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Ciências do Mar",
+          "team": "Eng. Biomédica",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -89,7 +89,7 @@
           }
         },
         {
-          "team": "Eng. Biomédica",
+          "team": "Ciências do Mar",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -162,8 +162,8 @@
       "tie_points": 3,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Música",
-        "Biotecnologia"
+        "Biotecnologia",
+        "Música"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -177,7 +177,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Música",
+          "team": "Biotecnologia",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -189,7 +189,7 @@
           }
         },
         {
-          "team": "Biotecnologia",
+          "team": "Música",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -212,8 +212,8 @@
       "tie_points": 4,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. Informática B",
-        "Fisioterapia"
+        "Fisioterapia",
+        "Eng. Informática B"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -262,8 +262,8 @@
       "tie_points": 3,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Gestão",
-        "MTC"
+        "MTC",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -312,8 +312,8 @@
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "Línguas e Relações Empresariais",
-        "Ciências Biomédicas"
+        "Ciências Biomédicas",
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -343,8 +343,8 @@
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "Línguas e Relações Empresariais",
-        "Ciências Biomédicas"
+        "Ciências Biomédicas",
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -367,15 +367,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 10
     },
-    "1ª Divisão::Ciências do Mar": {
+    "1ª Divisão::Eng. Biomédica": {
       "event_id": 2,
       "ranking_key": "1ª Divisão",
-      "team": "Ciências do Mar",
+      "team": "Eng. Biomédica",
       "tie_type": "head_to_head",
       "tie_points": 1,
       "tied_teams": [
-        "Ciências do Mar",
-        "Eng. Biomédica"
+        "Eng. Biomédica",
+        "Ciências do Mar"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -398,15 +398,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 11
     },
-    "1ª Divisão::Eng. Biomédica": {
+    "1ª Divisão::Ciências do Mar": {
       "event_id": 2,
       "ranking_key": "1ª Divisão",
-      "team": "Eng. Biomédica",
+      "team": "Ciências do Mar",
       "tie_type": "head_to_head",
       "tie_points": 1,
       "tied_teams": [
-        "Ciências do Mar",
-        "Eng. Biomédica"
+        "Eng. Biomédica",
+        "Ciências do Mar"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -491,15 +491,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 5
     },
-    "2ª Divisão - Grupo A::Música": {
+    "2ª Divisão - Grupo A::Biotecnologia": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Música",
+      "team": "Biotecnologia",
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Música",
-        "Biotecnologia"
+        "Biotecnologia",
+        "Música"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -522,15 +522,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 7
     },
-    "2ª Divisão - Grupo A::Biotecnologia": {
+    "2ª Divisão - Grupo A::Música": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Biotecnologia",
+      "team": "Música",
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Música",
-        "Biotecnologia"
+        "Biotecnologia",
+        "Música"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -560,8 +560,8 @@
       "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Eng. Informática B",
-        "Fisioterapia"
+        "Fisioterapia",
+        "Eng. Informática B"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -591,8 +591,8 @@
       "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Eng. Informática B",
-        "Fisioterapia"
+        "Fisioterapia",
+        "Eng. Informática B"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -622,8 +622,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Gestão",
-        "MTC"
+        "MTC",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -653,8 +653,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Gestão",
-        "MTC"
+        "MTC",
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",

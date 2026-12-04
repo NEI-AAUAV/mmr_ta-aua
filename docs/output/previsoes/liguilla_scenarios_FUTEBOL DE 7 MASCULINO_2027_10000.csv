@@ -1,100 +1,91 @@
 ﻿team,scenario_key,stage_game1,opponent_game1,p_win_game1,p_draw_game1,p_loss_game1,stage_game2,opponent_game2,p_win_game2,p_draw_game2,p_loss_game2,p_cenario,p_passa_cenario_cond
-Administração Pública,LM:Gestão|LM:Contabilidade,LM,Gestão,17.7616,18.7348,63.5036,LM,Contabilidade,10.7056,11.1922,78.1022,4.1100,10.9489
-Administração Pública,LM:Gestão|LM:Biotecnologia,LM,Gestão,18.6224,18.8776,62.5000,LM,Biotecnologia,7.1429,11.2245,81.6327,3.9200,8.6735
-Administração Pública,LM:Gestão|LM:Eng. Eletrónica e Telecomunicações,LM,Gestão,18.5654,21.9409,59.4937,LM,Eng. Eletrónica e Telecomunicações,4.6414,3.7975,91.5612,2.3700,5.9072
-Administração Pública,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,15.8140,20.0000,64.1860,LM,Gestão e Planeamento em Turismo,3.7209,7.9070,88.3721,2.1500,4.1860
-Administração Pública,LM:Gestão|LM:Fisioterapia,LM,Gestão,16.6667,21.7172,61.6162,LM,Fisioterapia,1.5152,1.0101,97.4747,1.9800,2.0202
-Administração Pública,LM:Gestão|LM:Ciências Biomédicas,LM,Gestão,15.1515,19.6970,65.1515,LM,Ciências Biomédicas,6.0606,4.5455,89.3939,1.3200,6.0606
-Administração Pública,LM:Gestão|LM:Eng. Civil,LM,Gestão,17.6471,20.0000,62.3529,LM,Eng. Civil,12.9412,10.5882,76.4706,0.8500,11.7647
-Administração Pública,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,15.3846,20.0000,64.6154,LM,Eng. de Materiais,13.8462,16.9231,69.2308,0.6500,9.2308
-Administração Pública,LM:Gestão|LM:Eng. e Gestão Industrial,LM,Gestão,12.2449,20.4082,67.3469,LM,Eng. e Gestão Industrial,4.0816,0.0000,95.9184,0.4900,2.0408
-Administração Pública,LM:Gestão|LM:Economia,LM,Gestão,18.1818,22.7273,59.0909,LM,Economia,4.5455,0.0000,95.4545,0.2200,0.0000
-Administração Pública,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,11.1111,38.8889,50.0000,LM,Eng. Computadores e Telemática,0.0000,5.5556,94.4444,0.1800,5.5556
-Biotecnologia,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,84.1858,7.5838,8.2305,LM,Gestão,59.9059,16.6961,23.3980,17.0100,54.9677
-Biotecnologia,LM:Administração Pública|LM:Gestão,LM,Administração Pública,81.6327,11.2245,7.1429,LM,Gestão,61.9898,15.3061,22.7041,3.9200,65.5612
-Biotecnologia,LM:Marketing|LM:Gestão,LM,Marketing,91.9708,4.3796,3.6496,LM,Gestão,64.2336,12.4088,23.3577,1.3700,65.6934
-Ciências Biomédicas,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,87.2852,5.8419,6.8729,LM,Gestão,62.8866,17.0103,20.1031,5.8200,57.9038
-Ciências Biomédicas,LM:Administração Pública|LM:Gestão,LM,Administração Pública,89.3939,4.5455,6.0606,LM,Gestão,68.1818,13.6364,18.1818,1.3200,74.2424
-Ciências Biomédicas,LM:Marketing|LM:Gestão,LM,Marketing,94.8276,3.4483,1.7241,LM,Gestão,55.1724,15.5172,29.3103,0.5800,56.8966
-Contabilidade,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,82.2601,9.1540,8.5859,LM,Gestão,59.0278,14.3308,26.6414,15.8400,53.2197
-Contabilidade,LM:Administração Pública|LM:Gestão,LM,Administração Pública,78.1022,11.1922,10.7056,LM,Gestão,56.6910,19.9513,23.3577,4.1100,60.8273
-Contabilidade,LM:Marketing|LM:Gestão,LM,Marketing,90.6667,6.0000,3.3333,LM,Gestão,57.3333,21.3333,21.3333,1.5000,64.0000
-Economia,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,93.9024,3.6585,2.4390,LM,Gestão,78.0488,12.1951,9.7561,0.8200,74.3902
-Economia,LM:Administração Pública|LM:Gestão,LM,Administração Pública,95.4545,0.0000,4.5455,LM,Gestão,77.2727,18.1818,4.5455,0.2200,90.9091
-Economia,LM:Marketing|LM:Gestão,LM,Marketing,100.0000,0.0000,0.0000,LM,Gestão,80.0000,0.0000,20.0000,0.0500,80.0000
-Eng. Civil,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,78.8274,9.4463,11.7264,LM,Gestão,52.4430,14.0065,33.5505,3.0700,46.9055
-Eng. Civil,LM:Administração Pública|LM:Gestão,LM,Administração Pública,76.4706,10.5882,12.9412,LM,Gestão,55.2941,16.4706,28.2353,0.8500,52.9412
-Eng. Civil,LM:Marketing|LM:Gestão,LM,Marketing,76.9231,12.8205,10.2564,LM,Gestão,51.2821,17.9487,30.7692,0.3900,53.8462
-Eng. Computadores e Telemática,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,88.5714,5.7143,5.7143,LM,Gestão,65.7143,18.0952,16.1905,1.0500,61.9048
-Eng. Computadores e Telemática,LM:Administração Pública|LM:Gestão,LM,Administração Pública,94.4444,5.5556,0.0000,LM,Gestão,83.3333,5.5556,11.1111,0.1800,77.7778
-Eng. Computadores e Telemática,LM:Marketing|LM:Gestão,LM,Marketing,100.0000,0.0000,0.0000,LM,Gestão,80.0000,0.0000,20.0000,0.0500,80.0000
-Eng. Eletrónica e Telecomunicações,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,92.6991,4.0929,3.2080,LM,Gestão,74.5575,14.3805,11.0619,9.0400,72.0133
-Eng. Eletrónica e Telecomunicações,LM:Administração Pública|LM:Gestão,LM,Administração Pública,91.5612,3.7975,4.6414,LM,Gestão,71.3080,15.6118,13.0802,2.3700,75.5274
-Eng. Eletrónica e Telecomunicações,LM:Marketing|LM:Gestão,LM,Marketing,97.5904,1.2048,1.2048,LM,Gestão,73.4940,10.8434,15.6627,0.8300,77.1084
-Eng. Informática,LM:Gestão|LM:Biotecnologia,LM,Gestão,14.5797,17.2840,68.1364,LM,Biotecnologia,8.2305,7.5838,84.1858,17.0100,8.1129
-Eng. Informática,LM:Gestão|LM:Contabilidade,LM,Gestão,15.5934,16.0985,68.3081,LM,Contabilidade,8.5859,9.1540,82.2601,15.8400,9.6591
-Eng. Informática,LM:Gestão|LM:Eng. Eletrónica e Telecomunicações,LM,Gestão,15.4867,19.5796,64.9336,LM,Eng. Eletrónica e Telecomunicações,3.2080,4.0929,92.6991,9.0400,4.4248
-Eng. Informática,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,14.8770,18.9038,66.2192,LM,Gestão e Planeamento em Turismo,4.4743,7.4944,88.0313,8.9400,5.1454
-Eng. Informática,LM:Gestão|LM:Fisioterapia,LM,Gestão,16.5694,18.2030,65.2275,LM,Fisioterapia,1.4002,1.5169,97.0828,8.5700,2.1004
-Eng. Informática,LM:Gestão|LM:Ciências Biomédicas,LM,Gestão,16.8385,15.1203,68.0412,LM,Ciências Biomédicas,6.8729,5.8419,87.2852,5.8200,9.1065
-Eng. Informática,LM:Gestão|LM:Eng. Civil,LM,Gestão,14.9837,17.5896,67.4267,LM,Eng. Civil,11.7264,9.4463,78.8274,3.0700,9.7720
-Eng. Informática,LM:Gestão|LM:Eng. e Gestão Industrial,LM,Gestão,12.8000,20.0000,67.2000,LM,Eng. e Gestão Industrial,2.0000,2.8000,95.2000,2.5000,2.8000
-Eng. Informática,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,12.5604,19.3237,68.1159,LM,Eng. de Materiais,13.0435,9.6618,77.2947,2.0700,8.2126
-Eng. Informática,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,19.0476,8.5714,72.3810,LM,Eng. Computadores e Telemática,5.7143,5.7143,88.5714,1.0500,6.6667
-Eng. Informática,LM:Gestão|LM:Economia,LM,Gestão,12.1951,18.2927,69.5122,LM,Economia,2.4390,3.6585,93.9024,0.8200,4.8780
-Eng. de Materiais,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,77.2947,9.6618,13.0435,LM,Gestão,55.5556,12.0773,32.3671,2.0700,56.0386
-Eng. de Materiais,LM:Administração Pública|LM:Gestão,LM,Administração Pública,69.2308,16.9231,13.8462,LM,Gestão,41.5385,18.4615,40.0000,0.6500,47.6923
-Eng. de Materiais,LM:Marketing|LM:Gestão,LM,Marketing,86.2069,13.7931,0.0000,LM,Gestão,55.1724,13.7931,31.0345,0.2900,58.6207
-Eng. e Gestão Industrial,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,95.2000,2.8000,2.0000,LM,Gestão,74.0000,12.4000,13.6000,2.5000,76.8000
-Eng. e Gestão Industrial,LM:Administração Pública|LM:Gestão,LM,Administração Pública,95.9184,0.0000,4.0816,LM,Gestão,71.4286,16.3265,12.2449,0.4900,73.4694
-Eng. e Gestão Industrial,LM:Marketing|LM:Gestão,LM,Marketing,93.3333,6.6667,0.0000,LM,Gestão,100.0000,0.0000,0.0000,0.1500,93.3333
-Fisioterapia,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,97.0828,1.5169,1.4002,LM,Gestão,85.4142,7.9347,6.6511,8.5700,88.4481
-Fisioterapia,LM:Administração Pública|LM:Gestão,LM,Administração Pública,97.4747,1.0101,1.5152,LM,Gestão,81.8182,10.1010,8.0808,1.9800,88.3838
-Fisioterapia,LM:Marketing|LM:Gestão,LM,Marketing,97.8947,0.0000,2.1053,LM,Gestão,85.2632,7.3684,7.3684,0.9500,89.4737
-Gestão,LM:Eng. Informática|LM:Biotecnologia,LM,Eng. Informática,68.1364,17.2840,14.5797,LM,Biotecnologia,23.3980,16.6961,59.9059,17.0100,36.9195
-Gestão,LM:Eng. Informática|LM:Contabilidade,LM,Eng. Informática,68.3081,16.0985,15.5934,LM,Contabilidade,26.6414,14.3308,59.0278,15.8400,37.1212
-Gestão,LM:Eng. Informática|LM:Eng. Eletrónica e Telecomunicações,LM,Eng. Informática,64.9336,19.5796,15.4867,LM,Eng. Eletrónica e Telecomunicações,11.0619,14.3805,74.5575,9.0400,23.5619
-Gestão,LM:Eng. Informática|LM:Gestão e Planeamento em Turismo,LM,Eng. Informática,66.2192,18.9038,14.8770,LM,Gestão e Planeamento em Turismo,20.1342,15.7718,64.0940,8.9400,23.7136
-Gestão,LM:Eng. Informática|LM:Fisioterapia,LM,Eng. Informática,65.2275,18.2030,16.5694,LM,Fisioterapia,6.6511,7.9347,85.4142,8.5700,9.4516
-Gestão,LM:Eng. Informática|LM:Ciências Biomédicas,LM,Eng. Informática,68.0412,15.1203,16.8385,LM,Ciências Biomédicas,20.1031,17.0103,62.8866,5.8200,32.9897
-Gestão,LM:Administração Pública|LM:Contabilidade,LM,Administração Pública,63.5036,18.7348,17.7616,LM,Contabilidade,23.3577,19.9513,56.6910,4.1100,28.2238
-Gestão,LM:Administração Pública|LM:Biotecnologia,LM,Administração Pública,62.5000,18.8776,18.6224,LM,Biotecnologia,22.7041,15.3061,61.9898,3.9200,25.7653
-Gestão,LM:Eng. Informática|LM:Eng. Civil,LM,Eng. Informática,67.4267,17.5896,14.9837,LM,Eng. Civil,33.5505,14.0065,52.4430,3.0700,43.3225
-Gestão,LM:Eng. Informática|LM:Eng. e Gestão Industrial,LM,Eng. Informática,67.2000,20.0000,12.8000,LM,Eng. e Gestão Industrial,13.6000,12.4000,74.0000,2.5000,20.4000
-Gestão,LM:Administração Pública|LM:Eng. Eletrónica e Telecomunicações,LM,Administração Pública,59.4937,21.9409,18.5654,LM,Eng. Eletrónica e Telecomunicações,13.0802,15.6118,71.3080,2.3700,18.5654
-Gestão,LM:Administração Pública|LM:Gestão e Planeamento em Turismo,LM,Administração Pública,64.1860,20.0000,15.8140,LM,Gestão e Planeamento em Turismo,20.4651,17.2093,62.3256,2.1500,26.9767
-Gestão,LM:Eng. Informática|LM:Eng. de Materiais,LM,Eng. Informática,68.1159,19.3237,12.5604,LM,Eng. de Materiais,32.3671,12.0773,55.5556,2.0700,35.7488
-Gestão,LM:Administração Pública|LM:Fisioterapia,LM,Administração Pública,61.6162,21.7172,16.6667,LM,Fisioterapia,8.0808,10.1010,81.8182,1.9800,9.5960
-Gestão,LM:Marketing|LM:Contabilidade,LM,Marketing,77.3333,10.6667,12.0000,LM,Contabilidade,21.3333,21.3333,57.3333,1.5000,30.0000
-Gestão,LM:Marketing|LM:Biotecnologia,LM,Marketing,72.2628,13.8686,13.8686,LM,Biotecnologia,23.3577,12.4088,64.2336,1.3700,29.9270
-Gestão,LM:Administração Pública|LM:Ciências Biomédicas,LM,Administração Pública,65.1515,19.6970,15.1515,LM,Ciências Biomédicas,18.1818,13.6364,68.1818,1.3200,19.6970
-Gestão,LM:Eng. Informática|LM:Eng. Computadores e Telemática,LM,Eng. Informática,72.3810,8.5714,19.0476,LM,Eng. Computadores e Telemática,16.1905,18.0952,65.7143,1.0500,31.4286
-Gestão,LM:Marketing|LM:Fisioterapia,LM,Marketing,69.4737,15.7895,14.7368,LM,Fisioterapia,7.3684,7.3684,85.2632,0.9500,8.4211
-Gestão,LM:Marketing|LM:Gestão e Planeamento em Turismo,LM,Marketing,82.7586,8.0460,9.1954,LM,Gestão e Planeamento em Turismo,20.6897,19.5402,59.7701,0.8700,29.8851
-Gestão,LM:Administração Pública|LM:Eng. Civil,LM,Administração Pública,62.3529,20.0000,17.6471,LM,Eng. Civil,28.2353,16.4706,55.2941,0.8500,35.2941
-Gestão,LM:Marketing|LM:Eng. Eletrónica e Telecomunicações,LM,Marketing,75.9036,14.4578,9.6386,LM,Eng. Eletrónica e Telecomunicações,15.6627,10.8434,73.4940,0.8300,21.6867
-Gestão,LM:Eng. Informática|LM:Economia,LM,Eng. Informática,69.5122,18.2927,12.1951,LM,Economia,9.7561,12.1951,78.0488,0.8200,20.7317
-Gestão,LM:Administração Pública|LM:Eng. de Materiais,LM,Administração Pública,64.6154,20.0000,15.3846,LM,Eng. de Materiais,40.0000,18.4615,41.5385,0.6500,43.0769
-Gestão,LM:Marketing|LM:Ciências Biomédicas,LM,Marketing,81.0345,5.1724,13.7931,LM,Ciências Biomédicas,29.3103,15.5172,55.1724,0.5800,39.6552
-Gestão,LM:Administração Pública|LM:Eng. e Gestão Industrial,LM,Administração Pública,67.3469,20.4082,12.2449,LM,Eng. e Gestão Industrial,12.2449,16.3265,71.4286,0.4900,24.4898
-Gestão,LM:Marketing|LM:Eng. Civil,LM,Marketing,69.2308,12.8205,17.9487,LM,Eng. Civil,30.7692,17.9487,51.2821,0.3900,35.8974
-Gestão,LM:Marketing|LM:Eng. de Materiais,LM,Marketing,86.2069,6.8966,6.8966,LM,Eng. de Materiais,31.0345,13.7931,55.1724,0.2900,41.3793
-Gestão,LM:Administração Pública|LM:Economia,LM,Administração Pública,59.0909,22.7273,18.1818,LM,Economia,4.5455,18.1818,77.2727,0.2200,9.0909
-Gestão,LM:Administração Pública|LM:Eng. Computadores e Telemática,LM,Administração Pública,50.0000,38.8889,11.1111,LM,Eng. Computadores e Telemática,11.1111,5.5556,83.3333,0.1800,16.6667
-Gestão,LM:Marketing|LM:Eng. e Gestão Industrial,LM,Marketing,66.6667,0.0000,33.3333,LM,Eng. e Gestão Industrial,0.0000,0.0000,100.0000,0.1500,0.0000
-Gestão,LM:Marketing|LM:Eng. Computadores e Telemática,LM,Marketing,80.0000,0.0000,20.0000,LM,Eng. Computadores e Telemática,20.0000,0.0000,80.0000,0.0500,20.0000
-Gestão,LM:Marketing|LM:Economia,LM,Marketing,100.0000,0.0000,0.0000,LM,Economia,20.0000,0.0000,80.0000,0.0500,20.0000
-Gestão e Planeamento em Turismo,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,88.0313,7.4944,4.4743,LM,Gestão,64.0940,15.7718,20.1342,8.9400,71.1409
-Gestão e Planeamento em Turismo,LM:Administração Pública|LM:Gestão,LM,Administração Pública,88.3721,7.9070,3.7209,LM,Gestão,62.3256,17.2093,20.4651,2.1500,68.8372
-Gestão e Planeamento em Turismo,LM:Marketing|LM:Gestão,LM,Marketing,89.6552,4.5977,5.7471,LM,Gestão,59.7701,19.5402,20.6897,0.8700,66.6667
-Marketing,LM:Gestão|LM:Contabilidade,LM,Gestão,12.0000,10.6667,77.3333,LM,Contabilidade,3.3333,6.0000,90.6667,1.5000,6.0000
-Marketing,LM:Gestão|LM:Biotecnologia,LM,Gestão,13.8686,13.8686,72.2628,LM,Biotecnologia,3.6496,4.3796,91.9708,1.3700,4.3796
-Marketing,LM:Gestão|LM:Fisioterapia,LM,Gestão,14.7368,15.7895,69.4737,LM,Fisioterapia,2.1053,0.0000,97.8947,0.9500,2.1053
-Marketing,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,9.1954,8.0460,82.7586,LM,Gestão e Planeamento em Turismo,5.7471,4.5977,89.6552,0.8700,3.4483
-Marketing,LM:Gestão|LM:Eng. Eletrónica e Telecomunicações,LM,Gestão,9.6386,14.4578,75.9036,LM,Eng. Eletrónica e Telecomunicações,1.2048,1.2048,97.5904,0.8300,1.2048
-Marketing,LM:Gestão|LM:Ciências Biomédicas,LM,Gestão,13.7931,5.1724,81.0345,LM,Ciências Biomédicas,1.7241,3.4483,94.8276,0.5800,3.4483
-Marketing,LM:Gestão|LM:Eng. Civil,LM,Gestão,17.9487,12.8205,69.2308,LM,Eng. Civil,10.2564,12.8205,76.9231,0.3900,10.2564
-Marketing,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,6.8966,6.8966,86.2069,LM,Eng. de Materiais,0.0000,13.7931,86.2069,0.2900,0.0000
-Marketing,LM:Gestão|LM:Eng. e Gestão Industrial,LM,Gestão,33.3333,0.0000,66.6667,LM,Eng. e Gestão Industrial,0.0000,6.6667,93.3333,0.1500,6.6667
-Marketing,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,20.0000,0.0000,80.0000,LM,Eng. Computadores e Telemática,0.0000,0.0000,100.0000,0.0500,0.0000
-Marketing,LM:Gestão|LM:Economia,LM,Gestão,0.0000,0.0000,100.0000,LM,Economia,0.0000,0.0000,100.0000,0.0500,0.0000
+Administração Pública,LM:Gestão|LM:Contabilidade,LM,Gestão,18.6538,21.3462,60.0000,LM,Contabilidade,8.6538,10.5769,80.7692,5.2000,10.3846
+Administração Pública,LM:Gestão|LM:Biotecnologia,LM,Gestão,13.9373,21.9512,64.1115,LM,Biotecnologia,8.7108,9.4077,81.8815,2.8700,8.0139
+Administração Pública,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,14.8760,23.9669,61.1570,LM,Gestão e Planeamento em Turismo,9.9174,7.0248,83.0579,2.4200,7.4380
+Administração Pública,LM:Gestão|LM:Fisioterapia,LM,Gestão,18.0556,18.5185,63.4259,LM,Fisioterapia,1.3889,1.3889,97.2222,2.1600,1.8519
+Administração Pública,LM:Gestão|LM:Ciências Biomédicas,LM,Gestão,12.7907,22.0930,65.1163,LM,Ciências Biomédicas,2.9070,9.8837,87.2093,1.7200,7.5581
+Administração Pública,LM:Gestão|LM:Eng. Civil,LM,Gestão,14.9533,18.6916,66.3551,LM,Eng. Civil,5.6075,22.4299,71.9626,1.0700,11.2150
+Administração Pública,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,21.0526,17.8947,61.0526,LM,Eng. de Materiais,14.7368,9.4737,75.7895,0.9500,11.5789
+Administração Pública,LM:Gestão|LM:Eng. e Gestão Industrial,LM,Gestão,8.5366,20.7317,70.7317,LM,Eng. e Gestão Industrial,3.6585,3.6585,92.6829,0.8200,4.8780
+Administração Pública,LM:Gestão|LM:Economia,LM,Gestão,20.0000,5.7143,74.2857,LM,Economia,2.8571,2.8571,94.2857,0.3500,5.7143
+Administração Pública,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,15.0000,10.0000,75.0000,LM,Eng. Computadores e Telemática,20.0000,0.0000,80.0000,0.2000,10.0000
+Biotecnologia,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,81.4385,8.8167,9.7448,LM,Gestão,58.6234,13.9985,27.3782,12.9300,55.2978
+Biotecnologia,LM:Administração Pública|LM:Gestão,LM,Administração Pública,81.8815,9.4077,8.7108,LM,Gestão,59.5819,12.8920,27.5261,2.8700,62.0209
+Biotecnologia,LM:Marketing|LM:Gestão,LM,Marketing,81.0811,7.2072,11.7117,LM,Gestão,57.6577,16.2162,26.1261,1.1100,57.6577
+Ciências Biomédicas,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,82.7913,7.1816,10.0271,LM,Gestão,67.2087,13.4146,19.3767,7.3800,59.8916
+Ciências Biomédicas,LM:Administração Pública|LM:Gestão,LM,Administração Pública,87.2093,9.8837,2.9070,LM,Gestão,61.6279,18.0233,20.3488,1.7200,68.0233
+Ciências Biomédicas,LM:Marketing|LM:Gestão,LM,Marketing,90.9091,5.4545,3.6364,LM,Gestão,69.0909,12.7273,18.1818,0.5500,69.0909
+Contabilidade,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,81.7619,9.2381,9.0000,LM,Gestão,60.0952,15.8571,24.0476,21.0000,56.4286
+Contabilidade,LM:Administração Pública|LM:Gestão,LM,Administração Pública,80.7692,10.5769,8.6538,LM,Gestão,61.3462,14.2308,24.4231,5.2000,63.4615
+Contabilidade,LM:Marketing|LM:Gestão,LM,Marketing,87.0787,7.3034,5.6180,LM,Gestão,59.5506,17.4157,23.0337,1.7800,60.6742
+Economia,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,96.9697,3.0303,0.0000,LM,Gestão,84.8485,9.0909,6.0606,1.3200,82.5758
+Economia,LM:Administração Pública|LM:Gestão,LM,Administração Pública,94.2857,2.8571,2.8571,LM,Gestão,85.7143,2.8571,11.4286,0.3500,82.8571
+Economia,LM:Marketing|LM:Gestão,LM,Marketing,92.3077,0.0000,7.6923,LM,Gestão,92.3077,7.6923,0.0000,0.1300,84.6154
+Eng. Civil,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,75.3191,11.9149,12.7660,LM,Gestão,52.7660,14.2553,32.9787,4.7000,46.5957
+Eng. Civil,LM:Administração Pública|LM:Gestão,LM,Administração Pública,71.9626,22.4299,5.6075,LM,Gestão,55.1402,16.8224,28.0374,1.0700,54.2056
+Eng. Civil,LM:Marketing|LM:Gestão,LM,Marketing,74.1935,16.1290,9.6774,LM,Gestão,51.6129,12.9032,35.4839,0.3100,48.3871
+Eng. Computadores e Telemática,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,93.1034,4.3103,2.5862,LM,Gestão,68.1034,14.6552,17.2414,1.1600,67.2414
+Eng. Computadores e Telemática,LM:Administração Pública|LM:Gestão,LM,Administração Pública,80.0000,0.0000,20.0000,LM,Gestão,65.0000,15.0000,20.0000,0.2000,55.0000
+Eng. Computadores e Telemática,LM:Marketing|LM:Gestão,LM,Marketing,100.0000,0.0000,0.0000,LM,Gestão,76.9231,7.6923,15.3846,0.1300,76.9231
+Eng. Informática,LM:Gestão|LM:Contabilidade,LM,Gestão,15.2381,17.6667,67.0952,LM,Contabilidade,9.0000,9.2381,81.7619,21.0000,8.9048
+Eng. Informática,LM:Gestão|LM:Biotecnologia,LM,Gestão,16.5507,17.7108,65.7386,LM,Biotecnologia,9.7448,8.8167,81.4385,12.9300,9.2807
+Eng. Informática,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,15.2591,18.8100,65.9309,LM,Gestão e Planeamento em Turismo,7.4856,6.1420,86.3724,10.4200,6.4299
+Eng. Informática,LM:Gestão|LM:Fisioterapia,LM,Gestão,17.3868,16.9753,65.6379,LM,Fisioterapia,2.2634,1.6461,96.0905,9.7200,3.0864
+Eng. Informática,LM:Gestão|LM:Ciências Biomédicas,LM,Gestão,17.8862,18.2927,63.8211,LM,Ciências Biomédicas,10.0271,7.1816,82.7913,7.3800,10.5691
+Eng. Informática,LM:Gestão|LM:Eng. Civil,LM,Gestão,17.8723,16.1702,65.9574,LM,Eng. Civil,12.7660,11.9149,75.3191,4.7000,11.7021
+Eng. Informática,LM:Gestão|LM:Eng. e Gestão Industrial,LM,Gestão,14.8459,17.0868,68.0672,LM,Eng. e Gestão Industrial,5.3221,3.0812,91.5966,3.5700,6.4426
+Eng. Informática,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,15.1429,18.0000,66.8571,LM,Eng. de Materiais,17.4286,10.2857,72.2857,3.5000,13.1429
+Eng. Informática,LM:Gestão|LM:Economia,LM,Gestão,12.1212,15.9091,71.9697,LM,Economia,0.0000,3.0303,96.9697,1.3200,2.2727
+Eng. Informática,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,11.2069,16.3793,72.4138,LM,Eng. Computadores e Telemática,2.5862,4.3103,93.1034,1.1600,2.5862
+Eng. de Materiais,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,72.2857,10.2857,17.4286,LM,Gestão,53.7143,15.1429,31.1429,3.5000,52.2857
+Eng. de Materiais,LM:Administração Pública|LM:Gestão,LM,Administração Pública,75.7895,9.4737,14.7368,LM,Gestão,52.6316,12.6316,34.7368,0.9500,55.7895
+Eng. de Materiais,LM:Marketing|LM:Gestão,LM,Marketing,74.3590,7.6923,17.9487,LM,Gestão,58.9744,10.2564,30.7692,0.3900,58.9744
+Eng. e Gestão Industrial,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,91.5966,3.0812,5.3221,LM,Gestão,73.3894,12.8852,13.7255,3.5700,78.1513
+Eng. e Gestão Industrial,LM:Administração Pública|LM:Gestão,LM,Administração Pública,92.6829,3.6585,3.6585,LM,Gestão,69.5122,14.6341,15.8537,0.8200,79.2683
+Eng. e Gestão Industrial,LM:Marketing|LM:Gestão,LM,Marketing,91.6667,2.7778,5.5556,LM,Gestão,47.2222,27.7778,25.0000,0.3600,55.5556
+Fisioterapia,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,96.0905,1.6461,2.2634,LM,Gestão,84.7737,8.1276,7.0988,9.7200,86.7284
+Fisioterapia,LM:Administração Pública|LM:Gestão,LM,Administração Pública,97.2222,1.3889,1.3889,LM,Gestão,83.7963,10.6481,5.5556,2.1600,87.5000
+Fisioterapia,LM:Marketing|LM:Gestão,LM,Marketing,100.0000,0.0000,0.0000,LM,Gestão,83.5294,8.2353,8.2353,0.8500,87.0588
+Gestão,LM:Eng. Informática|LM:Contabilidade,LM,Eng. Informática,67.0952,17.6667,15.2381,LM,Contabilidade,24.0476,15.8571,60.0952,21.0000,34.6667
+Gestão,LM:Eng. Informática|LM:Biotecnologia,LM,Eng. Informática,65.7386,17.7108,16.5507,LM,Biotecnologia,27.3782,13.9985,58.6234,12.9300,35.4215
+Gestão,LM:Eng. Informática|LM:Gestão e Planeamento em Turismo,LM,Eng. Informática,65.9309,18.8100,15.2591,LM,Gestão e Planeamento em Turismo,18.8100,16.0269,65.1631,10.4200,24.3762
+Gestão,LM:Eng. Informática|LM:Fisioterapia,LM,Eng. Informática,65.6379,16.9753,17.3868,LM,Fisioterapia,7.0988,8.1276,84.7737,9.7200,10.1852
+Gestão,LM:Eng. Informática|LM:Ciências Biomédicas,LM,Eng. Informática,63.8211,18.2927,17.8862,LM,Ciências Biomédicas,19.3767,13.4146,67.2087,7.3800,29.5393
+Gestão,LM:Administração Pública|LM:Contabilidade,LM,Administração Pública,60.0000,21.3462,18.6538,LM,Contabilidade,24.4231,14.2308,61.3462,5.2000,26.1538
+Gestão,LM:Eng. Informática|LM:Eng. Civil,LM,Eng. Informática,65.9574,16.1702,17.8723,LM,Eng. Civil,32.9787,14.2553,52.7660,4.7000,41.7021
+Gestão,LM:Eng. Informática|LM:Eng. e Gestão Industrial,LM,Eng. Informática,68.0672,17.0868,14.8459,LM,Eng. e Gestão Industrial,13.7255,12.8852,73.3894,3.5700,15.4062
+Gestão,LM:Eng. Informática|LM:Eng. de Materiais,LM,Eng. Informática,66.8571,18.0000,15.1429,LM,Eng. de Materiais,31.1429,15.1429,53.7143,3.5000,34.5714
+Gestão,LM:Administração Pública|LM:Biotecnologia,LM,Administração Pública,64.1115,21.9512,13.9373,LM,Biotecnologia,27.5261,12.8920,59.5819,2.8700,29.9652
+Gestão,LM:Administração Pública|LM:Gestão e Planeamento em Turismo,LM,Administração Pública,61.1570,23.9669,14.8760,LM,Gestão e Planeamento em Turismo,23.5537,15.2893,61.1570,2.4200,27.2727
+Gestão,LM:Administração Pública|LM:Fisioterapia,LM,Administração Pública,63.4259,18.5185,18.0556,LM,Fisioterapia,5.5556,10.6481,83.7963,2.1600,10.6481
+Gestão,LM:Marketing|LM:Contabilidade,LM,Marketing,70.7865,16.2921,12.9213,LM,Contabilidade,23.0337,17.4157,59.5506,1.7800,31.4607
+Gestão,LM:Administração Pública|LM:Ciências Biomédicas,LM,Administração Pública,65.1163,22.0930,12.7907,LM,Ciências Biomédicas,20.3488,18.0233,61.6279,1.7200,24.4186
+Gestão,LM:Eng. Informática|LM:Economia,LM,Eng. Informática,71.9697,15.9091,12.1212,LM,Economia,6.0606,9.0909,84.8485,1.3200,15.1515
+Gestão,LM:Eng. Informática|LM:Eng. Computadores e Telemática,LM,Eng. Informática,72.4138,16.3793,11.2069,LM,Eng. Computadores e Telemática,17.2414,14.6552,68.1034,1.1600,30.1724
+Gestão,LM:Marketing|LM:Biotecnologia,LM,Marketing,65.7658,15.3153,18.9189,LM,Biotecnologia,26.1261,16.2162,57.6577,1.1100,31.5315
+Gestão,LM:Administração Pública|LM:Eng. Civil,LM,Administração Pública,66.3551,18.6916,14.9533,LM,Eng. Civil,28.0374,16.8224,55.1402,1.0700,34.5794
+Gestão,LM:Administração Pública|LM:Eng. de Materiais,LM,Administração Pública,61.0526,17.8947,21.0526,LM,Eng. de Materiais,34.7368,12.6316,52.6316,0.9500,32.6316
+Gestão,LM:Marketing|LM:Gestão e Planeamento em Turismo,LM,Marketing,74.1935,17.2043,8.6022,LM,Gestão e Planeamento em Turismo,10.7527,16.1290,73.1183,0.9300,20.4301
+Gestão,LM:Marketing|LM:Fisioterapia,LM,Marketing,72.9412,18.8235,8.2353,LM,Fisioterapia,8.2353,8.2353,83.5294,0.8500,12.9412
+Gestão,LM:Administração Pública|LM:Eng. e Gestão Industrial,LM,Administração Pública,70.7317,20.7317,8.5366,LM,Eng. e Gestão Industrial,15.8537,14.6341,69.5122,0.8200,15.8537
+Gestão,LM:Marketing|LM:Ciências Biomédicas,LM,Marketing,61.8182,14.5455,23.6364,LM,Ciências Biomédicas,18.1818,12.7273,69.0909,0.5500,25.4545
+Gestão,LM:Marketing|LM:Eng. de Materiais,LM,Marketing,71.7949,10.2564,17.9487,LM,Eng. de Materiais,30.7692,10.2564,58.9744,0.3900,30.7692
+Gestão,LM:Marketing|LM:Eng. e Gestão Industrial,LM,Marketing,69.4444,22.2222,8.3333,LM,Eng. e Gestão Industrial,25.0000,27.7778,47.2222,0.3600,38.8889
+Gestão,LM:Administração Pública|LM:Economia,LM,Administração Pública,74.2857,5.7143,20.0000,LM,Economia,11.4286,2.8571,85.7143,0.3500,11.4286
+Gestão,LM:Marketing|LM:Eng. Civil,LM,Marketing,61.2903,22.5806,16.1290,LM,Eng. Civil,35.4839,12.9032,51.6129,0.3100,38.7097
+Gestão,LM:Administração Pública|LM:Eng. Computadores e Telemática,LM,Administração Pública,75.0000,10.0000,15.0000,LM,Eng. Computadores e Telemática,20.0000,15.0000,65.0000,0.2000,35.0000
+Gestão,LM:Marketing|LM:Eng. Computadores e Telemática,LM,Marketing,84.6154,0.0000,15.3846,LM,Eng. Computadores e Telemática,15.3846,7.6923,76.9231,0.1300,23.0769
+Gestão,LM:Marketing|LM:Economia,LM,Marketing,92.3077,7.6923,0.0000,LM,Economia,0.0000,7.6923,92.3077,0.1300,15.3846
+Gestão e Planeamento em Turismo,LM:Eng. Informática|LM:Gestão,LM,Eng. Informática,86.3724,6.1420,7.4856,LM,Gestão,65.1631,16.0269,18.8100,10.4200,69.1939
+Gestão e Planeamento em Turismo,LM:Administração Pública|LM:Gestão,LM,Administração Pública,83.0579,7.0248,9.9174,LM,Gestão,61.1570,15.2893,23.5537,2.4200,65.2893
+Gestão e Planeamento em Turismo,LM:Marketing|LM:Gestão,LM,Marketing,94.6237,3.2258,2.1505,LM,Gestão,73.1183,16.1290,10.7527,0.9300,77.4194
+Marketing,LM:Gestão|LM:Contabilidade,LM,Gestão,12.9213,16.2921,70.7865,LM,Contabilidade,5.6180,7.3034,87.0787,1.7800,7.8652
+Marketing,LM:Gestão|LM:Biotecnologia,LM,Gestão,18.9189,15.3153,65.7658,LM,Biotecnologia,11.7117,7.2072,81.0811,1.1100,10.8108
+Marketing,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,8.6022,17.2043,74.1935,LM,Gestão e Planeamento em Turismo,2.1505,3.2258,94.6237,0.9300,2.1505
+Marketing,LM:Gestão|LM:Fisioterapia,LM,Gestão,8.2353,18.8235,72.9412,LM,Fisioterapia,0.0000,0.0000,100.0000,0.8500,0.0000
+Marketing,LM:Gestão|LM:Ciências Biomédicas,LM,Gestão,23.6364,14.5455,61.8182,LM,Ciências Biomédicas,3.6364,5.4545,90.9091,0.5500,5.4545
+Marketing,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,17.9487,10.2564,71.7949,LM,Eng. de Materiais,17.9487,7.6923,74.3590,0.3900,10.2564
+Marketing,LM:Gestão|LM:Eng. e Gestão Industrial,LM,Gestão,8.3333,22.2222,69.4444,LM,Eng. e Gestão Industrial,5.5556,2.7778,91.6667,0.3600,5.5556
+Marketing,LM:Gestão|LM:Eng. Civil,LM,Gestão,16.1290,22.5806,61.2903,LM,Eng. Civil,9.6774,16.1290,74.1935,0.3100,12.9032
+Marketing,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,15.3846,0.0000,84.6154,LM,Eng. Computadores e Telemática,0.0000,0.0000,100.0000,0.1300,0.0000
+Marketing,LM:Gestão|LM:Economia,LM,Gestão,0.0000,7.6923,92.3077,LM,Economia,7.6923,0.0000,92.3077,0.1300,0.0000

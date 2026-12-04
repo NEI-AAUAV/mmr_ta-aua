@@ -3,10 +3,10 @@
     "global": {
       "draw": {
         "base_draw_rate": 0.05172413793103448,
-        "elo_sensitivity": 0.0028078833296228474,
-        "model_intercept": -2.505873280538101,
-        "model_coef_linear": -0.0028078833296228474,
-        "model_coef_quadratic": -3.7164747238350146e-06,
+        "elo_sensitivity": 0.0028078833296228483,
+        "model_intercept": -2.5058732805381014,
+        "model_coef_linear": -0.0028078833296228483,
+        "model_coef_quadratic": -3.7164747238350002e-06,
         "n_games": 290,
         "median_elo_diff": 102.5,
         "status": "calibrated"
@@ -16,7 +16,7 @@
         "margin_std": 5.387213511778385,
         "margin_elo_slope": 0.009598670477452033,
         "margin_elo_intercept": 6.1284409653018725,
-        "margin_elo_r2": 0.038434672106084276,
+        "margin_elo_r2": 0.03843467210608433,
         "mean_margin_small_diff": 6.730769230769231,
         "mean_margin_large_diff": 9.226666666666667,
         "n_games": 275,
@@ -37,10 +37,10 @@
     "division_1": {
       "draw": {
         "base_draw_rate": 0.06756756756756757,
-        "elo_sensitivity": 0.0006389765346442757,
-        "model_intercept": -2.1269360695211943,
-        "model_coef_linear": -0.0006389765346442757,
-        "model_coef_quadratic": -2.465572703174715e-05,
+        "elo_sensitivity": 0.0006389765346443436,
+        "model_intercept": -2.1269360695211827,
+        "model_coef_linear": -0.0006389765346443436,
+        "model_coef_quadratic": -2.4655727031746235e-05,
         "n_games": 148,
         "median_elo_diff": 101.0,
         "status": "calibrated"
@@ -71,10 +71,10 @@
     "division_2": {
       "draw": {
         "base_draw_rate": 0.035211267605633804,
-        "elo_sensitivity": 0.0005057359565322724,
-        "model_intercept": -3.291848376653341,
-        "model_coef_linear": -0.0005057359565322724,
-        "model_coef_quadratic": 1.657695429804495e-06,
+        "elo_sensitivity": 0.000505735956532254,
+        "model_intercept": -3.2918483766533417,
+        "model_coef_linear": -0.000505735956532254,
+        "model_coef_quadratic": 1.657695429804446e-06,
         "n_games": 142,
         "median_elo_diff": 108.0,
         "status": "calibrated"
@@ -176,8 +176,8 @@
       "margin": {
         "mean_margin": 5.625,
         "margin_std": 4.5992526566823875,
-        "margin_elo_slope": 0.0031356675651079166,
-        "margin_elo_intercept": 5.240959114963408,
+        "margin_elo_slope": 0.0031356675651079136,
+        "margin_elo_intercept": 5.240959114963409,
         "margin_elo_r2": 0.005012713653720303,
         "mean_margin_small_diff": 5.283950617283951,
         "mean_margin_large_diff": 6.04054054054054,
@@ -260,79 +260,79 @@
   "FUTEBOL DE 7 MASCULINO": {
     "global": {
       "draw": {
-        "base_draw_rate": 0.10526315789473684,
-        "elo_sensitivity": 0.010730864491743352,
-        "model_intercept": -2.5286039269729956,
-        "model_coef_linear": 0.010730864491743352,
-        "model_coef_quadratic": -4.035631152934591e-05,
-        "n_games": 304,
-        "median_elo_diff": 110.0,
+        "base_draw_rate": 0.10491803278688525,
+        "elo_sensitivity": 0.01181195774896863,
+        "model_intercept": -2.5945269357428034,
+        "model_coef_linear": 0.01181195774896863,
+        "model_coef_quadratic": -4.3705708976414166e-05,
+        "n_games": 305,
+        "median_elo_diff": 109.0,
         "status": "calibrated"
       },
       "margin": {
-        "mean_margin": 3.125,
-        "margin_std": 2.258765605109023,
-        "margin_elo_slope": 0.0013842527600352213,
-        "margin_elo_intercept": 2.9459886366388277,
-        "margin_elo_r2": 0.00426933874584453,
-        "mean_margin_small_diff": 3.1463414634146343,
+        "mean_margin": 3.1245421245421245,
+        "margin_std": 2.254637522555595,
+        "margin_elo_slope": 0.0013278982659079182,
+        "margin_elo_intercept": 2.9530486843915185,
+        "margin_elo_r2": 0.003928887361773798,
+        "mean_margin_small_diff": 3.16260162601626,
         "mean_margin_large_diff": 3.5555555555555554,
-        "n_games": 272,
+        "n_games": 273,
         "distribution": "poisson",
-        "lambda": 3.125,
+        "lambda": 3.1245421245421245,
         "status": "calibrated"
       },
       "goals": {
-        "base_goals_per_team": 2.5,
-        "base_goals_per_team_std": 2.2667505144450377,
-        "total_goals_mean": 5.0,
-        "total_goals_std": 2.692582403567252,
+        "base_goals_per_team": 2.49672131147541,
+        "base_goals_per_team_std": 2.265382189237903,
+        "total_goals_mean": 4.99344262295082,
+        "total_goals_std": 2.690594964520174,
         "dispersion_k": 3.0,
-        "n_games": 304,
+        "n_games": 305,
         "status": "calibrated"
       }
     },
     "division_1": {
       "draw": {
-        "base_draw_rate": 0.1111111111111111,
-        "elo_sensitivity": 0.018045515634403077,
-        "model_intercept": -2.901918969100846,
-        "model_coef_linear": 0.018045515634403077,
-        "model_coef_quadratic": -6.0974563181416334e-05,
-        "n_games": 153,
-        "median_elo_diff": 106.0,
+        "base_draw_rate": 0.11038961038961038,
+        "elo_sensitivity": 0.02067972735489574,
+        "model_intercept": -3.072457502933538,
+        "model_coef_linear": 0.02067972735489574,
+        "model_coef_quadratic": -6.90837664121572e-05,
+        "n_games": 154,
+        "median_elo_diff": 105.0,
         "status": "calibrated"
       },
       "margin": {
         "mean_margin": 3.0,
-        "margin_std": 2.124783726018472,
-        "margin_elo_slope": 0.00431127505959013,
-        "margin_elo_intercept": 2.4430213029632455,
-        "margin_elo_r2": 0.05091377110274926,
-        "mean_margin_small_diff": 2.6507936507936507,
+        "margin_std": 2.117014838119355,
+        "margin_elo_slope": 0.00421757752674366,
+        "margin_elo_intercept": 2.4567944856978694,
+        "margin_elo_r2": 0.048666998008108836,
+        "mean_margin_small_diff": 2.6825396825396823,
         "mean_margin_large_diff": 3.9696969696969697,
-        "n_games": 136,
+        "n_games": 137,
         "distribution": "poisson",
         "lambda": 3.0,
         "status": "calibrated"
       },
       "goals": {
-        "base_goals_per_team": 2.3333333333333335,
-        "base_goals_per_team_std": 2.140490445296411,
-        "total_goals_mean": 4.666666666666667,
-        "total_goals_std": 2.5127127751090215,
+        "base_goals_per_team": 2.3279220779220777,
+        "base_goals_per_team_std": 2.13799872296096,
+        "total_goals_mean": 4.6558441558441555,
+        "total_goals_std": 2.508116357752225,
         "dispersion_k": 3.0,
-        "n_games": 153,
+        "n_games": 154,
         "status": "calibrated"
       }
     },
     "division_2": {
       "draw": {
         "base_draw_rate": 0.09933774834437085,
-        "elo_sensitivity": 0.004298711527569959,
-        "model_intercept": -2.2144362783827067,
-        "model_coef_linear": 0.004298711527569959,
-        "model_coef_quadratic": -2.278163322063884e-05,
+        "elo_sensitivity": 0.0042131035361973835,
+        "model_intercept": -2.210411930643457,
+        "model_coef_linear": 0.0042131035361973835,
+        "model_coef_quadratic": -2.247264593519971e-05,
         "n_games": 151,
         "median_elo_diff": 115.0,
         "status": "calibrated"
@@ -340,9 +340,9 @@
       "margin": {
         "mean_margin": 3.25,
         "margin_std": 2.3786736294191595,
-        "margin_elo_slope": -0.0021099004212245245,
-        "margin_elo_intercept": 3.5231235067327775,
-        "margin_elo_r2": 0.008157870342103007,
+        "margin_elo_slope": -0.002117956961075194,
+        "margin_elo_intercept": 3.5242754264592375,
+        "margin_elo_r2": 0.00823237072199598,
         "mean_margin_small_diff": 3.6666666666666665,
         "mean_margin_large_diff": 3.1,
         "n_games": 136,
@@ -429,10 +429,10 @@
     "global": {
       "draw": {
         "base_draw_rate": 0.09930715935334873,
-        "elo_sensitivity": 0.0016258289941551572,
-        "model_intercept": -1.739867527534252,
-        "model_coef_linear": -0.0016258289941551572,
-        "model_coef_quadratic": -1.7638213626830177e-05,
+        "elo_sensitivity": 0.0016258289941551726,
+        "model_intercept": -1.739867527534251,
+        "model_coef_linear": -0.0016258289941551726,
+        "model_coef_quadratic": -1.7638213626830065e-05,
         "n_games": 433,
         "median_elo_diff": 108.0,
         "status": "calibrated"
@@ -463,10 +463,10 @@
     "division_1": {
       "draw": {
         "base_draw_rate": 0.09815950920245399,
-        "elo_sensitivity": 0.008602303414967262,
-        "model_intercept": -2.621685543912647,
-        "model_coef_linear": 0.008602303414967262,
-        "model_coef_quadratic": -2.903577601766492e-05,
+        "elo_sensitivity": 0.008602303414932164,
+        "model_intercept": -2.621685543941142,
+        "model_coef_linear": 0.008602303414932164,
+        "model_coef_quadratic": -2.9035776016741418e-05,
         "n_games": 163,
         "median_elo_diff": 106.0,
         "status": "calibrated"
@@ -497,10 +497,10 @@
     "division_2": {
       "draw": {
         "base_draw_rate": 0.1,
-        "elo_sensitivity": 0.005597310850756926,
-        "model_intercept": -1.34251396567679,
-        "model_coef_linear": -0.005597310850756926,
-        "model_coef_quadratic": -2.513015237523778e-05,
+        "elo_sensitivity": 0.005597310850759212,
+        "model_intercept": -1.3425139656767975,
+        "model_coef_linear": -0.005597310850759212,
+        "model_coef_quadratic": -2.5130152375217843e-05,
         "n_games": 270,
         "median_elo_diff": 108.0,
         "status": "calibrated"
@@ -602,9 +602,9 @@
       "margin": {
         "mean_margin": 1.7185792349726776,
         "margin_std": 0.4496922481417252,
-        "margin_elo_slope": 0.0010357682925556703,
-        "margin_elo_intercept": 1.5788778640382222,
-        "margin_elo_r2": 0.06912247820064474,
+        "margin_elo_slope": 0.0010357682925556699,
+        "margin_elo_intercept": 1.5788778640382224,
+        "margin_elo_r2": 0.06912247820064445,
         "mean_margin_small_diff": 1.622093023255814,
         "mean_margin_large_diff": 1.9080459770114941,
         "n_games": 366,
