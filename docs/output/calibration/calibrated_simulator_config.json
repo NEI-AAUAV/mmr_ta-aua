@@ -1,25 +1,25 @@
 {
   "ANDEBOL MISTO": {
     "sport_type": "andebol",
-    "base_goals": 20.136206896551723,
-    "base_goals_std": 6.956544878519004,
-    "dispersion_k": 14.349095216910086,
-    "base_draw_rate": 0.05172413793103448,
-    "draw_elo_sensitivity": 0.0028078833296228483,
+    "base_goals": 20.117346938775512,
+    "base_goals_std": 6.97430939955505,
+    "dispersion_k": 14.188497039965712,
+    "base_draw_rate": 0.05442176870748299,
+    "draw_elo_sensitivity": 0.003739542663416369,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5058732805381014,
-      "coef_linear": -0.0028078833296228483,
-      "coef_quadratic": -3.7164747238350002e-06
+      "intercept": -2.3974761168778778,
+      "coef_linear": -0.003739542663416369,
+      "coef_quadratic": -1.7125210636217973e-06
     },
-    "margin_elo_slope": 0.009598670477452033,
-    "margin_elo_intercept": 6.1284409653018725,
+    "margin_elo_slope": 0.010001471217552618,
+    "margin_elo_intercept": 6.090341731921693,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
-        "base_goals": 21.85135135135135,
-        "dispersion_k": 18.195722974571677,
-        "base_draw_rate": 0.06756756756756757
+        "base_goals": 21.769736842105264,
+        "dispersion_k": 17.548623209194314,
+        "base_draw_rate": 0.07236842105263158
       },
       "2": {
         "base_goals": 18.348591549295776,
@@ -67,8 +67,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0031356675651079136,
-    "margin_elo_intercept": 5.240959114963409,
+    "margin_elo_slope": 0.0031356675651079166,
+    "margin_elo_intercept": 5.240959114963408,
     "elo_adjustment_limit": 0.5,
     "base_score": 9.915625,
     "sigma": 4.729799769480205,
@@ -91,14 +91,14 @@
     "base_goals_std": 2.265382189237903,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10491803278688525,
-    "draw_elo_sensitivity": 0.01181195774896863,
+    "draw_elo_sensitivity": 0.01181195774896862,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5945269357428034,
-      "coef_linear": 0.01181195774896863,
-      "coef_quadratic": -4.3705708976414166e-05
+      "intercept": -2.5945269357428025,
+      "coef_linear": 0.01181195774896862,
+      "coef_quadratic": -4.3705708976414126e-05
     },
-    "margin_elo_slope": 0.0013278982659079182,
+    "margin_elo_slope": 0.0013278982659079193,
     "margin_elo_intercept": 2.9530486843915185,
     "elo_adjustment_limit": 1.0,
     "division_params": {
@@ -144,12 +144,12 @@
     "base_goals_std": 2.8017797673797884,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.09930715935334873,
-    "draw_elo_sensitivity": 0.0016258289941551726,
+    "draw_elo_sensitivity": 0.0016258289941551572,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -1.739867527534251,
-      "coef_linear": -0.0016258289941551726,
-      "coef_quadratic": -1.7638213626830065e-05
+      "intercept": -1.739867527534252,
+      "coef_linear": -0.0016258289941551572,
+      "coef_quadratic": -1.7638213626830177e-05
     },
     "margin_elo_slope": 0.005651840423543983,
     "margin_elo_intercept": 2.9531416240934716,
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0010357682925556699,
-    "margin_elo_intercept": 1.5788778640382224,
+    "margin_elo_slope": 0.0010357682925556703,
+    "margin_elo_intercept": 1.5788778640382222,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -213,8 +213,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.000532235133238348,
-    "margin_elo_intercept": 1.625262467981778,
+    "margin_elo_slope": 0.0005224846485300269,
+    "margin_elo_intercept": 1.6268727746345581,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
