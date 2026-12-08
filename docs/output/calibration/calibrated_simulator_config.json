@@ -169,8 +169,8 @@
   },
   "VOLEIBOL FEMININO": {
     "sport_type": "volei",
-    "base_goals": 1.1407103825136613,
-    "base_goals_std": 0.9162369812113009,
+    "base_goals": 1.1392572944297081,
+    "base_goals_std": 0.9172513894884049,
     "dispersion_k": 10.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0010357682925556703,
-    "margin_elo_intercept": 1.5788778640382222,
+    "margin_elo_slope": 0.0009559984191841628,
+    "margin_elo_intercept": 1.595144007323574,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -189,12 +189,12 @@
     "elo_divisor": 600,
     "division_params": {
       "1": {
-        "base_goals": 1.1130952380952381,
+        "base_goals": 1.115606936416185,
         "dispersion_k": 10.0,
         "base_draw_rate": 0.0
       },
       "2": {
-        "base_goals": 1.1641414141414141,
+        "base_goals": 1.1593137254901962,
         "dispersion_k": 10.0,
         "base_draw_rate": 0.0
       }
@@ -213,8 +213,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0005224846485300269,
-    "margin_elo_intercept": 1.6268727746345581,
+    "margin_elo_slope": 0.0005248828042166683,
+    "margin_elo_intercept": 1.626515565986231,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
