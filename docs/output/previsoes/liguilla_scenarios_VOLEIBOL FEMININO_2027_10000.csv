@@ -1,19 +1,4 @@
 ﻿team,scenario_key,stage_game1,opponent_game1,p_win_game1,p_draw_game1,p_loss_game1,stage_game2,opponent_game2,p_win_game2,p_draw_game2,p_loss_game2,p_cenario,p_passa_cenario_cond
-Administração Pública,LM:Eng. Mecânica|LM:Design,LM,Eng. Mecânica,11.2773,0.0000,88.7227,LM,Design,0.5684,0.0000,99.4316,33.4300,0.5684
-Administração Pública,LM:Eng. Mecânica|LM:Gestão,LM,Eng. Mecânica,10.5373,0.0000,89.4627,LM,Gestão,2.9155,0.0000,97.0845,24.0100,2.7072
-Administração Pública,LM:Eng. Mecânica|LM:Eng. Informática,LM,Eng. Mecânica,11.0487,0.0000,88.9513,LM,Eng. Informática,0.8427,0.0000,99.1573,21.3600,0.8427
-Administração Pública,LM:Eng. Mecânica|LM:Eng. Civil,LM,Eng. Mecânica,10.6539,0.0000,89.3461,LM,Eng. Civil,0.9552,0.0000,99.0448,13.6100,0.9552
-Administração Pública,LM:Eng. Mecânica|LM:Gestão e Planeamento em Turismo,LM,Eng. Mecânica,12.0370,0.0000,87.9630,LM,Gestão e Planeamento em Turismo,0.2646,0.0000,99.7354,7.5600,0.2646
-Administração Pública,LM:Eng. Mecânica|LM:Biologia,LM,Eng. Mecânica,33.3333,0.0000,66.6667,LM,Biologia,0.0000,0.0000,100.0000,0.0300,0.0000
-Biologia,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,100.0000,0.0000,0.0000,LM,Eng. Mecânica,100.0000,0.0000,0.0000,0.0300,100.0000
-Design,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,99.4316,0.0000,0.5684,LM,Eng. Mecânica,90.8166,0.0000,9.1834,33.4300,90.2483
-Eng. Civil,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,99.0448,0.0000,0.9552,LM,Eng. Mecânica,83.7619,0.0000,16.2381,13.6100,82.8802
-Eng. Informática,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,99.1573,0.0000,0.8427,LM,Eng. Mecânica,82.1629,0.0000,17.8371,21.3600,81.3202
-Eng. Mecânica,LM:Administração Pública|LM:Design,LM,Administração Pública,88.7227,0.0000,11.2773,LM,Design,9.1834,0.0000,90.8166,33.4300,9.1834
-Eng. Mecânica,LM:Administração Pública|LM:Gestão,LM,Administração Pública,89.4627,0.0000,10.5373,LM,Gestão,33.9025,0.0000,66.0975,24.0100,33.3195
-Eng. Mecânica,LM:Administração Pública|LM:Eng. Informática,LM,Administração Pública,88.9513,0.0000,11.0487,LM,Eng. Informática,17.8371,0.0000,82.1629,21.3600,17.8371
-Eng. Mecânica,LM:Administração Pública|LM:Eng. Civil,LM,Administração Pública,89.3461,0.0000,10.6539,LM,Eng. Civil,16.2381,0.0000,83.7619,13.6100,16.1646
-Eng. Mecânica,LM:Administração Pública|LM:Gestão e Planeamento em Turismo,LM,Administração Pública,87.9630,0.0000,12.0370,LM,Gestão e Planeamento em Turismo,3.0423,0.0000,96.9577,7.5600,3.0423
-Eng. Mecânica,LM:Administração Pública|LM:Biologia,LM,Administração Pública,66.6667,0.0000,33.3333,LM,Biologia,0.0000,0.0000,100.0000,0.0300,0.0000
-Gestão,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,97.0845,0.0000,2.9155,LM,Eng. Mecânica,66.0975,0.0000,33.9025,24.0100,63.9733
-Gestão e Planeamento em Turismo,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,99.7354,0.0000,0.2646,LM,Eng. Mecânica,96.9577,0.0000,3.0423,7.5600,96.6931
+Administração Pública,LM:Eng. Mecânica|LM:Eng. Informática,LM,Eng. Mecânica,10.7700,0.0000,89.2300,LM,Eng. Informática,1.2100,0.0000,98.7900,100.0000,1.2100
+Eng. Informática,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,98.7900,0.0000,1.2100,LM,Eng. Mecânica,81.3300,0.0000,18.6700,100.0000,80.2900
+Eng. Mecânica,LM:Administração Pública|LM:Eng. Informática,LM,Administração Pública,89.2300,0.0000,10.7700,LM,Eng. Informática,18.6700,0.0000,81.3300,100.0000,18.5000

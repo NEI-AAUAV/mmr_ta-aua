@@ -5,14 +5,14 @@
     "base_goals_std": 6.97430939955505,
     "dispersion_k": 14.188497039965712,
     "base_draw_rate": 0.05442176870748299,
-    "draw_elo_sensitivity": 0.003739542663416369,
+    "draw_elo_sensitivity": 0.0037395426634163663,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.3974761168778778,
-      "coef_linear": -0.003739542663416369,
-      "coef_quadratic": -1.7125210636217973e-06
+      "intercept": -2.397476116877878,
+      "coef_linear": -0.0037395426634163663,
+      "coef_quadratic": -1.712521063621799e-06
     },
-    "margin_elo_slope": 0.010001471217552618,
+    "margin_elo_slope": 0.01000147121755262,
     "margin_elo_intercept": 6.090341731921693,
     "elo_adjustment_limit": 0.45,
     "division_params": {
@@ -67,8 +67,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0031356675651079166,
-    "margin_elo_intercept": 5.240959114963408,
+    "margin_elo_slope": 0.0031356675651079136,
+    "margin_elo_intercept": 5.240959114963409,
     "elo_adjustment_limit": 0.5,
     "base_score": 9.915625,
     "sigma": 4.729799769480205,
@@ -91,14 +91,14 @@
     "base_goals_std": 2.265382189237903,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10491803278688525,
-    "draw_elo_sensitivity": 0.01181195774896862,
+    "draw_elo_sensitivity": 0.01181195774896863,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5945269357428025,
-      "coef_linear": 0.01181195774896862,
-      "coef_quadratic": -4.3705708976414126e-05
+      "intercept": -2.5945269357428034,
+      "coef_linear": 0.01181195774896863,
+      "coef_quadratic": -4.3705708976414166e-05
     },
-    "margin_elo_slope": 0.0013278982659079193,
+    "margin_elo_slope": 0.0013278982659079182,
     "margin_elo_intercept": 2.9530486843915185,
     "elo_adjustment_limit": 1.0,
     "division_params": {
@@ -144,12 +144,12 @@
     "base_goals_std": 2.8017797673797884,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.09930715935334873,
-    "draw_elo_sensitivity": 0.0016258289941551572,
+    "draw_elo_sensitivity": 0.0016258289941551726,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -1.739867527534252,
-      "coef_linear": -0.0016258289941551572,
-      "coef_quadratic": -1.7638213626830177e-05
+      "intercept": -1.739867527534251,
+      "coef_linear": -0.0016258289941551726,
+      "coef_quadratic": -1.7638213626830065e-05
     },
     "margin_elo_slope": 0.005651840423543983,
     "margin_elo_intercept": 2.9531416240934716,
@@ -169,8 +169,8 @@
   },
   "VOLEIBOL FEMININO": {
     "sport_type": "volei",
-    "base_goals": 1.1392572944297081,
-    "base_goals_std": 0.9172513894884049,
+    "base_goals": 1.1370757180156659,
+    "base_goals_std": 0.9187679410573837,
     "dispersion_k": 10.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0009559984191841628,
-    "margin_elo_intercept": 1.595144007323574,
+    "margin_elo_slope": 0.0009681991208825493,
+    "margin_elo_intercept": 1.5969264047888012,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -189,7 +189,7 @@
     "elo_divisor": 600,
     "division_params": {
       "1": {
-        "base_goals": 1.115606936416185,
+        "base_goals": 1.111731843575419,
         "dispersion_k": 10.0,
         "base_draw_rate": 0.0
       },
