@@ -13,6 +13,7 @@
       "tie_type": "mini_league",
       "tied_teams": [
         "Economia",
+        "Marketing",
         "Eng. Biomédica",
         "Matemática",
         "Eng. Civil"
@@ -65,8 +66,20 @@
           }
         },
         {
-          "team": "Economia",
+          "team": "Marketing",
           "rank_in_tiebreak": 4,
+          "criteria_values": {
+            "faltas_comparencia": 0,
+            "diferenca_golos": 8,
+            "pontos_h2h": 0,
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "golos_marcados": 13
+          }
+        },
+        {
+          "team": "Economia",
+          "rank_in_tiebreak": 5,
           "criteria_values": {
             "faltas_comparencia": 0,
             "diferenca_golos": 5,
@@ -89,7 +102,6 @@
       "tie_type": "mini_league",
       "tied_teams": [
         "Eng. e Gestão Industrial",
-        "Marketing",
         "Eng. Informática",
         "Biologia"
       ],
@@ -109,28 +121,16 @@
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 9,
+            "diferenca_golos": 8,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 9
-          }
-        },
-        {
-          "team": "Marketing",
-          "rank_in_tiebreak": 2,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "diferenca_golos": 7,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "golos_marcados": 8
+            "golos_marcados": 13
           }
         },
         {
           "team": "Biologia",
-          "rank_in_tiebreak": 3,
+          "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
             "diferenca_golos": 0,
@@ -142,7 +142,7 @@
         },
         {
           "team": "Eng. e Gestão Industrial",
-          "rank_in_tiebreak": 4,
+          "rank_in_tiebreak": 3,
           "criteria_values": {
             "faltas_comparencia": 0,
             "diferenca_golos": -1,
@@ -267,6 +267,7 @@
       "tie_points": 6,
       "tied_teams": [
         "Economia",
+        "Marketing",
         "Eng. Biomédica",
         "Matemática",
         "Eng. Civil"
@@ -300,6 +301,7 @@
       "tie_points": 6,
       "tied_teams": [
         "Economia",
+        "Marketing",
         "Eng. Biomédica",
         "Matemática",
         "Eng. Civil"
@@ -333,6 +335,7 @@
       "tie_points": 6,
       "tied_teams": [
         "Economia",
+        "Marketing",
         "Eng. Biomédica",
         "Matemática",
         "Eng. Civil"
@@ -358,6 +361,40 @@
       "rank_in_tiebreak": 3,
       "final_position": 3
     },
+    "geral::Marketing": {
+      "event_id": 1,
+      "ranking_key": "geral",
+      "team": "Marketing",
+      "tie_type": "mini_league",
+      "tie_points": 6,
+      "tied_teams": [
+        "Economia",
+        "Marketing",
+        "Eng. Biomédica",
+        "Matemática",
+        "Eng. Civil"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": 8,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 13
+      },
+      "rank_in_tiebreak": 4,
+      "final_position": 4
+    },
     "geral::Economia": {
       "event_id": 1,
       "ranking_key": "geral",
@@ -366,6 +403,7 @@
       "tie_points": 6,
       "tied_teams": [
         "Economia",
+        "Marketing",
         "Eng. Biomédica",
         "Matemática",
         "Eng. Civil"
@@ -388,8 +426,8 @@
         "golos_marcados_h2h": 0,
         "golos_marcados": 6
       },
-      "rank_in_tiebreak": 4,
-      "final_position": 4
+      "rank_in_tiebreak": 5,
+      "final_position": 5
     },
     "geral::Eng. Informática": {
       "event_id": 2,
@@ -399,7 +437,6 @@
       "tie_points": 3,
       "tied_teams": [
         "Eng. e Gestão Industrial",
-        "Marketing",
         "Eng. Informática",
         "Biologia"
       ],
@@ -415,46 +452,13 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": 9,
+        "diferenca_golos": 8,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 9
+        "golos_marcados": 13
       },
       "rank_in_tiebreak": 1,
-      "final_position": 5
-    },
-    "geral::Marketing": {
-      "event_id": 2,
-      "ranking_key": "geral",
-      "team": "Marketing",
-      "tie_type": "mini_league",
-      "tie_points": 3,
-      "tied_teams": [
-        "Eng. e Gestão Industrial",
-        "Marketing",
-        "Eng. Informática",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": 7,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 8
-      },
-      "rank_in_tiebreak": 2,
       "final_position": 6
     },
     "geral::Biologia": {
@@ -465,7 +469,6 @@
       "tie_points": 3,
       "tied_teams": [
         "Eng. e Gestão Industrial",
-        "Marketing",
         "Eng. Informática",
         "Biologia"
       ],
@@ -487,7 +490,7 @@
         "golos_marcados_h2h": 0,
         "golos_marcados": 4
       },
-      "rank_in_tiebreak": 3,
+      "rank_in_tiebreak": 2,
       "final_position": 7
     },
     "geral::Eng. e Gestão Industrial": {
@@ -498,7 +501,6 @@
       "tie_points": 3,
       "tied_teams": [
         "Eng. e Gestão Industrial",
-        "Marketing",
         "Eng. Informática",
         "Biologia"
       ],
@@ -520,7 +522,7 @@
         "golos_marcados_h2h": 0,
         "golos_marcados": 6
       },
-      "rank_in_tiebreak": 4,
+      "rank_in_tiebreak": 3,
       "final_position": 8
     },
     "geral::Eng. Mecânica": {

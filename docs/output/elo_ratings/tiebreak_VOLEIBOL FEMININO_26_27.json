@@ -23,7 +23,7 @@
         "diferenca_golos",
         "golos_marcados"
       ],
-      "deciding_criterion": "diferenca_golos",
+      "deciding_criterion": "golos_marcados",
       "used_global_fallback": true,
       "standings": [
         {
@@ -34,7 +34,7 @@
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "diferenca_golos": 3,
+            "diferenca_golos": 1,
             "golos_marcados": 7
           }
         },
@@ -62,9 +62,9 @@
       "tie_points": 7,
       "tie_type": "mini_league",
       "tied_teams": [
+        "Biologia",
         "Eng. Civil",
-        "Gestão",
-        "Biologia"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -125,8 +125,8 @@
       "tie_points": 5,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Ciências Biomédicas B",
-        "Música"
+        "Música",
+        "Ciências Biomédicas B"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -140,7 +140,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Ciências Biomédicas B",
+          "team": "Música",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -152,7 +152,7 @@
           }
         },
         {
-          "team": "Música",
+          "team": "Ciências Biomédicas B",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -175,8 +175,8 @@
       "tie_points": 4,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. Biomédica",
-        "Administração Pública"
+        "Administração Pública",
+        "Eng. Biomédica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -190,7 +190,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Eng. Biomédica",
+          "team": "Administração Pública",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -202,7 +202,7 @@
           }
         },
         {
-          "team": "Administração Pública",
+          "team": "Eng. Biomédica",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -225,8 +225,8 @@
       "tie_points": 3,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. de Materiais",
-        "Eng. Química"
+        "Eng. Química",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -586,14 +586,14 @@
         "diferenca_golos",
         "golos_marcados"
       ],
-      "deciding_criterion": "diferenca_golos",
+      "deciding_criterion": "golos_marcados",
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "diferenca_golos": 3,
+        "diferenca_golos": 1,
         "golos_marcados": 7
       },
       "rank_in_tiebreak": 1,
@@ -617,7 +617,7 @@
         "diferenca_golos",
         "golos_marcados"
       ],
-      "deciding_criterion": "diferenca_golos",
+      "deciding_criterion": "golos_marcados",
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
@@ -637,9 +637,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
+        "Biologia",
         "Eng. Civil",
-        "Gestão",
-        "Biologia"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -669,9 +669,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
+        "Biologia",
         "Eng. Civil",
-        "Gestão",
-        "Biologia"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -701,9 +701,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
+        "Biologia",
         "Eng. Civil",
-        "Gestão",
-        "Biologia"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -726,15 +726,15 @@
       "rank_in_tiebreak": 3,
       "final_position": 8
     },
-    "2ª Divisão - Grupo A::Ciências Biomédicas B": {
+    "2ª Divisão - Grupo A::Música": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Ciências Biomédicas B",
+      "team": "Música",
       "tie_type": "head_to_head",
       "tie_points": 5,
       "tied_teams": [
-        "Ciências Biomédicas B",
-        "Música"
+        "Música",
+        "Ciências Biomédicas B"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -757,15 +757,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 1
     },
-    "2ª Divisão - Grupo A::Música": {
+    "2ª Divisão - Grupo A::Ciências Biomédicas B": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Música",
+      "team": "Ciências Biomédicas B",
       "tie_type": "head_to_head",
       "tie_points": 5,
       "tied_teams": [
-        "Ciências Biomédicas B",
-        "Música"
+        "Música",
+        "Ciências Biomédicas B"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -788,15 +788,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 2
     },
-    "2ª Divisão - Grupo A::Eng. Biomédica": {
+    "2ª Divisão - Grupo A::Administração Pública": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Eng. Biomédica",
+      "team": "Administração Pública",
       "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Eng. Biomédica",
-        "Administração Pública"
+        "Administração Pública",
+        "Eng. Biomédica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -819,15 +819,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 3
     },
-    "2ª Divisão - Grupo A::Administração Pública": {
+    "2ª Divisão - Grupo A::Eng. Biomédica": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Administração Pública",
+      "team": "Eng. Biomédica",
       "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Eng. Biomédica",
-        "Administração Pública"
+        "Administração Pública",
+        "Eng. Biomédica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -857,8 +857,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Eng. de Materiais",
-        "Eng. Química"
+        "Eng. Química",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -888,8 +888,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Eng. de Materiais",
-        "Eng. Química"
+        "Eng. Química",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",

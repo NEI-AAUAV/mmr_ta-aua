@@ -2,18 +2,18 @@
   "ANDEBOL MISTO": {
     "sport_type": "andebol",
     "base_goals": 20.117346938775512,
-    "base_goals_std": 6.97430939955505,
-    "dispersion_k": 14.188497039965712,
+    "base_goals_std": 6.974309399555049,
+    "dispersion_k": 14.188497039965716,
     "base_draw_rate": 0.05442176870748299,
-    "draw_elo_sensitivity": 0.003739542663416369,
+    "draw_elo_sensitivity": 0.005561136612144518,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.3974761168778778,
-      "coef_linear": -0.003739542663416369,
-      "coef_quadratic": -1.7125210636217973e-06
+      "intercept": -2.4009940345008065,
+      "coef_linear": -0.005561136612144518,
+      "coef_quadratic": 8.555366266560104e-06
     },
-    "margin_elo_slope": 0.010001471217552618,
-    "margin_elo_intercept": 6.090341731921693,
+    "margin_elo_slope": 0.01625949683391902,
+    "margin_elo_intercept": 5.287068132327296,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
@@ -41,8 +41,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.009360755987652937,
-    "margin_elo_intercept": 7.21723901535103,
+    "margin_elo_slope": 0.01209700195278917,
+    "margin_elo_intercept": 6.846744273381457,
     "elo_adjustment_limit": 0.5,
     "base_score": 8.747863247863247,
     "sigma": 6.1464060555825855,
@@ -67,8 +67,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0031356675651079166,
-    "margin_elo_intercept": 5.240959114963408,
+    "margin_elo_slope": 0.0031356675651079136,
+    "margin_elo_intercept": 5.240959114963409,
     "elo_adjustment_limit": 0.5,
     "base_score": 9.915625,
     "sigma": 4.729799769480205,
@@ -91,15 +91,15 @@
     "base_goals_std": 2.265382189237903,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10491803278688525,
-    "draw_elo_sensitivity": 0.01181195774896862,
+    "draw_elo_sensitivity": 0.008252108932110404,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5945269357428025,
-      "coef_linear": 0.01181195774896862,
-      "coef_quadratic": -4.3705708976414126e-05
+      "intercept": -2.530270249153144,
+      "coef_linear": 0.008252108932110404,
+      "coef_quadratic": -2.5488971927118052e-05
     },
-    "margin_elo_slope": 0.0013278982659079193,
-    "margin_elo_intercept": 2.9530486843915185,
+    "margin_elo_slope": 0.0015692364422412268,
+    "margin_elo_intercept": 2.9077863113535733,
     "elo_adjustment_limit": 1.0,
     "division_params": {
       "1": {
@@ -116,10 +116,10 @@
   },
   "FUTSAL FEMININO": {
     "sport_type": "futsal",
-    "base_goals": 3.6880341880341883,
-    "base_goals_std": 3.766829186263866,
+    "base_goals": 3.694915254237288,
+    "base_goals_std": 3.75185485104723,
     "dispersion_k": 3.0,
-    "base_draw_rate": 0.02564102564102564,
+    "base_draw_rate": 0.025423728813559324,
     "draw_elo_sensitivity": 0.001,
     "draw_multiplier": 1.4,
     "draw_model": {
@@ -127,38 +127,38 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.007638764822948714,
-    "margin_elo_intercept": 4.485171494498501,
+    "margin_elo_slope": 0.00390780622410391,
+    "margin_elo_intercept": 4.916760086547018,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
-        "base_goals": 3.6880341880341883,
+        "base_goals": 3.694915254237288,
         "dispersion_k": 3.0,
-        "base_draw_rate": 0.02564102564102564
+        "base_draw_rate": 0.025423728813559324
       }
     }
   },
   "FUTSAL MASCULINO": {
     "sport_type": "futsal",
-    "base_goals": 3.3620689655172415,
-    "base_goals_std": 2.8330861844598183,
+    "base_goals": 3.3623853211009176,
+    "base_goals_std": 2.83075472125273,
     "dispersion_k": 3.0,
-    "base_draw_rate": 0.09885057471264368,
-    "draw_elo_sensitivity": 0.0016671933305883273,
+    "base_draw_rate": 0.09862385321100918,
+    "draw_elo_sensitivity": 0.006657241855657195,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -1.739298531106836,
-      "coef_linear": -0.0016671933305883273,
-      "coef_quadratic": -1.763228560196476e-05
+      "intercept": -2.2596720903032317,
+      "coef_linear": 0.006657241855657195,
+      "coef_quadratic": -3.4692325362803003e-05
     },
-    "margin_elo_slope": 0.006040079133480029,
-    "margin_elo_intercept": 2.93018785351528,
+    "margin_elo_slope": 0.005194151220676115,
+    "margin_elo_intercept": 2.9984293989243342,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
-        "base_goals": 3.128834355828221,
-        "dispersion_k": 3.8423470669049977,
-        "base_draw_rate": 0.09815950920245399
+        "base_goals": 3.1310975609756095,
+        "dispersion_k": 3.8819188599316163,
+        "base_draw_rate": 0.0975609756097561
       },
       "2": {
         "base_goals": 3.5018382352941178,
@@ -169,8 +169,8 @@
   },
   "VOLEIBOL FEMININO": {
     "sport_type": "volei",
-    "base_goals": 1.1370757180156659,
-    "base_goals_std": 0.9187679410573837,
+    "base_goals": 1.13671875,
+    "base_goals_std": 0.9190153608065741,
     "dispersion_k": 10.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0009681991208825509,
-    "margin_elo_intercept": 1.596926404788801,
+    "margin_elo_slope": 0.000684470973661034,
+    "margin_elo_intercept": 1.6269006742725631,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -189,7 +189,7 @@
     "elo_divisor": 600,
     "division_params": {
       "1": {
-        "base_goals": 1.111731843575419,
+        "base_goals": 1.1111111111111112,
         "dispersion_k": 10.0,
         "base_draw_rate": 0.0
       },
@@ -213,8 +213,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.000532235133238348,
-    "margin_elo_intercept": 1.625262467981778,
+    "margin_elo_slope": 0.0003472843693946047,
+    "margin_elo_intercept": 1.6496266635929708,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
