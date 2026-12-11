@@ -62,9 +62,9 @@
       "tie_points": 7,
       "tie_type": "mini_league",
       "tied_teams": [
+        "Gestão",
         "Biologia",
-        "Eng. Civil",
-        "Gestão"
+        "Eng. Civil"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -175,8 +175,8 @@
       "tie_points": 4,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Administração Pública",
-        "Eng. Biomédica"
+        "Eng. Biomédica",
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -190,7 +190,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Administração Pública",
+          "team": "Eng. Biomédica",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -202,7 +202,7 @@
           }
         },
         {
-          "team": "Eng. Biomédica",
+          "team": "Administração Pública",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -275,8 +275,8 @@
       "tie_points": 2,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Gestão Comercial",
-        "Línguas e Relações Empresariais"
+        "Línguas e Relações Empresariais",
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -290,7 +290,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Gestão Comercial",
+          "team": "Línguas e Relações Empresariais",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -302,7 +302,7 @@
           }
         },
         {
-          "team": "Línguas e Relações Empresariais",
+          "team": "Gestão Comercial",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -375,8 +375,8 @@
       "tie_points": 3,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Biotecnologia",
-        "Eng. Mecânica"
+        "Eng. Mecânica",
+        "Biotecnologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -390,7 +390,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Biotecnologia",
+          "team": "Eng. Mecânica",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -402,7 +402,7 @@
           }
         },
         {
-          "team": "Eng. Mecânica",
+          "team": "Biotecnologia",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -425,8 +425,8 @@
       "tie_points": 2,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "MTC",
-        "Marketing"
+        "Marketing",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -440,7 +440,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "MTC",
+          "team": "Marketing",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -452,7 +452,7 @@
           }
         },
         {
-          "team": "Marketing",
+          "team": "MTC",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -637,9 +637,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
+        "Gestão",
         "Biologia",
-        "Eng. Civil",
-        "Gestão"
+        "Eng. Civil"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -669,9 +669,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
+        "Gestão",
         "Biologia",
-        "Eng. Civil",
-        "Gestão"
+        "Eng. Civil"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -701,9 +701,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
+        "Gestão",
         "Biologia",
-        "Eng. Civil",
-        "Gestão"
+        "Eng. Civil"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -788,15 +788,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 2
     },
-    "2ª Divisão - Grupo A::Administração Pública": {
+    "2ª Divisão - Grupo A::Eng. Biomédica": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Administração Pública",
+      "team": "Eng. Biomédica",
       "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Administração Pública",
-        "Eng. Biomédica"
+        "Eng. Biomédica",
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -819,15 +819,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 3
     },
-    "2ª Divisão - Grupo A::Eng. Biomédica": {
+    "2ª Divisão - Grupo A::Administração Pública": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Eng. Biomédica",
+      "team": "Administração Pública",
       "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Administração Pública",
-        "Eng. Biomédica"
+        "Eng. Biomédica",
+        "Administração Pública"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -912,15 +912,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 6
     },
-    "2ª Divisão - Grupo A::Gestão Comercial": {
+    "2ª Divisão - Grupo A::Línguas e Relações Empresariais": {
       "event_id": 6,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Gestão Comercial",
+      "team": "Línguas e Relações Empresariais",
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "Gestão Comercial",
-        "Línguas e Relações Empresariais"
+        "Línguas e Relações Empresariais",
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -943,15 +943,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 7
     },
-    "2ª Divisão - Grupo A::Línguas e Relações Empresariais": {
+    "2ª Divisão - Grupo A::Gestão Comercial": {
       "event_id": 6,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Línguas e Relações Empresariais",
+      "team": "Gestão Comercial",
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "Gestão Comercial",
-        "Línguas e Relações Empresariais"
+        "Línguas e Relações Empresariais",
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1036,15 +1036,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 10
     },
-    "2ª Divisão - Grupo B::Biotecnologia": {
+    "2ª Divisão - Grupo B::Eng. Mecânica": {
       "event_id": 8,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Biotecnologia",
+      "team": "Eng. Mecânica",
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Biotecnologia",
-        "Eng. Mecânica"
+        "Eng. Mecânica",
+        "Biotecnologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1067,15 +1067,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 1
     },
-    "2ª Divisão - Grupo B::Eng. Mecânica": {
+    "2ª Divisão - Grupo B::Biotecnologia": {
       "event_id": 8,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Eng. Mecânica",
+      "team": "Biotecnologia",
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Biotecnologia",
-        "Eng. Mecânica"
+        "Eng. Mecânica",
+        "Biotecnologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1098,15 +1098,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 2
     },
-    "2ª Divisão - Grupo B::MTC": {
+    "2ª Divisão - Grupo B::Marketing": {
       "event_id": 9,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "MTC",
+      "team": "Marketing",
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "MTC",
-        "Marketing"
+        "Marketing",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1129,15 +1129,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 3
     },
-    "2ª Divisão - Grupo B::Marketing": {
+    "2ª Divisão - Grupo B::MTC": {
       "event_id": 9,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Marketing",
+      "team": "MTC",
       "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "MTC",
-        "Marketing"
+        "Marketing",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
