@@ -12,8 +12,8 @@
       "tie_points": 8,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Fisioterapia",
-        "Ciências Biomédicas"
+        "Ciências Biomédicas",
+        "Fisioterapia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -62,9 +62,9 @@
       "tie_points": 7,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Gestão",
+        "Eng. Civil",
         "Biologia",
-        "Eng. Civil"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -125,8 +125,8 @@
       "tie_points": 5,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Música",
-        "Ciências Biomédicas B"
+        "Ciências Biomédicas B",
+        "Música"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -140,7 +140,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Música",
+          "team": "Ciências Biomédicas B",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -152,7 +152,7 @@
           }
         },
         {
-          "team": "Ciências Biomédicas B",
+          "team": "Música",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -225,8 +225,8 @@
       "tie_points": 3,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. Química",
-        "Eng. de Materiais"
+        "Eng. de Materiais",
+        "Eng. Química"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -525,8 +525,8 @@
       "tie_points": 0,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Biologia e Geologia",
-        "Línguas, Literaturas e Culturas"
+        "Línguas, Literaturas e Culturas",
+        "Biologia e Geologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -540,7 +540,7 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Biologia e Geologia",
+          "team": "Línguas, Literaturas e Culturas",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -552,7 +552,7 @@
           }
         },
         {
-          "team": "Línguas, Literaturas e Culturas",
+          "team": "Biologia e Geologia",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
@@ -575,8 +575,8 @@
       "tie_type": "head_to_head",
       "tie_points": 8,
       "tied_teams": [
-        "Fisioterapia",
-        "Ciências Biomédicas"
+        "Ciências Biomédicas",
+        "Fisioterapia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -606,8 +606,8 @@
       "tie_type": "head_to_head",
       "tie_points": 8,
       "tied_teams": [
-        "Fisioterapia",
-        "Ciências Biomédicas"
+        "Ciências Biomédicas",
+        "Fisioterapia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -637,9 +637,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
-        "Gestão",
+        "Eng. Civil",
         "Biologia",
-        "Eng. Civil"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -669,9 +669,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
-        "Gestão",
+        "Eng. Civil",
         "Biologia",
-        "Eng. Civil"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -701,9 +701,9 @@
       "tie_type": "mini_league",
       "tie_points": 7,
       "tied_teams": [
-        "Gestão",
+        "Eng. Civil",
         "Biologia",
-        "Eng. Civil"
+        "Gestão"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -726,15 +726,15 @@
       "rank_in_tiebreak": 3,
       "final_position": 8
     },
-    "2ª Divisão - Grupo A::Música": {
+    "2ª Divisão - Grupo A::Ciências Biomédicas B": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Música",
+      "team": "Ciências Biomédicas B",
       "tie_type": "head_to_head",
       "tie_points": 5,
       "tied_teams": [
-        "Música",
-        "Ciências Biomédicas B"
+        "Ciências Biomédicas B",
+        "Música"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -757,15 +757,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 1
     },
-    "2ª Divisão - Grupo A::Ciências Biomédicas B": {
+    "2ª Divisão - Grupo A::Música": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Ciências Biomédicas B",
+      "team": "Música",
       "tie_type": "head_to_head",
       "tie_points": 5,
       "tied_teams": [
-        "Música",
-        "Ciências Biomédicas B"
+        "Ciências Biomédicas B",
+        "Música"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -857,8 +857,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Eng. Química",
-        "Eng. de Materiais"
+        "Eng. de Materiais",
+        "Eng. Química"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -888,8 +888,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Eng. Química",
-        "Eng. de Materiais"
+        "Eng. de Materiais",
+        "Eng. Química"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1222,15 +1222,15 @@
       "rank_in_tiebreak": 2,
       "final_position": 6
     },
-    "2ª Divisão - Grupo B::Biologia e Geologia": {
+    "2ª Divisão - Grupo B::Línguas, Literaturas e Culturas": {
       "event_id": 11,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Biologia e Geologia",
+      "team": "Línguas, Literaturas e Culturas",
       "tie_type": "head_to_head",
       "tie_points": 0,
       "tied_teams": [
-        "Biologia e Geologia",
-        "Línguas, Literaturas e Culturas"
+        "Línguas, Literaturas e Culturas",
+        "Biologia e Geologia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1253,15 +1253,15 @@
       "rank_in_tiebreak": 1,
       "final_position": 7
     },
-    "2ª Divisão - Grupo B::Línguas, Literaturas e Culturas": {
+    "2ª Divisão - Grupo B::Biologia e Geologia": {
       "event_id": 11,
       "ranking_key": "2ª Divisão - Grupo B",
-      "team": "Línguas, Literaturas e Culturas",
+      "team": "Biologia e Geologia",
       "tie_type": "head_to_head",
       "tie_points": 0,
       "tied_teams": [
-        "Biologia e Geologia",
-        "Línguas, Literaturas e Culturas"
+        "Línguas, Literaturas e Culturas",
+        "Biologia e Geologia"
       ],
       "criteria_order": [
         "faltas_comparencia",

@@ -5,15 +5,15 @@
     "base_goals_std": 6.9854778158692294,
     "dispersion_k": 14.168514663430424,
     "base_draw_rate": 0.05423728813559322,
-    "draw_elo_sensitivity": 0.0023903356049476917,
+    "draw_elo_sensitivity": 0.002888751518589145,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5746279203815274,
-      "coef_linear": -0.0023903356049476917,
-      "coef_quadratic": 7.808869969344569e-07
+      "intercept": -2.442002413614063,
+      "coef_linear": -0.002888751518589145,
+      "coef_quadratic": -3.972983402244959e-06
     },
-    "margin_elo_slope": 0.01350479765005406,
-    "margin_elo_intercept": 5.542538354072702,
+    "margin_elo_slope": 0.010036936360286536,
+    "margin_elo_intercept": 6.078260412607367,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
@@ -31,7 +31,7 @@
   "BASQUETEBOL FEMININO": {
     "sport_type": "basquete",
     "base_goals": 8.747863247863247,
-    "base_goals_std": 6.146406055582585,
+    "base_goals_std": 6.1464060555825855,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -41,11 +41,11 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.015602873751502025,
-    "margin_elo_intercept": 6.539414806665724,
+    "margin_elo_slope": 0.009360755987652937,
+    "margin_elo_intercept": 7.21723901535103,
     "elo_adjustment_limit": 0.5,
     "base_score": 8.747863247863247,
-    "sigma": 6.146406055582585,
+    "sigma": 6.1464060555825855,
     "division_params": {
       "1": {
         "base_goals": 8.747863247863247,
@@ -57,8 +57,8 @@
   "BASQUETEBOL MASCULINO": {
     "sport_type": "basquete",
     "base_goals": 9.915625,
-    "base_goals_std": 4.729799769480206,
-    "dispersion_k": 7.8937465060830405,
+    "base_goals_std": 4.729799769480205,
+    "dispersion_k": 7.893746506083042,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
     "draw_multiplier": 1.0,
@@ -67,11 +67,11 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.004084817067685515,
-    "margin_elo_intercept": 5.124073776968391,
+    "margin_elo_slope": 0.0031356675651079166,
+    "margin_elo_intercept": 5.240959114963408,
     "elo_adjustment_limit": 0.5,
     "base_score": 9.915625,
-    "sigma": 4.729799769480206,
+    "sigma": 4.729799769480205,
     "division_params": {
       "1": {
         "base_goals": 10.496478873239436,
@@ -91,15 +91,15 @@
     "base_goals_std": 2.2669822173020338,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10423452768729642,
-    "draw_elo_sensitivity": 0.010642907097207051,
+    "draw_elo_sensitivity": 0.011840206927200099,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5796552909263673,
-      "coef_linear": 0.010642907097207051,
-      "coef_quadratic": -3.615187585743695e-05
+      "intercept": -2.612165845769941,
+      "coef_linear": 0.011840206927200099,
+      "coef_quadratic": -4.314600337785318e-05
     },
-    "margin_elo_slope": 0.0025573191626495754,
-    "margin_elo_intercept": 2.7602652004882757,
+    "margin_elo_slope": 0.0011243484851052939,
+    "margin_elo_intercept": 2.9839710537956394,
     "elo_adjustment_limit": 1.0,
     "division_params": {
       "1": {
@@ -116,10 +116,10 @@
   },
   "FUTSAL FEMININO": {
     "sport_type": "futsal",
-    "base_goals": 3.694915254237288,
-    "base_goals_std": 3.75185485104723,
+    "base_goals": 3.676470588235294,
+    "base_goals_std": 3.7417069281986675,
     "dispersion_k": 3.0,
-    "base_draw_rate": 0.025423728813559324,
+    "base_draw_rate": 0.025210084033613446,
     "draw_elo_sensitivity": 0.001,
     "draw_multiplier": 1.4,
     "draw_model": {
@@ -127,37 +127,37 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.00390780622410391,
-    "margin_elo_intercept": 4.916760086547018,
+    "margin_elo_slope": 0.008473309194645649,
+    "margin_elo_intercept": 4.316138200665131,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
-        "base_goals": 3.694915254237288,
+        "base_goals": 3.676470588235294,
         "dispersion_k": 3.0,
-        "base_draw_rate": 0.025423728813559324
+        "base_draw_rate": 0.025210084033613446
       }
     }
   },
   "FUTSAL MASCULINO": {
     "sport_type": "futsal",
     "base_goals": 3.359908883826879,
-    "base_goals_std": 2.8288838870422994,
+    "base_goals_std": 2.828883887042299,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.0979498861047836,
-    "draw_elo_sensitivity": 0.0071818168782635345,
+    "draw_elo_sensitivity": 0.001519962467744045,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.296227714914774,
-      "coef_linear": 0.0071818168782635345,
-      "coef_quadratic": -3.627598325710456e-05
+      "intercept": -1.751697490227742,
+      "coef_linear": -0.001519962467744045,
+      "coef_quadratic": -1.834129983162235e-05
     },
-    "margin_elo_slope": 0.005085252836746823,
-    "margin_elo_intercept": 3.01217226669182,
+    "margin_elo_slope": 0.005827666755747451,
+    "margin_elo_intercept": 2.9561818715958674,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
         "base_goals": 3.1265060240963853,
-        "dispersion_k": 3.9067834713620595,
+        "dispersion_k": 3.906783471362061,
         "base_draw_rate": 0.0963855421686747
       },
       "2": {
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0007674865776846995,
-    "margin_elo_intercept": 1.6197619459240635,
+    "margin_elo_slope": 0.0009648345483030026,
+    "margin_elo_intercept": 1.5977545752115796,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -213,8 +213,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.00035288041900001385,
-    "margin_elo_intercept": 1.6488175816942237,
+    "margin_elo_slope": 0.0005248828042166683,
+    "margin_elo_intercept": 1.626515565986231,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
