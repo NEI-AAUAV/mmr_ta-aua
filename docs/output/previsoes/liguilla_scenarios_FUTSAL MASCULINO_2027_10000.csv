@@ -1,154 +1,151 @@
 ﻿team,scenario_key,stage_game1,opponent_game1,p_win_game1,p_draw_game1,p_loss_game1,stage_game2,opponent_game2,p_win_game2,p_draw_game2,p_loss_game2,p_cenario,p_passa_cenario_cond
-Administração Pública,LM:Matemática|LM:Contabilidade,LM,Matemática,36.2177,19.0901,44.6922,LM,Contabilidade,18.8225,10.7047,70.4728,11.2100,23.2828
-Administração Pública,LM:Matemática|LM:Eng. Informática,LM,Matemática,33.0267,20.1472,46.8261,LM,Eng. Informática,17.5713,9.5676,72.8611,10.8700,20.6072
-Administração Pública,LM:Matemática|LM:Eng. Química,LM,Matemática,29.9528,22.8774,47.1698,LM,Eng. Química,15.0943,8.4906,76.4151,4.2400,17.4528
-Administração Pública,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,31.7919,21.0983,47.1098,LM,Eng. Computadores e Telemática,23.6994,12.7168,63.5838,3.4600,26.3006
-Administração Pública,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,30.9278,19.5876,49.4845,LM,Eng. de Materiais,8.2474,7.2165,84.5361,2.9100,13.4021
-Administração Pública,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,39.8990,21.7172,38.3838,LM,Eng. Mecânica,12.6263,7.5758,79.7980,1.9800,17.6768
-Administração Pública,LM:Matemática|LM:Bioquímica,LM,Matemática,31.3609,17.7515,50.8876,LM,Bioquímica,9.4675,8.2840,82.2485,1.6900,14.7929
-Administração Pública,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,21.7949,24.3590,53.8462,LM,Gestão e Planeamento em Turismo,15.3846,7.6923,76.9231,0.7800,19.2308
-Administração Pública,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,32.2034,20.3390,47.4576,LM,Eng. Biomédica,5.0847,5.0847,89.8305,0.5900,10.1695
-Bioquímica,LM:Administração Pública|LM:Matemática,LM,Administração Pública,82.2485,8.2840,9.4675,LM,Matemática,78.1065,6.5089,15.3846,1.6900,70.4142
-Bioquímica,LM:Medicina|LM:Matemática,LM,Medicina,75.6250,11.2500,13.1250,LM,Matemática,78.7500,5.6250,15.6250,1.6000,68.1250
-Bioquímica,LM:Gestão|LM:Matemática,LM,Gestão,75.5102,10.2041,14.2857,LM,Matemática,73.4694,12.2449,14.2857,0.4900,59.1837
-Bioquímica,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,85.7143,0.0000,14.2857,LM,Matemática,60.7143,17.8571,21.4286,0.2800,57.1429
-Bioquímica,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,75.0000,12.5000,12.5000,LM,Matemática,62.5000,0.0000,37.5000,0.0800,62.5000
-Bioquímica,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Matemática,100.0000,0.0000,0.0000,0.0100,100.0000
-Contabilidade,LM:Medicina|LM:Matemática,LM,Medicina,68.2809,12.2680,19.4512,LM,Matemática,67.6352,12.1872,20.1776,12.3900,56.5779
-Contabilidade,LM:Administração Pública|LM:Matemática,LM,Administração Pública,70.4728,10.7047,18.8225,LM,Matemática,68.2426,13.4701,18.2872,11.2100,57.1811
-Contabilidade,LM:Gestão|LM:Matemática,LM,Gestão,64.8571,13.7143,21.4286,LM,Matemática,68.8571,10.0000,21.1429,3.5000,50.0000
-Contabilidade,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,86.3354,5.5901,8.0745,LM,Matemática,70.1863,11.8012,18.0124,1.6100,63.3540
-Contabilidade,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,55.3846,16.9231,27.6923,LM,Matemática,75.3846,12.3077,12.3077,0.6500,50.7692
-Contabilidade,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Matemática,75.0000,0.0000,25.0000,0.0400,75.0000
-Eng. Biomédica,LM:Medicina|LM:Matemática,LM,Medicina,85.7143,4.3956,9.8901,LM,Matemática,73.6264,9.8901,16.4835,0.9100,70.3297
-Eng. Biomédica,LM:Administração Pública|LM:Matemática,LM,Administração Pública,89.8305,5.0847,5.0847,LM,Matemática,77.9661,8.4746,13.5593,0.5900,77.9661
-Eng. Biomédica,LM:Gestão|LM:Matemática,LM,Gestão,70.0000,20.0000,10.0000,LM,Matemática,75.0000,5.0000,20.0000,0.2000,60.0000
-Eng. Biomédica,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,80.0000,0.0000,20.0000,LM,Matemática,70.0000,10.0000,20.0000,0.1000,60.0000
-Eng. Biomédica,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,75.0000,0.0000,25.0000,LM,Matemática,62.5000,12.5000,25.0000,0.0800,50.0000
-Eng. Biomédica,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Matemática,50.0000,0.0000,50.0000,0.0200,50.0000
-Eng. Computadores e Telemática,LM:Medicina|LM:Matemática,LM,Medicina,57.5448,16.3683,26.0870,LM,Matemática,59.3350,14.8338,25.8312,3.9100,45.2685
-Eng. Computadores e Telemática,LM:Administração Pública|LM:Matemática,LM,Administração Pública,63.5838,12.7168,23.6994,LM,Matemática,59.2486,13.5838,27.1676,3.4600,48.5549
-Eng. Computadores e Telemática,LM:Gestão|LM:Matemática,LM,Gestão,55.5556,11.9048,32.5397,LM,Matemática,58.7302,9.5238,31.7460,1.2600,38.0952
-Eng. Computadores e Telemática,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,58.1818,10.9091,30.9091,LM,Matemática,56.3636,9.0909,34.5455,0.5500,32.7273
-Eng. Computadores e Telemática,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,50.0000,15.0000,35.0000,LM,Matemática,75.0000,15.0000,10.0000,0.2000,40.0000
-Eng. Computadores e Telemática,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,66.6667,33.3333,0.0000,LM,Matemática,66.6667,0.0000,33.3333,0.0300,66.6667
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Informática,LM,Matemática,50.0000,17.9487,32.0513,LM,Eng. Informática,24.3590,12.8205,62.8205,0.7800,28.2051
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Contabilidade,LM,Matemática,52.3077,16.9231,30.7692,LM,Contabilidade,27.6923,16.9231,55.3846,0.6500,38.4615
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,55.0000,15.0000,30.0000,LM,Eng. Computadores e Telemática,35.0000,15.0000,50.0000,0.2000,40.0000
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Química,LM,Matemática,52.9412,23.5294,23.5294,LM,Eng. Química,29.4118,11.7647,58.8235,0.1700,29.4118
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,42.8571,35.7143,21.4286,LM,Eng. de Materiais,21.4286,0.0000,78.5714,0.1400,21.4286
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Bioquímica,LM,Matemática,50.0000,25.0000,25.0000,LM,Bioquímica,12.5000,12.5000,75.0000,0.0800,12.5000
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,87.5000,0.0000,12.5000,LM,Eng. Mecânica,0.0000,25.0000,75.0000,0.0800,25.0000
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,62.5000,0.0000,37.5000,LM,Eng. Biomédica,25.0000,0.0000,75.0000,0.0800,25.0000
-Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,75.0000,0.0000,25.0000,LM,Gestão e Planeamento em Turismo,0.0000,25.0000,75.0000,0.0400,25.0000
-Eng. Informática,LM:Medicina|LM:Matemática,LM,Medicina,63.0225,13.1029,23.8746,LM,Matemática,64.6302,12.6206,22.7492,12.4400,52.9743
-Eng. Informática,LM:Administração Pública|LM:Matemática,LM,Administração Pública,72.8611,9.5676,17.5713,LM,Matemática,64.0294,10.4876,25.4830,10.8700,55.1978
-Eng. Informática,LM:Gestão|LM:Matemática,LM,Gestão,62.8713,14.3564,22.7723,LM,Matemática,65.5941,12.6238,21.7822,4.0400,49.5050
-Eng. Informática,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,75.4601,9.2025,15.3374,LM,Matemática,63.1902,17.1779,19.6319,1.6300,52.7607
-Eng. Informática,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,62.8205,12.8205,24.3590,LM,Matemática,58.9744,8.9744,32.0513,0.7800,43.5897
-Eng. Informática,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,50.0000,50.0000,0.0000,LM,Matemática,50.0000,0.0000,50.0000,0.0200,50.0000
-Eng. Mecânica,LM:Medicina|LM:Matemática,LM,Medicina,83.8565,4.9327,11.2108,LM,Matemática,82.5112,6.2780,11.2108,2.2300,71.7489
-Eng. Mecânica,LM:Administração Pública|LM:Matemática,LM,Administração Pública,79.7980,7.5758,12.6263,LM,Matemática,83.8384,6.0606,10.1010,1.9800,72.2222
-Eng. Mecânica,LM:Gestão|LM:Matemática,LM,Gestão,82.3529,7.3529,10.2941,LM,Matemática,86.7647,8.8235,4.4118,0.6800,70.5882
-Eng. Mecânica,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,95.2381,4.7619,0.0000,LM,Matemática,90.4762,0.0000,9.5238,0.2100,85.7143
-Eng. Mecânica,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,75.0000,25.0000,0.0000,LM,Matemática,100.0000,0.0000,0.0000,0.0800,75.0000
-Eng. Química,LM:Medicina|LM:Matemática,LM,Medicina,73.8839,11.1607,14.9554,LM,Matemática,75.2232,8.9286,15.8482,4.4800,65.6250
-Eng. Química,LM:Administração Pública|LM:Matemática,LM,Administração Pública,76.4151,8.4906,15.0943,LM,Matemática,72.8774,12.2642,14.8585,4.2400,66.2736
-Eng. Química,LM:Gestão|LM:Matemática,LM,Gestão,76.2590,7.1942,16.5468,LM,Matemática,66.1871,16.5468,17.2662,1.3900,58.2734
-Eng. Química,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,90.5660,3.7736,5.6604,LM,Matemática,67.9245,5.6604,26.4151,0.5300,64.1509
-Eng. Química,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,58.8235,11.7647,29.4118,LM,Matemática,70.5882,5.8824,23.5294,0.1700,58.8235
-Eng. de Materiais,LM:Medicina|LM:Matemática,LM,Medicina,82.8125,7.1875,10.0000,LM,Matemática,80.6250,5.0000,14.3750,3.2000,69.6875
-Eng. de Materiais,LM:Administração Pública|LM:Matemática,LM,Administração Pública,84.5361,7.2165,8.2474,LM,Matemática,79.0378,6.5292,14.4330,2.9100,71.1340
-Eng. de Materiais,LM:Gestão|LM:Matemática,LM,Gestão,76.9231,8.7912,14.2857,LM,Matemática,73.6264,7.6923,18.6813,0.9100,56.0440
-Eng. de Materiais,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,91.6667,0.0000,8.3333,LM,Matemática,80.5556,11.1111,8.3333,0.3600,72.2222
-Eng. de Materiais,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,78.5714,0.0000,21.4286,LM,Matemática,71.4286,14.2857,14.2857,0.1400,64.2857
+Administração Pública,LM:Matemática|LM:Eng. Informática,LM,Matemática,36.5049,15.7282,47.7670,LM,Eng. Informática,19.1262,12.1359,68.7379,10.3000,22.0388
+Administração Pública,LM:Matemática|LM:Contabilidade,LM,Matemática,36.6906,17.7801,45.5293,LM,Contabilidade,16.2384,12.6413,71.1202,9.7300,19.7328
+Administração Pública,LM:Matemática|LM:Eng. Química,LM,Matemática,37.4684,13.1646,49.3671,LM,Eng. Química,13.6709,11.8987,74.4304,3.9500,21.0127
+Administração Pública,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,32.7327,17.7177,49.5495,LM,Eng. Computadores e Telemática,23.7237,17.1171,59.1592,3.3300,23.4234
+Administração Pública,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,36.5759,13.2296,50.1946,LM,Eng. de Materiais,7.0039,7.3930,85.6031,2.5700,11.2840
+Administração Pública,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,35.1485,17.8218,47.0297,LM,Eng. Mecânica,5.4455,10.3960,84.1584,2.0200,12.3762
+Administração Pública,LM:Matemática|LM:Bioquímica,LM,Matemática,38.3929,16.9643,44.6429,LM,Bioquímica,15.1786,8.0357,76.7857,1.1200,20.5357
+Administração Pública,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,44.1558,9.0909,46.7532,LM,Gestão e Planeamento em Turismo,19.4805,14.2857,66.2338,0.7700,27.2727
+Administração Pública,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,38.2353,13.2353,48.5294,LM,Eng. Biomédica,11.7647,5.8824,82.3529,0.6800,16.1765
+Bioquímica,LM:Medicina|LM:Matemática,LM,Medicina,70.7483,9.5238,19.7279,LM,Matemática,63.9456,12.2449,23.8095,1.4700,55.1020
+Bioquímica,LM:Administração Pública|LM:Matemática,LM,Administração Pública,76.7857,8.0357,15.1786,LM,Matemática,73.2143,13.3929,13.3929,1.1200,66.0714
+Bioquímica,LM:Gestão|LM:Matemática,LM,Gestão,83.8710,3.2258,12.9032,LM,Matemática,61.2903,19.3548,19.3548,0.3100,64.5161
+Bioquímica,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,76.9231,15.3846,7.6923,LM,Matemática,84.6154,0.0000,15.3846,0.1300,69.2308
+Bioquímica,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,50.0000,16.6667,33.3333,LM,Matemática,50.0000,50.0000,0.0000,0.0600,33.3333
+Contabilidade,LM:Medicina|LM:Matemática,LM,Medicina,66.4384,13.0993,20.4623,LM,Matemática,67.9795,12.5000,19.5205,11.6800,57.0205
+Contabilidade,LM:Administração Pública|LM:Matemática,LM,Administração Pública,71.1202,12.6413,16.2384,LM,Matemática,67.0092,11.2025,21.7883,9.7300,58.2734
+Contabilidade,LM:Gestão|LM:Matemática,LM,Gestão,68.2540,14.5503,17.1958,LM,Matemática,63.7566,15.0794,21.1640,3.7800,52.6455
+Contabilidade,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,74.3750,10.0000,15.6250,LM,Matemática,73.7500,8.1250,18.1250,1.6000,63.7500
+Contabilidade,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,59.0164,11.4754,29.5082,LM,Matemática,65.5738,4.9180,29.5082,0.6100,45.9016
+Contabilidade,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Matemática,0.0000,100.0000,0.0000,0.0100,0.0000
+Eng. Biomédica,LM:Medicina|LM:Matemática,LM,Medicina,85.1064,8.5106,6.3830,LM,Matemática,79.7872,11.7021,8.5106,0.9400,77.6596
+Eng. Biomédica,LM:Administração Pública|LM:Matemática,LM,Administração Pública,82.3529,5.8824,11.7647,LM,Matemática,79.4118,5.8824,14.7059,0.6800,67.6471
+Eng. Biomédica,LM:Gestão|LM:Matemática,LM,Gestão,88.8889,3.7037,7.4074,LM,Matemática,81.4815,11.1111,7.4074,0.2700,77.7778
+Eng. Biomédica,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,82.3529,5.8824,11.7647,LM,Matemática,88.2353,5.8824,5.8824,0.1700,76.4706
+Eng. Biomédica,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,100.0000,0.0000,0.0000,LM,Matemática,100.0000,0.0000,0.0000,0.0300,100.0000
+Eng. Computadores e Telemática,LM:Medicina|LM:Matemática,LM,Medicina,54.9327,14.3498,30.7175,LM,Matemática,57.6233,16.3677,26.0090,4.4600,44.1704
+Eng. Computadores e Telemática,LM:Administração Pública|LM:Matemática,LM,Administração Pública,59.1592,17.1171,23.7237,LM,Matemática,57.6577,12.6126,29.7297,3.3300,45.9459
+Eng. Computadores e Telemática,LM:Gestão|LM:Matemática,LM,Gestão,58.4906,13.2075,28.3019,LM,Matemática,57.2327,16.9811,25.7862,1.5900,42.7673
+Eng. Computadores e Telemática,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,66.6667,16.6667,16.6667,LM,Matemática,54.5455,9.0909,36.3636,0.6600,43.9394
+Eng. Computadores e Telemática,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,25.0000,20.8333,54.1667,LM,Matemática,54.1667,12.5000,33.3333,0.2400,20.8333
+Eng. Computadores e Telemática,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,50.0000,0.0000,50.0000,LM,Matemática,100.0000,0.0000,0.0000,0.0200,50.0000
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Contabilidade,LM,Matemática,50.8197,18.0328,31.1475,LM,Contabilidade,29.5082,11.4754,59.0164,0.6100,34.4262
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Informática,LM,Matemática,51.7241,20.6897,27.5862,LM,Eng. Informática,34.4828,13.7931,51.7241,0.5800,37.9310
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,45.8333,4.1667,50.0000,LM,Eng. Computadores e Telemática,54.1667,20.8333,25.0000,0.2400,41.6667
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Química,LM,Matemática,65.2174,8.6957,26.0870,LM,Eng. Química,21.7391,17.3913,60.8696,0.2300,39.1304
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,57.1429,23.8095,19.0476,LM,Eng. Mecânica,28.5714,19.0476,52.3810,0.2100,33.3333
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,44.4444,22.2222,33.3333,LM,Eng. de Materiais,11.1111,27.7778,61.1111,0.1800,27.7778
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Bioquímica,LM,Matemática,50.0000,0.0000,50.0000,LM,Bioquímica,33.3333,16.6667,50.0000,0.0600,50.0000
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,66.6667,33.3333,0.0000,LM,Gestão e Planeamento em Turismo,50.0000,0.0000,50.0000,0.0600,50.0000
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,66.6667,0.0000,33.3333,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0300,0.0000
+Eng. Informática,LM:Medicina|LM:Matemática,LM,Medicina,63.6971,14.2539,22.0490,LM,Matemática,59.6882,13.8827,26.4291,13.4700,50.1114
+Eng. Informática,LM:Administração Pública|LM:Matemática,LM,Administração Pública,68.7379,12.1359,19.1262,LM,Matemática,63.9806,13.0097,23.0097,10.3000,54.9515
+Eng. Informática,LM:Gestão|LM:Matemática,LM,Gestão,57.1096,19.3473,23.5431,LM,Matemática,66.2005,14.6853,19.1142,4.2900,48.7179
+Eng. Informática,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,75.9162,12.0419,12.0419,LM,Matemática,69.6335,11.5183,18.8482,1.9100,61.2565
+Eng. Informática,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,51.7241,13.7931,34.4828,LM,Matemática,62.0690,15.5172,22.4138,0.5800,44.8276
+Eng. Informática,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,83.3333,16.6667,0.0000,LM,Matemática,83.3333,0.0000,16.6667,0.0600,66.6667
+Eng. Mecânica,LM:Medicina|LM:Matemática,LM,Medicina,79.5082,7.7869,12.7049,LM,Matemática,83.6066,10.2459,6.1475,2.4400,71.7213
+Eng. Mecânica,LM:Administração Pública|LM:Matemática,LM,Administração Pública,84.1584,10.3960,5.4455,LM,Matemática,77.7228,12.3762,9.9010,2.0200,77.2277
+Eng. Mecânica,LM:Gestão|LM:Matemática,LM,Gestão,87.6712,5.4795,6.8493,LM,Matemática,71.2329,16.4384,12.3288,0.7300,65.7534
+Eng. Mecânica,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,86.1111,11.1111,2.7778,LM,Matemática,77.7778,11.1111,11.1111,0.3600,63.8889
+Eng. Mecânica,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,52.3810,19.0476,28.5714,LM,Matemática,71.4286,14.2857,14.2857,0.2100,52.3810
+Eng. Química,LM:Medicina|LM:Matemática,LM,Medicina,72.5253,11.9192,15.5556,LM,Matemática,71.7172,13.1313,15.1515,4.9500,62.0202
+Eng. Química,LM:Administração Pública|LM:Matemática,LM,Administração Pública,74.4304,11.8987,13.6709,LM,Matemática,74.4304,9.3671,16.2025,3.9500,61.7722
+Eng. Química,LM:Gestão|LM:Matemática,LM,Gestão,69.2857,11.4286,19.2857,LM,Matemática,70.0000,9.2857,20.7143,1.4000,52.1429
+Eng. Química,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,86.8421,3.9474,9.2105,LM,Matemática,80.2632,11.8421,7.8947,0.7600,72.3684
+Eng. Química,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,60.8696,17.3913,21.7391,LM,Matemática,69.5652,13.0435,17.3913,0.2300,52.1739
+Eng. Química,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Matemática,100.0000,0.0000,0.0000,0.0200,100.0000
+Eng. de Materiais,LM:Medicina|LM:Matemática,LM,Medicina,77.0227,9.7087,13.2686,LM,Matemática,75.7282,8.7379,15.5340,3.0900,66.0194
+Eng. de Materiais,LM:Administração Pública|LM:Matemática,LM,Administração Pública,85.6031,7.3930,7.0039,LM,Matemática,76.2646,8.9494,14.7860,2.5700,72.3735
+Eng. de Materiais,LM:Gestão|LM:Matemática,LM,Gestão,74.7748,9.9099,15.3153,LM,Matemática,72.9730,13.5135,13.5135,1.1100,58.5586
+Eng. de Materiais,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,77.2727,11.3636,11.3636,LM,Matemática,77.2727,13.6364,9.0909,0.4400,65.9091
+Eng. de Materiais,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,61.1111,27.7778,11.1111,LM,Matemática,66.6667,22.2222,11.1111,0.1800,66.6667
 Eng. de Materiais,LM:Gestão Comercial|LM:Matemática,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Matemática,100.0000,0.0000,0.0000,0.0100,100.0000
-Gestão,LM:Matemática|LM:Eng. Informática,LM,Matemática,40.8416,21.5347,37.6238,LM,Eng. Informática,22.7723,14.3564,62.8713,4.0400,23.7624
-Gestão,LM:Matemática|LM:Contabilidade,LM,Matemática,44.5714,19.1429,36.2857,LM,Contabilidade,21.4286,13.7143,64.8571,3.5000,26.0000
-Gestão,LM:Matemática|LM:Eng. Química,LM,Matemática,38.8489,22.3022,38.8489,LM,Eng. Química,16.5468,7.1942,76.2590,1.3900,17.9856
-Gestão,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,46.0317,17.4603,36.5079,LM,Eng. Computadores e Telemática,32.5397,11.9048,55.5556,1.2600,34.1270
-Gestão,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,42.8571,20.8791,36.2637,LM,Eng. de Materiais,14.2857,8.7912,76.9231,0.9100,20.8791
-Gestão,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,52.9412,17.6471,29.4118,LM,Eng. Mecânica,10.2941,7.3529,82.3529,0.6800,17.6471
-Gestão,LM:Matemática|LM:Bioquímica,LM,Matemática,36.7347,16.3265,46.9388,LM,Bioquímica,14.2857,10.2041,75.5102,0.4900,16.3265
-Gestão,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,45.4545,13.6364,40.9091,LM,Gestão e Planeamento em Turismo,22.7273,9.0909,68.1818,0.2200,22.7273
-Gestão,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,45.0000,30.0000,25.0000,LM,Eng. Biomédica,10.0000,20.0000,70.0000,0.2000,25.0000
-Gestão Comercial,LM:Matemática|LM:Contabilidade,LM,Matemática,75.0000,0.0000,25.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0400,0.0000
-Gestão Comercial,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,33.3333,0.0000,66.6667,LM,Eng. Computadores e Telemática,0.0000,33.3333,66.6667,0.0300,33.3333
-Gestão Comercial,LM:Matemática|LM:Eng. Informática,LM,Matemática,100.0000,0.0000,0.0000,LM,Eng. Informática,0.0000,50.0000,50.0000,0.0200,50.0000
-Gestão Comercial,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,0.0000,0.0000,100.0000,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0200,0.0000
+Gestão,LM:Matemática|LM:Eng. Informática,LM,Matemática,48.2517,13.2867,38.4615,LM,Eng. Informática,23.5431,19.3473,57.1096,4.2900,28.6713
+Gestão,LM:Matemática|LM:Contabilidade,LM,Matemática,39.1534,15.8730,44.9735,LM,Contabilidade,17.1958,14.5503,68.2540,3.7800,19.3122
+Gestão,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,44.0252,8.8050,47.1698,LM,Eng. Computadores e Telemática,28.3019,13.2075,58.4906,1.5900,28.3019
+Gestão,LM:Matemática|LM:Eng. Química,LM,Matemática,50.0000,15.7143,34.2857,LM,Eng. Química,19.2857,11.4286,69.2857,1.4000,24.2857
+Gestão,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,41.4414,14.4144,44.1441,LM,Eng. de Materiais,15.3153,9.9099,74.7748,1.1100,16.2162
+Gestão,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,39.7260,10.9589,49.3151,LM,Eng. Mecânica,6.8493,5.4795,87.6712,0.7300,10.9589
+Gestão,LM:Matemática|LM:Bioquímica,LM,Matemática,35.4839,6.4516,58.0645,LM,Bioquímica,12.9032,3.2258,83.8710,0.3100,9.6774
+Gestão,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,48.2759,17.2414,34.4828,LM,Gestão e Planeamento em Turismo,31.0345,3.4483,65.5172,0.2900,24.1379
+Gestão,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,37.0370,11.1111,51.8519,LM,Eng. Biomédica,7.4074,3.7037,88.8889,0.2700,3.7037
+Gestão Comercial,LM:Matemática|LM:Eng. Informática,LM,Matemática,50.0000,16.6667,33.3333,LM,Eng. Informática,0.0000,16.6667,83.3333,0.0600,16.6667
+Gestão Comercial,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,100.0000,0.0000,0.0000,LM,Eng. Computadores e Telemática,50.0000,0.0000,50.0000,0.0200,50.0000
+Gestão Comercial,LM:Matemática|LM:Eng. Química,LM,Matemática,50.0000,50.0000,0.0000,LM,Eng. Química,0.0000,0.0000,100.0000,0.0200,0.0000
+Gestão Comercial,LM:Matemática|LM:Contabilidade,LM,Matemática,0.0000,0.0000,100.0000,LM,Contabilidade,0.0000,0.0000,100.0000,0.0100,0.0000
 Gestão Comercial,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,0.0000,0.0000,100.0000,LM,Eng. de Materiais,0.0000,0.0000,100.0000,0.0100,0.0000
-Gestão Comercial,LM:Matemática|LM:Bioquímica,LM,Matemática,0.0000,0.0000,100.0000,LM,Bioquímica,0.0000,0.0000,100.0000,0.0100,0.0000
-Gestão e Planeamento em Turismo,LM:Administração Pública|LM:Matemática,LM,Administração Pública,76.9231,7.6923,15.3846,LM,Matemática,69.2308,11.5385,19.2308,0.7800,62.8205
-Gestão e Planeamento em Turismo,LM:Medicina|LM:Matemática,LM,Medicina,67.5676,12.1622,20.2703,LM,Matemática,58.1081,12.1622,29.7297,0.7400,50.0000
-Gestão e Planeamento em Turismo,LM:Gestão|LM:Matemática,LM,Gestão,68.1818,9.0909,22.7273,LM,Matemática,90.9091,9.0909,0.0000,0.2200,72.7273
-Gestão e Planeamento em Turismo,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,83.3333,0.0000,16.6667,LM,Matemática,66.6667,33.3333,0.0000,0.0600,66.6667
-Gestão e Planeamento em Turismo,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,75.0000,25.0000,0.0000,LM,Matemática,75.0000,0.0000,25.0000,0.0400,50.0000
-Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Informática,LM,Matemática,30.6748,15.3374,53.9877,LM,Eng. Informática,15.3374,9.2025,75.4601,1.6300,16.5644
-Línguas e Relações Empresariais,LM:Matemática|LM:Contabilidade,LM,Matemática,21.7391,21.7391,56.5217,LM,Contabilidade,8.0745,5.5901,86.3354,1.6100,6.8323
-Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,30.9091,21.8182,47.2727,LM,Eng. Computadores e Telemática,30.9091,10.9091,58.1818,0.5500,25.4545
-Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Química,LM,Matemática,22.6415,24.5283,52.8302,LM,Eng. Química,5.6604,3.7736,90.5660,0.5300,5.6604
-Línguas e Relações Empresariais,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,25.0000,16.6667,58.3333,LM,Eng. de Materiais,8.3333,0.0000,91.6667,0.3600,8.3333
-Línguas e Relações Empresariais,LM:Matemática|LM:Bioquímica,LM,Matemática,28.5714,14.2857,57.1429,LM,Bioquímica,14.2857,0.0000,85.7143,0.2800,7.1429
-Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,33.3333,9.5238,57.1429,LM,Eng. Mecânica,0.0000,4.7619,95.2381,0.2100,4.7619
-Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,30.0000,10.0000,60.0000,LM,Eng. Biomédica,20.0000,0.0000,80.0000,0.1000,20.0000
-Línguas e Relações Empresariais,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,0.0000,16.6667,83.3333,LM,Gestão e Planeamento em Turismo,16.6667,0.0000,83.3333,0.0600,0.0000
-Matemática,LM:Medicina|LM:Eng. Informática,LM,Medicina,40.6752,18.9711,40.3537,LM,Eng. Informática,22.7492,12.6206,64.6302,12.4400,24.1961
-Matemática,LM:Medicina|LM:Contabilidade,LM,Medicina,40.8394,21.2268,37.9338,LM,Contabilidade,20.1776,12.1872,67.6352,12.3900,23.4867
-Matemática,LM:Administração Pública|LM:Contabilidade,LM,Administração Pública,44.6922,19.0901,36.2177,LM,Contabilidade,18.2872,13.4701,68.2426,11.2100,19.5361
-Matemática,LM:Administração Pública|LM:Eng. Informática,LM,Administração Pública,46.8261,20.1472,33.0267,LM,Eng. Informática,25.4830,10.4876,64.0294,10.8700,24.1950
-Matemática,LM:Medicina|LM:Eng. Química,LM,Medicina,36.8304,18.9732,44.1964,LM,Eng. Química,15.8482,8.9286,75.2232,4.4800,17.1875
-Matemática,LM:Administração Pública|LM:Eng. Química,LM,Administração Pública,47.1698,22.8774,29.9528,LM,Eng. Química,14.8585,12.2642,72.8774,4.2400,16.2736
-Matemática,LM:Gestão|LM:Eng. Informática,LM,Gestão,37.6238,21.5347,40.8416,LM,Eng. Informática,21.7822,12.6238,65.5941,4.0400,26.7327
-Matemática,LM:Medicina|LM:Eng. Computadores e Telemática,LM,Medicina,41.9437,18.4143,39.6419,LM,Eng. Computadores e Telemática,25.8312,14.8338,59.3350,3.9100,29.1560
-Matemática,LM:Gestão|LM:Contabilidade,LM,Gestão,36.2857,19.1429,44.5714,LM,Contabilidade,21.1429,10.0000,68.8571,3.5000,24.0000
-Matemática,LM:Administração Pública|LM:Eng. Computadores e Telemática,LM,Administração Pública,47.1098,21.0983,31.7919,LM,Eng. Computadores e Telemática,27.1676,13.5838,59.2486,3.4600,25.1445
-Matemática,LM:Medicina|LM:Eng. de Materiais,LM,Medicina,41.2500,15.9375,42.8125,LM,Eng. de Materiais,14.3750,5.0000,80.6250,3.2000,15.6250
-Matemática,LM:Administração Pública|LM:Eng. de Materiais,LM,Administração Pública,49.4845,19.5876,30.9278,LM,Eng. de Materiais,14.4330,6.5292,79.0378,2.9100,15.4639
-Matemática,LM:Medicina|LM:Eng. Mecânica,LM,Medicina,36.3229,24.6637,39.0135,LM,Eng. Mecânica,11.2108,6.2780,82.5112,2.2300,14.7982
-Matemática,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,38.3838,21.7172,39.8990,LM,Eng. Mecânica,10.1010,6.0606,83.8384,1.9800,10.1010
-Matemática,LM:Administração Pública|LM:Bioquímica,LM,Administração Pública,50.8876,17.7515,31.3609,LM,Bioquímica,15.3846,6.5089,78.1065,1.6900,14.7929
-Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Informática,LM,Línguas e Relações Empresariais,53.9877,15.3374,30.6748,LM,Eng. Informática,19.6319,17.1779,63.1902,1.6300,30.6748
-Matemática,LM:Línguas e Relações Empresariais|LM:Contabilidade,LM,Línguas e Relações Empresariais,56.5217,21.7391,21.7391,LM,Contabilidade,18.0124,11.8012,70.1863,1.6100,29.8137
-Matemática,LM:Medicina|LM:Bioquímica,LM,Medicina,37.5000,21.8750,40.6250,LM,Bioquímica,15.6250,5.6250,78.7500,1.6000,13.1250
-Matemática,LM:Gestão|LM:Eng. Química,LM,Gestão,38.8489,22.3022,38.8489,LM,Eng. Química,17.2662,16.5468,66.1871,1.3900,23.7410
-Matemática,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,36.5079,17.4603,46.0317,LM,Eng. Computadores e Telemática,31.7460,9.5238,58.7302,1.2600,27.7778
-Matemática,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,36.2637,20.8791,42.8571,LM,Eng. de Materiais,18.6813,7.6923,73.6264,0.9100,23.0769
-Matemática,LM:Medicina|LM:Eng. Biomédica,LM,Medicina,40.6593,18.6813,40.6593,LM,Eng. Biomédica,16.4835,9.8901,73.6264,0.9100,20.8791
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Informática,LM,Eng. Eletrónica e Telecomunicações,32.0513,17.9487,50.0000,LM,Eng. Informática,32.0513,8.9744,58.9744,0.7800,28.2051
-Matemática,LM:Administração Pública|LM:Gestão e Planeamento em Turismo,LM,Administração Pública,53.8462,24.3590,21.7949,LM,Gestão e Planeamento em Turismo,19.2308,11.5385,69.2308,0.7800,17.9487
-Matemática,LM:Medicina|LM:Gestão e Planeamento em Turismo,LM,Medicina,35.1351,17.5676,47.2973,LM,Gestão e Planeamento em Turismo,29.7297,12.1622,58.1081,0.7400,24.3243
-Matemática,LM:Gestão|LM:Eng. Mecânica,LM,Gestão,29.4118,17.6471,52.9412,LM,Eng. Mecânica,4.4118,8.8235,86.7647,0.6800,11.7647
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Contabilidade,LM,Eng. Eletrónica e Telecomunicações,30.7692,16.9231,52.3077,LM,Contabilidade,12.3077,12.3077,75.3846,0.6500,10.7692
-Matemática,LM:Administração Pública|LM:Eng. Biomédica,LM,Administração Pública,47.4576,20.3390,32.2034,LM,Eng. Biomédica,13.5593,8.4746,77.9661,0.5900,11.8644
-Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Computadores e Telemática,LM,Línguas e Relações Empresariais,47.2727,21.8182,30.9091,LM,Eng. Computadores e Telemática,34.5455,9.0909,56.3636,0.5500,41.8182
-Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Química,LM,Línguas e Relações Empresariais,52.8302,24.5283,22.6415,LM,Eng. Química,26.4151,5.6604,67.9245,0.5300,30.1887
-Matemática,LM:Gestão|LM:Bioquímica,LM,Gestão,46.9388,16.3265,36.7347,LM,Bioquímica,14.2857,12.2449,73.4694,0.4900,24.4898
-Matemática,LM:Línguas e Relações Empresariais|LM:Eng. de Materiais,LM,Línguas e Relações Empresariais,58.3333,16.6667,25.0000,LM,Eng. de Materiais,8.3333,11.1111,80.5556,0.3600,19.4444
-Matemática,LM:Línguas e Relações Empresariais|LM:Bioquímica,LM,Línguas e Relações Empresariais,57.1429,14.2857,28.5714,LM,Bioquímica,21.4286,17.8571,60.7143,0.2800,35.7143
-Matemática,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,40.9091,13.6364,45.4545,LM,Gestão e Planeamento em Turismo,0.0000,9.0909,90.9091,0.2200,4.5455
-Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Mecânica,LM,Línguas e Relações Empresariais,57.1429,9.5238,33.3333,LM,Eng. Mecânica,9.5238,0.0000,90.4762,0.2100,9.5238
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Computadores e Telemática,LM,Eng. Eletrónica e Telecomunicações,30.0000,15.0000,55.0000,LM,Eng. Computadores e Telemática,10.0000,15.0000,75.0000,0.2000,20.0000
-Matemática,LM:Gestão|LM:Eng. Biomédica,LM,Gestão,25.0000,30.0000,45.0000,LM,Eng. Biomédica,20.0000,5.0000,75.0000,0.2000,15.0000
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Química,LM,Eng. Eletrónica e Telecomunicações,23.5294,23.5294,52.9412,LM,Eng. Química,23.5294,5.8824,70.5882,0.1700,11.7647
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. de Materiais,LM,Eng. Eletrónica e Telecomunicações,21.4286,35.7143,42.8571,LM,Eng. de Materiais,14.2857,14.2857,71.4286,0.1400,14.2857
-Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Biomédica,LM,Línguas e Relações Empresariais,60.0000,10.0000,30.0000,LM,Eng. Biomédica,20.0000,10.0000,70.0000,0.1000,20.0000
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Bioquímica,LM,Eng. Eletrónica e Telecomunicações,25.0000,25.0000,50.0000,LM,Bioquímica,37.5000,0.0000,62.5000,0.0800,25.0000
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Mecânica,LM,Eng. Eletrónica e Telecomunicações,12.5000,0.0000,87.5000,LM,Eng. Mecânica,0.0000,0.0000,100.0000,0.0800,0.0000
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Biomédica,LM,Eng. Eletrónica e Telecomunicações,37.5000,0.0000,62.5000,LM,Eng. Biomédica,25.0000,12.5000,62.5000,0.0800,25.0000
-Matemática,LM:Línguas e Relações Empresariais|LM:Gestão e Planeamento em Turismo,LM,Línguas e Relações Empresariais,83.3333,16.6667,0.0000,LM,Gestão e Planeamento em Turismo,0.0000,33.3333,66.6667,0.0600,33.3333
-Matemática,LM:Gestão Comercial|LM:Contabilidade,LM,Gestão Comercial,25.0000,0.0000,75.0000,LM,Contabilidade,25.0000,0.0000,75.0000,0.0400,25.0000
-Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Gestão e Planeamento em Turismo,LM,Eng. Eletrónica e Telecomunicações,25.0000,0.0000,75.0000,LM,Gestão e Planeamento em Turismo,25.0000,0.0000,75.0000,0.0400,25.0000
-Matemática,LM:Gestão Comercial|LM:Eng. Computadores e Telemática,LM,Gestão Comercial,66.6667,0.0000,33.3333,LM,Eng. Computadores e Telemática,33.3333,0.0000,66.6667,0.0300,0.0000
-Matemática,LM:Gestão Comercial|LM:Eng. Informática,LM,Gestão Comercial,0.0000,0.0000,100.0000,LM,Eng. Informática,50.0000,0.0000,50.0000,0.0200,0.0000
-Matemática,LM:Gestão Comercial|LM:Eng. Biomédica,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. Biomédica,50.0000,0.0000,50.0000,0.0200,50.0000
+Gestão e Planeamento em Turismo,LM:Administração Pública|LM:Matemática,LM,Administração Pública,66.2338,14.2857,19.4805,LM,Matemática,75.3247,7.7922,16.8831,0.7700,55.8442
+Gestão e Planeamento em Turismo,LM:Medicina|LM:Matemática,LM,Medicina,72.9730,13.5135,13.5135,LM,Matemática,67.5676,10.8108,21.6216,0.7400,60.8108
+Gestão e Planeamento em Turismo,LM:Gestão|LM:Matemática,LM,Gestão,65.5172,3.4483,31.0345,LM,Matemática,65.5172,20.6897,13.7931,0.2900,51.7241
+Gestão e Planeamento em Turismo,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,82.3529,11.7647,5.8824,LM,Matemática,70.5882,23.5294,5.8824,0.1700,64.7059
+Gestão e Planeamento em Turismo,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,50.0000,0.0000,50.0000,LM,Matemática,16.6667,50.0000,33.3333,0.0600,50.0000
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Informática,LM,Matemática,32.9843,14.1361,52.8796,LM,Eng. Informática,12.0419,12.0419,75.9162,1.9100,14.1361
+Línguas e Relações Empresariais,LM:Matemática|LM:Contabilidade,LM,Matemática,39.3750,18.1250,42.5000,LM,Contabilidade,15.6250,10.0000,74.3750,1.6000,15.0000
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Química,LM,Matemática,38.1579,14.4737,47.3684,LM,Eng. Química,9.2105,3.9474,86.8421,0.7600,10.5263
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,19.6970,15.1515,65.1515,LM,Eng. Computadores e Telemática,16.6667,16.6667,66.6667,0.6600,15.1515
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,36.3636,18.1818,45.4545,LM,Eng. de Materiais,11.3636,11.3636,77.2727,0.4400,11.3636
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,27.7778,16.6667,55.5556,LM,Eng. Mecânica,2.7778,11.1111,86.1111,0.3600,13.8889
+Línguas e Relações Empresariais,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,47.0588,5.8824,47.0588,LM,Gestão e Planeamento em Turismo,5.8824,11.7647,82.3529,0.1700,11.7647
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,23.5294,35.2941,41.1765,LM,Eng. Biomédica,11.7647,5.8824,82.3529,0.1700,17.6471
+Línguas e Relações Empresariais,LM:Matemática|LM:Bioquímica,LM,Matemática,38.4615,15.3846,46.1538,LM,Bioquímica,7.6923,15.3846,76.9231,0.1300,15.3846
+Matemática,LM:Medicina|LM:Eng. Informática,LM,Medicina,44.2465,15.8129,39.9406,LM,Eng. Informática,26.4291,13.8827,59.6882,13.4700,27.7654
+Matemática,LM:Medicina|LM:Contabilidade,LM,Medicina,43.0651,15.4110,41.5240,LM,Contabilidade,19.5205,12.5000,67.9795,11.6800,22.5171
+Matemática,LM:Administração Pública|LM:Eng. Informática,LM,Administração Pública,47.7670,15.7282,36.5049,LM,Eng. Informática,23.0097,13.0097,63.9806,10.3000,23.0097
+Matemática,LM:Administração Pública|LM:Contabilidade,LM,Administração Pública,45.5293,17.7801,36.6906,LM,Contabilidade,21.7883,11.2025,67.0092,9.7300,21.9938
+Matemática,LM:Medicina|LM:Eng. Química,LM,Medicina,43.0303,15.5556,41.4141,LM,Eng. Química,15.1515,13.1313,71.7172,4.9500,20.4040
+Matemática,LM:Medicina|LM:Eng. Computadores e Telemática,LM,Medicina,39.6861,14.3498,45.9641,LM,Eng. Computadores e Telemática,26.0090,16.3677,57.6233,4.4600,26.6816
+Matemática,LM:Gestão|LM:Eng. Informática,LM,Gestão,38.4615,13.2867,48.2517,LM,Eng. Informática,19.1142,14.6853,66.2005,4.2900,22.6107
+Matemática,LM:Administração Pública|LM:Eng. Química,LM,Administração Pública,49.3671,13.1646,37.4684,LM,Eng. Química,16.2025,9.3671,74.4304,3.9500,17.2152
+Matemática,LM:Gestão|LM:Contabilidade,LM,Gestão,44.9735,15.8730,39.1534,LM,Contabilidade,21.1640,15.0794,63.7566,3.7800,28.0423
+Matemática,LM:Administração Pública|LM:Eng. Computadores e Telemática,LM,Administração Pública,49.5495,17.7177,32.7327,LM,Eng. Computadores e Telemática,29.7297,12.6126,57.6577,3.3300,30.6306
+Matemática,LM:Medicina|LM:Eng. de Materiais,LM,Medicina,42.0712,16.1812,41.7476,LM,Eng. de Materiais,15.5340,8.7379,75.7282,3.0900,17.4757
+Matemática,LM:Administração Pública|LM:Eng. de Materiais,LM,Administração Pública,50.1946,13.2296,36.5759,LM,Eng. de Materiais,14.7860,8.9494,76.2646,2.5700,16.3424
+Matemática,LM:Medicina|LM:Eng. Mecânica,LM,Medicina,43.4426,9.4262,47.1311,LM,Eng. Mecânica,6.1475,10.2459,83.6066,2.4400,11.8852
+Matemática,LM:Administração Pública|LM:Eng. Mecânica,LM,Administração Pública,47.0297,17.8218,35.1485,LM,Eng. Mecânica,9.9010,12.3762,77.7228,2.0200,10.3960
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Informática,LM,Línguas e Relações Empresariais,52.8796,14.1361,32.9843,LM,Eng. Informática,18.8482,11.5183,69.6335,1.9100,24.6073
+Matemática,LM:Línguas e Relações Empresariais|LM:Contabilidade,LM,Línguas e Relações Empresariais,42.5000,18.1250,39.3750,LM,Contabilidade,18.1250,8.1250,73.7500,1.6000,21.2500
+Matemática,LM:Gestão|LM:Eng. Computadores e Telemática,LM,Gestão,47.1698,8.8050,44.0252,LM,Eng. Computadores e Telemática,25.7862,16.9811,57.2327,1.5900,28.9308
+Matemática,LM:Medicina|LM:Bioquímica,LM,Medicina,48.2993,14.9660,36.7347,LM,Bioquímica,23.8095,12.2449,63.9456,1.4700,27.2109
+Matemática,LM:Gestão|LM:Eng. Química,LM,Gestão,34.2857,15.7143,50.0000,LM,Eng. Química,20.7143,9.2857,70.0000,1.4000,23.5714
+Matemática,LM:Administração Pública|LM:Bioquímica,LM,Administração Pública,44.6429,16.9643,38.3929,LM,Bioquímica,13.3929,13.3929,73.2143,1.1200,13.3929
+Matemática,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,44.1441,14.4144,41.4414,LM,Eng. de Materiais,13.5135,13.5135,72.9730,1.1100,25.2252
+Matemática,LM:Medicina|LM:Eng. Biomédica,LM,Medicina,44.6809,14.8936,40.4255,LM,Eng. Biomédica,8.5106,11.7021,79.7872,0.9400,14.8936
+Matemática,LM:Administração Pública|LM:Gestão e Planeamento em Turismo,LM,Administração Pública,46.7532,9.0909,44.1558,LM,Gestão e Planeamento em Turismo,16.8831,7.7922,75.3247,0.7700,16.8831
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Química,LM,Línguas e Relações Empresariais,47.3684,14.4737,38.1579,LM,Eng. Química,7.8947,11.8421,80.2632,0.7600,17.1053
+Matemática,LM:Medicina|LM:Gestão e Planeamento em Turismo,LM,Medicina,48.6486,10.8108,40.5405,LM,Gestão e Planeamento em Turismo,21.6216,10.8108,67.5676,0.7400,24.3243
+Matemática,LM:Gestão|LM:Eng. Mecânica,LM,Gestão,49.3151,10.9589,39.7260,LM,Eng. Mecânica,12.3288,16.4384,71.2329,0.7300,23.2877
+Matemática,LM:Administração Pública|LM:Eng. Biomédica,LM,Administração Pública,48.5294,13.2353,38.2353,LM,Eng. Biomédica,14.7059,5.8824,79.4118,0.6800,16.1765
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Computadores e Telemática,LM,Línguas e Relações Empresariais,65.1515,15.1515,19.6970,LM,Eng. Computadores e Telemática,36.3636,9.0909,54.5455,0.6600,40.9091
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Contabilidade,LM,Eng. Eletrónica e Telecomunicações,31.1475,18.0328,50.8197,LM,Contabilidade,29.5082,4.9180,65.5738,0.6100,19.6721
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Informática,LM,Eng. Eletrónica e Telecomunicações,27.5862,20.6897,51.7241,LM,Eng. Informática,22.4138,15.5172,62.0690,0.5800,17.2414
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. de Materiais,LM,Línguas e Relações Empresariais,45.4545,18.1818,36.3636,LM,Eng. de Materiais,9.0909,13.6364,77.2727,0.4400,22.7273
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Mecânica,LM,Línguas e Relações Empresariais,55.5556,16.6667,27.7778,LM,Eng. Mecânica,11.1111,11.1111,77.7778,0.3600,22.2222
+Matemática,LM:Gestão|LM:Bioquímica,LM,Gestão,58.0645,6.4516,35.4839,LM,Bioquímica,19.3548,19.3548,61.2903,0.3100,25.8065
+Matemática,LM:Gestão|LM:Gestão e Planeamento em Turismo,LM,Gestão,34.4828,17.2414,48.2759,LM,Gestão e Planeamento em Turismo,13.7931,20.6897,65.5172,0.2900,24.1379
+Matemática,LM:Gestão|LM:Eng. Biomédica,LM,Gestão,51.8519,11.1111,37.0370,LM,Eng. Biomédica,7.4074,11.1111,81.4815,0.2700,18.5185
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Computadores e Telemática,LM,Eng. Eletrónica e Telecomunicações,50.0000,4.1667,45.8333,LM,Eng. Computadores e Telemática,33.3333,12.5000,54.1667,0.2400,37.5000
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Química,LM,Eng. Eletrónica e Telecomunicações,26.0870,8.6957,65.2174,LM,Eng. Química,17.3913,13.0435,69.5652,0.2300,8.6957
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Mecânica,LM,Eng. Eletrónica e Telecomunicações,19.0476,23.8095,57.1429,LM,Eng. Mecânica,14.2857,14.2857,71.4286,0.2100,14.2857
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. de Materiais,LM,Eng. Eletrónica e Telecomunicações,33.3333,22.2222,44.4444,LM,Eng. de Materiais,11.1111,22.2222,66.6667,0.1800,5.5556
+Matemática,LM:Línguas e Relações Empresariais|LM:Gestão e Planeamento em Turismo,LM,Línguas e Relações Empresariais,47.0588,5.8824,47.0588,LM,Gestão e Planeamento em Turismo,5.8824,23.5294,70.5882,0.1700,23.5294
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Biomédica,LM,Línguas e Relações Empresariais,41.1765,35.2941,23.5294,LM,Eng. Biomédica,5.8824,5.8824,88.2353,0.1700,5.8824
+Matemática,LM:Línguas e Relações Empresariais|LM:Bioquímica,LM,Línguas e Relações Empresariais,46.1538,15.3846,38.4615,LM,Bioquímica,15.3846,0.0000,84.6154,0.1300,15.3846
+Matemática,LM:Gestão Comercial|LM:Eng. Informática,LM,Gestão Comercial,33.3333,16.6667,50.0000,LM,Eng. Informática,16.6667,0.0000,83.3333,0.0600,16.6667
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Bioquímica,LM,Eng. Eletrónica e Telecomunicações,50.0000,0.0000,50.0000,LM,Bioquímica,0.0000,50.0000,50.0000,0.0600,16.6667
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Gestão e Planeamento em Turismo,LM,Eng. Eletrónica e Telecomunicações,0.0000,33.3333,66.6667,LM,Gestão e Planeamento em Turismo,33.3333,50.0000,16.6667,0.0600,0.0000
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Biomédica,LM,Eng. Eletrónica e Telecomunicações,33.3333,0.0000,66.6667,LM,Eng. Biomédica,0.0000,0.0000,100.0000,0.0300,0.0000
+Matemática,LM:Gestão Comercial|LM:Eng. Computadores e Telemática,LM,Gestão Comercial,0.0000,0.0000,100.0000,LM,Eng. Computadores e Telemática,0.0000,0.0000,100.0000,0.0200,0.0000
+Matemática,LM:Gestão Comercial|LM:Eng. Química,LM,Gestão Comercial,0.0000,50.0000,50.0000,LM,Eng. Química,0.0000,0.0000,100.0000,0.0200,0.0000
+Matemática,LM:Gestão Comercial|LM:Contabilidade,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Contabilidade,0.0000,100.0000,0.0000,0.0100,100.0000
 Matemática,LM:Gestão Comercial|LM:Eng. de Materiais,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Eng. de Materiais,0.0000,0.0000,100.0000,0.0100,0.0000
-Matemática,LM:Gestão Comercial|LM:Bioquímica,LM,Gestão Comercial,100.0000,0.0000,0.0000,LM,Bioquímica,0.0000,0.0000,100.0000,0.0100,0.0000
-Medicina,LM:Matemática|LM:Eng. Informática,LM,Matemática,40.3537,18.9711,40.6752,LM,Eng. Informática,23.8746,13.1029,63.0225,12.4400,22.8296
-Medicina,LM:Matemática|LM:Contabilidade,LM,Matemática,37.9338,21.2268,40.8394,LM,Contabilidade,19.4512,12.2680,68.2809,12.3900,19.9354
-Medicina,LM:Matemática|LM:Eng. Química,LM,Matemática,44.1964,18.9732,36.8304,LM,Eng. Química,14.9554,11.1607,73.8839,4.4800,17.1875
-Medicina,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,39.6419,18.4143,41.9437,LM,Eng. Computadores e Telemática,26.0870,16.3683,57.5448,3.9100,25.5754
-Medicina,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,42.8125,15.9375,41.2500,LM,Eng. de Materiais,10.0000,7.1875,82.8125,3.2000,14.6875
-Medicina,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,39.0135,24.6637,36.3229,LM,Eng. Mecânica,11.2108,4.9327,83.8565,2.2300,13.4529
-Medicina,LM:Matemática|LM:Bioquímica,LM,Matemática,40.6250,21.8750,37.5000,LM,Bioquímica,13.1250,11.2500,75.6250,1.6000,18.7500
-Medicina,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,40.6593,18.6813,40.6593,LM,Eng. Biomédica,9.8901,4.3956,85.7143,0.9100,8.7912
-Medicina,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,47.2973,17.5676,35.1351,LM,Gestão e Planeamento em Turismo,20.2703,12.1622,67.5676,0.7400,25.6757
+Medicina,LM:Matemática|LM:Eng. Informática,LM,Matemática,39.9406,15.8129,44.2465,LM,Eng. Informática,22.0490,14.2539,63.6971,13.4700,22.1232
+Medicina,LM:Matemática|LM:Contabilidade,LM,Matemática,41.5240,15.4110,43.0651,LM,Contabilidade,20.4623,13.0993,66.4384,11.6800,20.4623
+Medicina,LM:Matemática|LM:Eng. Química,LM,Matemática,41.4141,15.5556,43.0303,LM,Eng. Química,15.5556,11.9192,72.5253,4.9500,17.5758
+Medicina,LM:Matemática|LM:Eng. Computadores e Telemática,LM,Matemática,45.9641,14.3498,39.6861,LM,Eng. Computadores e Telemática,30.7175,14.3498,54.9327,4.4600,29.1480
+Medicina,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,41.7476,16.1812,42.0712,LM,Eng. de Materiais,13.2686,9.7087,77.0227,3.0900,16.5049
+Medicina,LM:Matemática|LM:Eng. Mecânica,LM,Matemática,47.1311,9.4262,43.4426,LM,Eng. Mecânica,12.7049,7.7869,79.5082,2.4400,16.3934
+Medicina,LM:Matemática|LM:Bioquímica,LM,Matemática,36.7347,14.9660,48.2993,LM,Bioquímica,19.7279,9.5238,70.7483,1.4700,17.6871
+Medicina,LM:Matemática|LM:Eng. Biomédica,LM,Matemática,40.4255,14.8936,44.6809,LM,Eng. Biomédica,6.3830,8.5106,85.1064,0.9400,7.4468
+Medicina,LM:Matemática|LM:Gestão e Planeamento em Turismo,LM,Matemática,40.5405,10.8108,48.6486,LM,Gestão e Planeamento em Turismo,13.5135,13.5135,72.9730,0.7400,14.8649
