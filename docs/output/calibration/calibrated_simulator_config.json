@@ -2,18 +2,18 @@
   "ANDEBOL MISTO": {
     "sport_type": "andebol",
     "base_goals": 20.123745819397993,
-    "base_goals_std": 6.984076826084443,
-    "dispersion_k": 14.133141452472792,
+    "base_goals_std": 6.9840768260844435,
+    "dispersion_k": 14.133141452472788,
     "base_draw_rate": 0.05351170568561873,
-    "draw_elo_sensitivity": 0.003161787848058291,
+    "draw_elo_sensitivity": 0.005583561096491389,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.4243481512100535,
-      "coef_linear": -0.003161787848058291,
-      "coef_quadratic": -4.6818437532731686e-06
+      "intercept": -2.4200139541857317,
+      "coef_linear": -0.005583561096491389,
+      "coef_quadratic": 8.707815349288252e-06
     },
-    "margin_elo_slope": 0.010251744823039739,
-    "margin_elo_intercept": 6.035527852176811,
+    "margin_elo_slope": 0.016195541148469113,
+    "margin_elo_intercept": 5.278363077148107,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
@@ -31,7 +31,7 @@
   "BASQUETEBOL FEMININO": {
     "sport_type": "basquete",
     "base_goals": 8.704,
-    "base_goals_std": 6.056433273800677,
+    "base_goals_std": 6.056433273800678,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -41,11 +41,11 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.00826950963374737,
-    "margin_elo_intercept": 7.171285419058755,
+    "margin_elo_slope": 0.01118281021334965,
+    "margin_elo_intercept": 6.7683902857283424,
     "elo_adjustment_limit": 0.5,
     "base_score": 8.704,
-    "sigma": 6.056433273800677,
+    "sigma": 6.056433273800678,
     "division_params": {
       "1": {
         "base_goals": 8.704,
@@ -67,7 +67,7 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0028232562434616494,
+    "margin_elo_slope": 0.002823256243461649,
     "margin_elo_intercept": 5.243106286558641,
     "elo_adjustment_limit": 0.5,
     "base_score": 9.942073170731707,
@@ -91,15 +91,15 @@
     "base_goals_std": 2.2595585553864828,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10256410256410256,
-    "draw_elo_sensitivity": 0.014959892066601536,
+    "draw_elo_sensitivity": 0.007121834615688456,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.8594663143381727,
-      "coef_linear": 0.014959892066601536,
-      "coef_quadratic": -5.0865500493583435e-05
+      "intercept": -2.478609378354636,
+      "coef_linear": 0.007121834615688456,
+      "coef_quadratic": -2.2948634357304798e-05
     },
-    "margin_elo_slope": 0.0011471452312425692,
-    "margin_elo_intercept": 2.9797621103957406,
+    "margin_elo_slope": 0.0013937843059194936,
+    "margin_elo_intercept": 2.936388483989501,
     "elo_adjustment_limit": 1.0,
     "division_params": {
       "1": {
@@ -127,8 +127,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.008473309194645649,
-    "margin_elo_intercept": 4.316138200665131,
+    "margin_elo_slope": 0.004149962695935793,
+    "margin_elo_intercept": 4.846854466623654,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
@@ -140,25 +140,25 @@
   },
   "FUTSAL MASCULINO": {
     "sport_type": "futsal",
-    "base_goals": 3.360227272727273,
-    "base_goals_std": 2.8305974221935775,
+    "base_goals": 3.360045146726862,
+    "base_goals_std": 2.8268595626021273,
     "dispersion_k": 3.0,
-    "base_draw_rate": 0.09772727272727273,
-    "draw_elo_sensitivity": 0.0019166848073500764,
+    "base_draw_rate": 0.09932279909706546,
+    "draw_elo_sensitivity": 0.006575332769032896,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -1.7344988609196774,
-      "coef_linear": -0.0019166848073500764,
-      "coef_quadratic": -1.708649157616877e-05
+      "intercept": -2.2449429582388514,
+      "coef_linear": 0.006575332769032896,
+      "coef_quadratic": -3.450868967318413e-05
     },
-    "margin_elo_slope": 0.005948211880163921,
-    "margin_elo_intercept": 2.9472632673932786,
+    "margin_elo_slope": 0.004928268009874065,
+    "margin_elo_intercept": 3.039783276859149,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
-        "base_goals": 3.1265060240963853,
-        "dispersion_k": 3.906783471362061,
-        "base_draw_rate": 0.0963855421686747
+        "base_goals": 3.1301775147928996,
+        "dispersion_k": 3.9412560032674677,
+        "base_draw_rate": 0.10059171597633136
       },
       "2": {
         "base_goals": 3.5018248175182483,
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0009648345483030026,
-    "margin_elo_intercept": 1.5977545752115796,
+    "margin_elo_slope": 0.000684470973661034,
+    "margin_elo_intercept": 1.6269006742725631,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -213,8 +213,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.000532235133238348,
-    "margin_elo_intercept": 1.625262467981778,
+    "margin_elo_slope": 0.00035288041900001385,
+    "margin_elo_intercept": 1.6488175816942237,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
