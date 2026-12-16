@@ -62,8 +62,8 @@
       "tie_points": 9,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. de Materiais",
-        "Eng. Civil"
+        "Eng. Civil",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -112,8 +112,8 @@
       "tie_points": 7,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. Computadores e Telemática",
-        "Eng. Eletrónica e Telecomunicações"
+        "Eng. Eletrónica e Telecomunicações",
+        "Eng. Computadores e Telemática"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -162,9 +162,9 @@
       "tie_points": 13,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Automação e Sistemas de Produção",
         "Ciências do Mar",
-        "Eng. Mecânica B"
+        "Eng. Mecânica B",
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -226,8 +226,8 @@
       "tie_type": "mini_league",
       "tied_teams": [
         "Ciências Biomédicas",
-        "Biotecnologia",
-        "Eng. Biomédica"
+        "Gestão",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -241,93 +241,43 @@
       "used_global_fallback": false,
       "standings": [
         {
-          "team": "Eng. Biomédica",
+          "team": "Ciências Biomédicas",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
             "pontos_h2h": 3,
-            "diferenca_golos_h2h": 15,
+            "diferenca_golos_h2h": 6,
             "golos_marcados_h2h": 15,
-            "diferenca_golos": 14,
-            "golos_marcados": 51
+            "diferenca_golos": -33,
+            "golos_marcados": 63
           }
         },
         {
-          "team": "Biotecnologia",
+          "team": "MTC",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
             "pontos_h2h": 1,
-            "diferenca_golos_h2h": -15,
-            "golos_marcados_h2h": 0,
-            "diferenca_golos": -23,
-            "golos_marcados": 64
+            "diferenca_golos_h2h": -6,
+            "golos_marcados_h2h": 9,
+            "diferenca_golos": -6,
+            "golos_marcados": 83
           }
         },
         {
-          "team": "Ciências Biomédicas",
+          "team": "Gestão",
           "rank_in_tiebreak": 3,
           "criteria_values": {
             "faltas_comparencia": 0,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "diferenca_golos": -33,
-            "golos_marcados": 63
+            "diferenca_golos": 6,
+            "golos_marcados": 102
           }
         }
       ],
       "event_id": 5
-    },
-    {
-      "context": {
-        "Divisao": 2,
-        "Grupo": null,
-        "ranking_key": "2ª Divisão"
-      },
-      "tie_points": 6,
-      "tie_type": "head_to_head",
-      "tied_teams": [
-        "MTC",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "diferenca_golos",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "standings": [
-        {
-          "team": "MTC",
-          "rank_in_tiebreak": 1,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "diferenca_golos": -13,
-            "golos_marcados": 60
-          }
-        },
-        {
-          "team": "Biologia",
-          "rank_in_tiebreak": 2,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "diferenca_golos": -43,
-            "golos_marcados": 64
-          }
-        }
-      ],
-      "event_id": 6
     }
   ],
   "indexByContextTeam": {
@@ -400,8 +350,8 @@
       "tie_type": "head_to_head",
       "tie_points": 9,
       "tied_teams": [
-        "Eng. de Materiais",
-        "Eng. Civil"
+        "Eng. Civil",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -431,8 +381,8 @@
       "tie_type": "head_to_head",
       "tie_points": 9,
       "tied_teams": [
-        "Eng. de Materiais",
-        "Eng. Civil"
+        "Eng. Civil",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -462,8 +412,8 @@
       "tie_type": "head_to_head",
       "tie_points": 7,
       "tied_teams": [
-        "Eng. Computadores e Telemática",
-        "Eng. Eletrónica e Telecomunicações"
+        "Eng. Eletrónica e Telecomunicações",
+        "Eng. Computadores e Telemática"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -493,8 +443,8 @@
       "tie_type": "head_to_head",
       "tie_points": 7,
       "tied_teams": [
-        "Eng. Computadores e Telemática",
-        "Eng. Eletrónica e Telecomunicações"
+        "Eng. Eletrónica e Telecomunicações",
+        "Eng. Computadores e Telemática"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -524,9 +474,9 @@
       "tie_type": "mini_league",
       "tie_points": 13,
       "tied_teams": [
-        "Automação e Sistemas de Produção",
         "Ciências do Mar",
-        "Eng. Mecânica B"
+        "Eng. Mecânica B",
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -556,9 +506,9 @@
       "tie_type": "mini_league",
       "tie_points": 13,
       "tied_teams": [
-        "Automação e Sistemas de Produção",
         "Ciências do Mar",
-        "Eng. Mecânica B"
+        "Eng. Mecânica B",
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -588,9 +538,9 @@
       "tie_type": "mini_league",
       "tie_points": 13,
       "tied_teams": [
-        "Automação e Sistemas de Produção",
         "Ciências do Mar",
-        "Eng. Mecânica B"
+        "Eng. Mecânica B",
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -613,16 +563,16 @@
       "rank_in_tiebreak": 3,
       "final_position": 4
     },
-    "2ª Divisão::Eng. Biomédica": {
+    "2ª Divisão::Ciências Biomédicas": {
       "event_id": 5,
       "ranking_key": "2ª Divisão",
-      "team": "Eng. Biomédica",
+      "team": "Ciências Biomédicas",
       "tie_type": "mini_league",
       "tie_points": 9,
       "tied_teams": [
         "Ciências Biomédicas",
-        "Biotecnologia",
-        "Eng. Biomédica"
+        "Gestão",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -637,24 +587,24 @@
       "criteria_values": {
         "faltas_comparencia": 0,
         "pontos_h2h": 3,
-        "diferenca_golos_h2h": 15,
+        "diferenca_golos_h2h": 6,
         "golos_marcados_h2h": 15,
-        "diferenca_golos": 14,
-        "golos_marcados": 51
+        "diferenca_golos": -33,
+        "golos_marcados": 63
       },
       "rank_in_tiebreak": 1,
-      "final_position": 6
+      "final_position": 7
     },
-    "2ª Divisão::Biotecnologia": {
+    "2ª Divisão::MTC": {
       "event_id": 5,
       "ranking_key": "2ª Divisão",
-      "team": "Biotecnologia",
+      "team": "MTC",
       "tie_type": "mini_league",
       "tie_points": 9,
       "tied_teams": [
         "Ciências Biomédicas",
-        "Biotecnologia",
-        "Eng. Biomédica"
+        "Gestão",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -669,24 +619,24 @@
       "criteria_values": {
         "faltas_comparencia": 0,
         "pontos_h2h": 1,
-        "diferenca_golos_h2h": -15,
-        "golos_marcados_h2h": 0,
-        "diferenca_golos": -23,
-        "golos_marcados": 64
+        "diferenca_golos_h2h": -6,
+        "golos_marcados_h2h": 9,
+        "diferenca_golos": -6,
+        "golos_marcados": 83
       },
       "rank_in_tiebreak": 2,
-      "final_position": 7
+      "final_position": 8
     },
-    "2ª Divisão::Ciências Biomédicas": {
+    "2ª Divisão::Gestão": {
       "event_id": 5,
       "ranking_key": "2ª Divisão",
-      "team": "Ciências Biomédicas",
+      "team": "Gestão",
       "tie_type": "mini_league",
       "tie_points": 9,
       "tied_teams": [
         "Ciências Biomédicas",
-        "Biotecnologia",
-        "Eng. Biomédica"
+        "Gestão",
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -703,73 +653,11 @@
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "diferenca_golos": -33,
-        "golos_marcados": 63
+        "diferenca_golos": 6,
+        "golos_marcados": 102
       },
       "rank_in_tiebreak": 3,
-      "final_position": 8
-    },
-    "2ª Divisão::MTC": {
-      "event_id": 6,
-      "ranking_key": "2ª Divisão",
-      "team": "MTC",
-      "tie_type": "head_to_head",
-      "tie_points": 6,
-      "tied_teams": [
-        "MTC",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "diferenca_golos",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "diferenca_golos": -13,
-        "golos_marcados": 60
-      },
-      "rank_in_tiebreak": 1,
-      "final_position": 10
-    },
-    "2ª Divisão::Biologia": {
-      "event_id": 6,
-      "ranking_key": "2ª Divisão",
-      "team": "Biologia",
-      "tie_type": "head_to_head",
-      "tie_points": 6,
-      "tied_teams": [
-        "MTC",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "diferenca_golos",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "diferenca_golos": -43,
-        "golos_marcados": 64
-      },
-      "rank_in_tiebreak": 2,
-      "final_position": 11
+      "final_position": 9
     }
   }
 }

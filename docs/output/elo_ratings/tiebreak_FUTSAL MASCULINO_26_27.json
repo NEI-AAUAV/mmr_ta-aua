@@ -13,11 +13,11 @@
       "tie_type": "mini_league",
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -114,8 +114,8 @@
       "tie_points": 3,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Contabilidade",
-        "Eng. Química"
+        "Eng. Química",
+        "Contabilidade"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -164,9 +164,10 @@
       "tie_points": 6,
       "tie_type": "mini_league",
       "tied_teams": [
+        "Biologia",
+        "Medicina",
         "Eng. Mecânica B",
-        "Línguas e Relações Empresariais",
-        "Medicina"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -204,8 +205,20 @@
           }
         },
         {
-          "team": "Línguas e Relações Empresariais",
+          "team": "Biologia",
           "rank_in_tiebreak": 3,
+          "criteria_values": {
+            "faltas_comparencia": 0,
+            "pontos_h2h": 0,
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "diferenca_golos": 5,
+            "golos_marcados": 19
+          }
+        },
+        {
+          "team": "Línguas e Relações Empresariais",
+          "rank_in_tiebreak": 4,
           "criteria_values": {
             "faltas_comparencia": 0,
             "pontos_h2h": 0,
@@ -225,11 +238,10 @@
         "ranking_key": "2ª Divisão - Grupo A"
       },
       "tie_points": 3,
-      "tie_type": "mini_league",
+      "tie_type": "head_to_head",
       "tied_teams": [
-        "Gestão Comercial",
-        "Biologia",
-        "Gestão"
+        "Gestão",
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -239,24 +251,12 @@
         "diferenca_golos",
         "golos_marcados"
       ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
       "standings": [
         {
-          "team": "Gestão Comercial",
-          "rank_in_tiebreak": 1,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "pontos_h2h": 3,
-            "diferenca_golos_h2h": 3,
-            "golos_marcados_h2h": 5,
-            "diferenca_golos": 2,
-            "golos_marcados": 5
-          }
-        },
-        {
           "team": "Gestão",
-          "rank_in_tiebreak": 2,
+          "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
             "pontos_h2h": 0,
@@ -267,15 +267,15 @@
           }
         },
         {
-          "team": "Biologia",
-          "rank_in_tiebreak": 3,
+          "team": "Gestão Comercial",
+          "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
             "pontos_h2h": 0,
-            "diferenca_golos_h2h": -3,
-            "golos_marcados_h2h": 2,
-            "diferenca_golos": -2,
-            "golos_marcados": 12
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "diferenca_golos": 2,
+            "golos_marcados": 5
           }
         }
       ],
@@ -290,9 +290,9 @@
       "tie_points": 0,
       "tie_type": "mini_league",
       "tied_teams": [
-        "MTC",
+        "Tradução",
         "Ciências do Mar",
-        "Tradução"
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -313,7 +313,7 @@
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "diferenca_golos": -16,
+            "diferenca_golos": -23,
             "golos_marcados": 5
           }
         },
@@ -353,9 +353,9 @@
       "tie_points": 9,
       "tie_type": "mini_league",
       "tied_teams": [
+        "Matemática",
         "Marketing",
-        "Educação Básica",
-        "Matemática"
+        "Educação Básica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -416,9 +416,9 @@
       "tie_points": 6,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Economia",
         "Eng. Civil",
-        "Música"
+        "Música",
+        "Economia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -479,9 +479,9 @@
       "tie_points": 0,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Automação e Sistemas de Produção",
+        "Biologia e Geologia",
         "Eng. Física",
-        "Biologia e Geologia"
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -543,11 +543,11 @@
       "tie_points": 6,
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -578,11 +578,11 @@
       "tie_points": 6,
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -613,11 +613,11 @@
       "tie_points": 6,
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -648,11 +648,11 @@
       "tie_points": 6,
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -683,11 +683,11 @@
       "tie_points": 6,
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -718,11 +718,11 @@
       "tie_points": 6,
       "tied_teams": [
         "Eng. Mecânica",
-        "Bioquímica",
-        "Eng. de Materiais",
-        "Eng. Computadores e Telemática",
         "Eng. Informática",
-        "Gestão e Planeamento em Turismo"
+        "Bioquímica",
+        "Eng. Computadores e Telemática",
+        "Gestão e Planeamento em Turismo",
+        "Eng. de Materiais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -752,8 +752,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Contabilidade",
-        "Eng. Química"
+        "Eng. Química",
+        "Contabilidade"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -783,8 +783,8 @@
       "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Contabilidade",
-        "Eng. Química"
+        "Eng. Química",
+        "Contabilidade"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -814,9 +814,10 @@
       "tie_type": "mini_league",
       "tie_points": 6,
       "tied_teams": [
+        "Biologia",
+        "Medicina",
         "Eng. Mecânica B",
-        "Línguas e Relações Empresariais",
-        "Medicina"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -846,9 +847,10 @@
       "tie_type": "mini_league",
       "tie_points": 6,
       "tied_teams": [
+        "Biologia",
+        "Medicina",
         "Eng. Mecânica B",
-        "Línguas e Relações Empresariais",
-        "Medicina"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -871,6 +873,39 @@
       "rank_in_tiebreak": 2,
       "final_position": 4
     },
+    "2ª Divisão - Grupo A::Biologia": {
+      "event_id": 3,
+      "ranking_key": "2ª Divisão - Grupo A",
+      "team": "Biologia",
+      "tie_type": "mini_league",
+      "tie_points": 6,
+      "tied_teams": [
+        "Biologia",
+        "Medicina",
+        "Eng. Mecânica B",
+        "Línguas e Relações Empresariais"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "diferenca_golos",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "diferenca_golos": 5,
+        "golos_marcados": 19
+      },
+      "rank_in_tiebreak": 3,
+      "final_position": 5
+    },
     "2ª Divisão - Grupo A::Línguas e Relações Empresariais": {
       "event_id": 3,
       "ranking_key": "2ª Divisão - Grupo A",
@@ -878,9 +913,10 @@
       "tie_type": "mini_league",
       "tie_points": 6,
       "tied_teams": [
+        "Biologia",
+        "Medicina",
         "Eng. Mecânica B",
-        "Línguas e Relações Empresariais",
-        "Medicina"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -900,115 +936,18 @@
         "diferenca_golos": -2,
         "golos_marcados": 7
       },
-      "rank_in_tiebreak": 3,
-      "final_position": 5
-    },
-    "2ª Divisão - Grupo A::Gestão Comercial": {
-      "event_id": 4,
-      "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Gestão Comercial",
-      "tie_type": "mini_league",
-      "tie_points": 3,
-      "tied_teams": [
-        "Gestão Comercial",
-        "Biologia",
-        "Gestão"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "diferenca_golos",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "pontos_h2h": 3,
-        "diferenca_golos_h2h": 3,
-        "golos_marcados_h2h": 5,
-        "diferenca_golos": 2,
-        "golos_marcados": 5
-      },
-      "rank_in_tiebreak": 1,
+      "rank_in_tiebreak": 4,
       "final_position": 6
     },
     "2ª Divisão - Grupo A::Gestão": {
       "event_id": 4,
       "ranking_key": "2ª Divisão - Grupo A",
       "team": "Gestão",
-      "tie_type": "mini_league",
+      "tie_type": "head_to_head",
       "tie_points": 3,
       "tied_teams": [
-        "Gestão Comercial",
-        "Biologia",
-        "Gestão"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "diferenca_golos",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "diferenca_golos": 7,
-        "golos_marcados": 12
-      },
-      "rank_in_tiebreak": 2,
-      "final_position": 7
-    },
-    "2ª Divisão - Grupo A::Biologia": {
-      "event_id": 4,
-      "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Biologia",
-      "tie_type": "mini_league",
-      "tie_points": 3,
-      "tied_teams": [
-        "Gestão Comercial",
-        "Biologia",
-        "Gestão"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "diferenca_golos",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": -3,
-        "golos_marcados_h2h": 2,
-        "diferenca_golos": -2,
-        "golos_marcados": 12
-      },
-      "rank_in_tiebreak": 3,
-      "final_position": 8
-    },
-    "2ª Divisão - Grupo A::Ciências do Mar": {
-      "event_id": 5,
-      "ranking_key": "2ª Divisão - Grupo A",
-      "team": "Ciências do Mar",
-      "tie_type": "mini_league",
-      "tie_points": 0,
-      "tied_teams": [
-        "MTC",
-        "Ciências do Mar",
-        "Tradução"
+        "Gestão",
+        "Gestão Comercial"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1025,7 +964,70 @@
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "diferenca_golos": -16,
+        "diferenca_golos": 7,
+        "golos_marcados": 12
+      },
+      "rank_in_tiebreak": 1,
+      "final_position": 7
+    },
+    "2ª Divisão - Grupo A::Gestão Comercial": {
+      "event_id": 4,
+      "ranking_key": "2ª Divisão - Grupo A",
+      "team": "Gestão Comercial",
+      "tie_type": "head_to_head",
+      "tie_points": 3,
+      "tied_teams": [
+        "Gestão",
+        "Gestão Comercial"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "diferenca_golos",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "diferenca_golos": 2,
+        "golos_marcados": 5
+      },
+      "rank_in_tiebreak": 2,
+      "final_position": 8
+    },
+    "2ª Divisão - Grupo A::Ciências do Mar": {
+      "event_id": 5,
+      "ranking_key": "2ª Divisão - Grupo A",
+      "team": "Ciências do Mar",
+      "tie_type": "mini_league",
+      "tie_points": 0,
+      "tied_teams": [
+        "Tradução",
+        "Ciências do Mar",
+        "MTC"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "diferenca_golos",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "diferenca_golos": -23,
         "golos_marcados": 5
       },
       "rank_in_tiebreak": 1,
@@ -1038,9 +1040,9 @@
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
-        "MTC",
+        "Tradução",
         "Ciências do Mar",
-        "Tradução"
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1070,9 +1072,9 @@
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
-        "MTC",
+        "Tradução",
         "Ciências do Mar",
-        "Tradução"
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1102,9 +1104,9 @@
       "tie_type": "mini_league",
       "tie_points": 9,
       "tied_teams": [
+        "Matemática",
         "Marketing",
-        "Educação Básica",
-        "Matemática"
+        "Educação Básica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1134,9 +1136,9 @@
       "tie_type": "mini_league",
       "tie_points": 9,
       "tied_teams": [
+        "Matemática",
         "Marketing",
-        "Educação Básica",
-        "Matemática"
+        "Educação Básica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1166,9 +1168,9 @@
       "tie_type": "mini_league",
       "tie_points": 9,
       "tied_teams": [
+        "Matemática",
         "Marketing",
-        "Educação Básica",
-        "Matemática"
+        "Educação Básica"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1198,9 +1200,9 @@
       "tie_type": "mini_league",
       "tie_points": 6,
       "tied_teams": [
-        "Economia",
         "Eng. Civil",
-        "Música"
+        "Música",
+        "Economia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1230,9 +1232,9 @@
       "tie_type": "mini_league",
       "tie_points": 6,
       "tied_teams": [
-        "Economia",
         "Eng. Civil",
-        "Música"
+        "Música",
+        "Economia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1262,9 +1264,9 @@
       "tie_type": "mini_league",
       "tie_points": 6,
       "tied_teams": [
-        "Economia",
         "Eng. Civil",
-        "Música"
+        "Música",
+        "Economia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1294,9 +1296,9 @@
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
-        "Automação e Sistemas de Produção",
+        "Biologia e Geologia",
         "Eng. Física",
-        "Biologia e Geologia"
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1326,9 +1328,9 @@
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
-        "Automação e Sistemas de Produção",
+        "Biologia e Geologia",
         "Eng. Física",
-        "Biologia e Geologia"
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1358,9 +1360,9 @@
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
-        "Automação e Sistemas de Produção",
+        "Biologia e Geologia",
         "Eng. Física",
-        "Biologia e Geologia"
+        "Automação e Sistemas de Produção"
       ],
       "criteria_order": [
         "faltas_comparencia",

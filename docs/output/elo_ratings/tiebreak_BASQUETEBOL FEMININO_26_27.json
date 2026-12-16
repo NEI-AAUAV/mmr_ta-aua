@@ -9,12 +9,11 @@
         "Grupo": "A",
         "ranking_key": "1ª Divisão - Grupo A"
       },
-      "tie_points": 4,
-      "tie_type": "mini_league",
+      "tie_points": 6,
+      "tie_type": "head_to_head",
       "tied_teams": [
-        "Fisioterapia",
         "Eng. e Gestão Industrial",
-        "Eng. Eletrónica e Telecomunicações"
+        "Fisioterapia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -32,35 +31,23 @@
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 40,
+            "diferenca_golos": 57,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 41
-          }
-        },
-        {
-          "team": "Eng. Eletrónica e Telecomunicações",
-          "rank_in_tiebreak": 2,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "diferenca_golos": 23,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "golos_marcados": 30
+            "golos_marcados": 62
           }
         },
         {
           "team": "Eng. e Gestão Industrial",
-          "rank_in_tiebreak": 3,
+          "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 9,
+            "diferenca_golos": 14,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 17
+            "golos_marcados": 30
           }
         }
       ],
@@ -72,13 +59,12 @@
         "Grupo": "A",
         "ranking_key": "1ª Divisão - Grupo A"
       },
-      "tie_points": 2,
+      "tie_points": 4,
       "tie_type": "mini_league",
       "tied_teams": [
-        "Eng. Física",
+        "Eng. Eletrónica e Telecomunicações",
         "Bioquímica",
-        "Contabilidade",
-        "Psicologia"
+        "Eng. Física"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -88,31 +74,31 @@
         "golos_marcados_h2h",
         "golos_marcados"
       ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
       "standings": [
         {
           "team": "Eng. Física",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 3,
+            "diferenca_golos": 7,
             "pontos_h2h": 2,
-            "diferenca_golos_h2h": 5,
-            "golos_marcados_h2h": 9,
-            "golos_marcados": 16
+            "diferenca_golos_h2h": 3,
+            "golos_marcados_h2h": 16,
+            "golos_marcados": 23
           }
         },
         {
-          "team": "Contabilidade",
+          "team": "Eng. Eletrónica e Telecomunicações",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 3,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": -1,
-            "golos_marcados_h2h": 8,
-            "golos_marcados": 20
+            "diferenca_golos": 6,
+            "pontos_h2h": 2,
+            "diferenca_golos_h2h": 2,
+            "golos_marcados_h2h": 9,
+            "golos_marcados": 34
           }
         },
         {
@@ -120,23 +106,11 @@
           "rank_in_tiebreak": 3,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -4,
-            "pontos_h2h": 2,
-            "diferenca_golos_h2h": -4,
-            "golos_marcados_h2h": 13,
-            "golos_marcados": 13
-          }
-        },
-        {
-          "team": "Psicologia",
-          "rank_in_tiebreak": 4,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "diferenca_golos": -6,
+            "diferenca_golos": -1,
             "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "golos_marcados": 11
+            "diferenca_golos_h2h": -5,
+            "golos_marcados_h2h": 4,
+            "golos_marcados": 21
           }
         }
       ],
@@ -148,12 +122,62 @@
         "Grupo": "A",
         "ranking_key": "1ª Divisão - Grupo A"
       },
+      "tie_points": 2,
+      "tie_type": "head_to_head",
+      "tied_teams": [
+        "Psicologia",
+        "Contabilidade"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "standings": [
+        {
+          "team": "Contabilidade",
+          "rank_in_tiebreak": 1,
+          "criteria_values": {
+            "faltas_comparencia": 0,
+            "diferenca_golos": 3,
+            "pontos_h2h": 0,
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "golos_marcados": 20
+          }
+        },
+        {
+          "team": "Psicologia",
+          "rank_in_tiebreak": 2,
+          "criteria_values": {
+            "faltas_comparencia": 0,
+            "diferenca_golos": -6,
+            "pontos_h2h": 0,
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "golos_marcados": 11
+          }
+        }
+      ],
+      "event_id": 3
+    },
+    {
+      "context": {
+        "Divisao": 1,
+        "Grupo": "A",
+        "ranking_key": "1ª Divisão - Grupo A"
+      },
       "tie_points": 0,
       "tie_type": "mini_league",
       "tied_teams": [
-        "MTC",
+        "Biologia",
         "Biologia e Geologia",
-        "Biologia"
+        "MTC"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -171,11 +195,11 @@
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -5,
+            "diferenca_golos": -9,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 10
+            "golos_marcados": 13
           }
         },
         {
@@ -183,11 +207,11 @@
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -21,
+            "diferenca_golos": -26,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 4
+            "golos_marcados": 12
           }
         },
         {
@@ -195,15 +219,15 @@
           "rank_in_tiebreak": 3,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -42,
+            "diferenca_golos": -45,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 0
+            "golos_marcados": 5
           }
         }
       ],
-      "event_id": 3
+      "event_id": 4
     },
     {
       "context": {
@@ -211,11 +235,11 @@
         "Grupo": "B",
         "ranking_key": "1ª Divisão - Grupo B"
       },
-      "tie_points": 4,
+      "tie_points": 6,
       "tie_type": "head_to_head",
       "tied_teams": [
-        "Design",
-        "Eng. Civil"
+        "Eng. Civil",
+        "Design"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -229,31 +253,81 @@
       "used_global_fallback": true,
       "standings": [
         {
-          "team": "Eng. Civil",
+          "team": "Design",
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 8,
+            "diferenca_golos": 17,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 17
+            "golos_marcados": 31
           }
         },
         {
-          "team": "Design",
+          "team": "Eng. Civil",
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 7,
+            "diferenca_golos": 13,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 19
+            "golos_marcados": 28
           }
         }
       ],
-      "event_id": 4
+      "event_id": 5
+    },
+    {
+      "context": {
+        "Divisao": 1,
+        "Grupo": "B",
+        "ranking_key": "1ª Divisão - Grupo B"
+      },
+      "tie_points": 4,
+      "tie_type": "head_to_head",
+      "tied_teams": [
+        "Eng. Mecânica",
+        "Eng. de Materiais"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "standings": [
+        {
+          "team": "Eng. Mecânica",
+          "rank_in_tiebreak": 1,
+          "criteria_values": {
+            "faltas_comparencia": 0,
+            "diferenca_golos": 12,
+            "pontos_h2h": 0,
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "golos_marcados": 21
+          }
+        },
+        {
+          "team": "Eng. de Materiais",
+          "rank_in_tiebreak": 2,
+          "criteria_values": {
+            "faltas_comparencia": 0,
+            "diferenca_golos": 10,
+            "pontos_h2h": 0,
+            "diferenca_golos_h2h": 0,
+            "golos_marcados_h2h": 0,
+            "golos_marcados": 25
+          }
+        }
+      ],
+      "event_id": 6
     },
     {
       "context": {
@@ -262,10 +336,8 @@
         "ranking_key": "1ª Divisão - Grupo B"
       },
       "tie_points": 2,
-      "tie_type": "mini_league",
+      "tie_type": "head_to_head",
       "tied_teams": [
-        "Eng. Mecânica",
-        "Eng. de Materiais",
         "Tradução",
         "Medicina"
       ],
@@ -281,20 +353,8 @@
       "used_global_fallback": true,
       "standings": [
         {
-          "team": "Tradução",
-          "rank_in_tiebreak": 1,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "diferenca_golos": 20,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "golos_marcados": 30
-          }
-        },
-        {
           "team": "Medicina",
-          "rank_in_tiebreak": 2,
+          "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
             "diferenca_golos": 19,
@@ -305,31 +365,19 @@
           }
         },
         {
-          "team": "Eng. Mecânica",
-          "rank_in_tiebreak": 3,
+          "team": "Tradução",
+          "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": 11,
+            "diferenca_golos": 15,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 14
-          }
-        },
-        {
-          "team": "Eng. de Materiais",
-          "rank_in_tiebreak": 4,
-          "criteria_values": {
-            "faltas_comparencia": 0,
-            "diferenca_golos": 6,
-            "pontos_h2h": 0,
-            "diferenca_golos_h2h": 0,
-            "golos_marcados_h2h": 0,
-            "golos_marcados": 15
+            "golos_marcados": 36
           }
         }
       ],
-      "event_id": 5
+      "event_id": 7
     },
     {
       "context": {
@@ -340,9 +388,9 @@
       "tie_points": 0,
       "tie_type": "mini_league",
       "tied_teams": [
+        "Administração Pública",
         "Eng. Computadores e Telemática",
-        "Línguas e Relações Empresariais",
-        "Administração Pública"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -360,11 +408,11 @@
           "rank_in_tiebreak": 1,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -6,
+            "diferenca_golos": -7,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 3
+            "golos_marcados": 9
           }
         },
         {
@@ -372,11 +420,11 @@
           "rank_in_tiebreak": 2,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -23,
+            "diferenca_golos": -33,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 3
+            "golos_marcados": 5
           }
         },
         {
@@ -384,15 +432,15 @@
           "rank_in_tiebreak": 3,
           "criteria_values": {
             "faltas_comparencia": 0,
-            "diferenca_golos": -42,
+            "diferenca_golos": -46,
             "pontos_h2h": 0,
             "diferenca_golos_h2h": 0,
             "golos_marcados_h2h": 0,
-            "golos_marcados": 0
+            "golos_marcados": 6
           }
         }
       ],
-      "event_id": 6
+      "event_id": 8
     }
   ],
   "indexByContextTeam": {
@@ -400,12 +448,11 @@
       "event_id": 1,
       "ranking_key": "1ª Divisão - Grupo A",
       "team": "Fisioterapia",
-      "tie_type": "mini_league",
-      "tie_points": 4,
+      "tie_type": "head_to_head",
+      "tie_points": 6,
       "tied_teams": [
-        "Fisioterapia",
         "Eng. e Gestão Industrial",
-        "Eng. Eletrónica e Telecomunicações"
+        "Fisioterapia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -419,25 +466,24 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": 40,
+        "diferenca_golos": 57,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 41
+        "golos_marcados": 62
       },
       "rank_in_tiebreak": 1,
       "final_position": 1
     },
-    "1ª Divisão - Grupo A::Eng. Eletrónica e Telecomunicações": {
+    "1ª Divisão - Grupo A::Eng. e Gestão Industrial": {
       "event_id": 1,
       "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Eng. Eletrónica e Telecomunicações",
-      "tie_type": "mini_league",
-      "tie_points": 4,
+      "team": "Eng. e Gestão Industrial",
+      "tie_type": "head_to_head",
+      "tie_points": 6,
       "tied_teams": [
-        "Fisioterapia",
         "Eng. e Gestão Industrial",
-        "Eng. Eletrónica e Telecomunicações"
+        "Fisioterapia"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -451,7 +497,7 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": 23,
+        "diferenca_golos": 14,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
@@ -460,306 +506,16 @@
       "rank_in_tiebreak": 2,
       "final_position": 2
     },
-    "1ª Divisão - Grupo A::Eng. e Gestão Industrial": {
-      "event_id": 1,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Eng. e Gestão Industrial",
-      "tie_type": "mini_league",
-      "tie_points": 4,
-      "tied_teams": [
-        "Fisioterapia",
-        "Eng. e Gestão Industrial",
-        "Eng. Eletrónica e Telecomunicações"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": 9,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 17
-      },
-      "rank_in_tiebreak": 3,
-      "final_position": 3
-    },
     "1ª Divisão - Grupo A::Eng. Física": {
       "event_id": 2,
       "ranking_key": "1ª Divisão - Grupo A",
       "team": "Eng. Física",
       "tie_type": "mini_league",
-      "tie_points": 2,
-      "tied_teams": [
-        "Eng. Física",
-        "Bioquímica",
-        "Contabilidade",
-        "Psicologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": 3,
-        "pontos_h2h": 2,
-        "diferenca_golos_h2h": 5,
-        "golos_marcados_h2h": 9,
-        "golos_marcados": 16
-      },
-      "rank_in_tiebreak": 1,
-      "final_position": 4
-    },
-    "1ª Divisão - Grupo A::Contabilidade": {
-      "event_id": 2,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Contabilidade",
-      "tie_type": "mini_league",
-      "tie_points": 2,
-      "tied_teams": [
-        "Eng. Física",
-        "Bioquímica",
-        "Contabilidade",
-        "Psicologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": 3,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": -1,
-        "golos_marcados_h2h": 8,
-        "golos_marcados": 20
-      },
-      "rank_in_tiebreak": 2,
-      "final_position": 5
-    },
-    "1ª Divisão - Grupo A::Bioquímica": {
-      "event_id": 2,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Bioquímica",
-      "tie_type": "mini_league",
-      "tie_points": 2,
-      "tied_teams": [
-        "Eng. Física",
-        "Bioquímica",
-        "Contabilidade",
-        "Psicologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": -4,
-        "pontos_h2h": 2,
-        "diferenca_golos_h2h": -4,
-        "golos_marcados_h2h": 13,
-        "golos_marcados": 13
-      },
-      "rank_in_tiebreak": 3,
-      "final_position": 6
-    },
-    "1ª Divisão - Grupo A::Psicologia": {
-      "event_id": 2,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Psicologia",
-      "tie_type": "mini_league",
-      "tie_points": 2,
-      "tied_teams": [
-        "Eng. Física",
-        "Bioquímica",
-        "Contabilidade",
-        "Psicologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "pontos_h2h",
-      "used_global_fallback": false,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": -6,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 11
-      },
-      "rank_in_tiebreak": 4,
-      "final_position": 7
-    },
-    "1ª Divisão - Grupo A::MTC": {
-      "event_id": 3,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "MTC",
-      "tie_type": "mini_league",
-      "tie_points": 0,
-      "tied_teams": [
-        "MTC",
-        "Biologia e Geologia",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": -5,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 10
-      },
-      "rank_in_tiebreak": 1,
-      "final_position": 8
-    },
-    "1ª Divisão - Grupo A::Biologia": {
-      "event_id": 3,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Biologia",
-      "tie_type": "mini_league",
-      "tie_points": 0,
-      "tied_teams": [
-        "MTC",
-        "Biologia e Geologia",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": -21,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 4
-      },
-      "rank_in_tiebreak": 2,
-      "final_position": 9
-    },
-    "1ª Divisão - Grupo A::Biologia e Geologia": {
-      "event_id": 3,
-      "ranking_key": "1ª Divisão - Grupo A",
-      "team": "Biologia e Geologia",
-      "tie_type": "mini_league",
-      "tie_points": 0,
-      "tied_teams": [
-        "MTC",
-        "Biologia e Geologia",
-        "Biologia"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": -42,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 0
-      },
-      "rank_in_tiebreak": 3,
-      "final_position": 10
-    },
-    "1ª Divisão - Grupo B::Eng. Civil": {
-      "event_id": 4,
-      "ranking_key": "1ª Divisão - Grupo B",
-      "team": "Eng. Civil",
-      "tie_type": "head_to_head",
       "tie_points": 4,
       "tied_teams": [
-        "Design",
-        "Eng. Civil"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": 8,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 17
-      },
-      "rank_in_tiebreak": 1,
-      "final_position": 1
-    },
-    "1ª Divisão - Grupo B::Design": {
-      "event_id": 4,
-      "ranking_key": "1ª Divisão - Grupo B",
-      "team": "Design",
-      "tie_type": "head_to_head",
-      "tie_points": 4,
-      "tied_teams": [
-        "Design",
-        "Eng. Civil"
+        "Eng. Eletrónica e Telecomunicações",
+        "Bioquímica",
+        "Eng. Física"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -774,25 +530,24 @@
       "criteria_values": {
         "faltas_comparencia": 0,
         "diferenca_golos": 7,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 19
+        "pontos_h2h": 2,
+        "diferenca_golos_h2h": 3,
+        "golos_marcados_h2h": 16,
+        "golos_marcados": 23
       },
-      "rank_in_tiebreak": 2,
-      "final_position": 2
+      "rank_in_tiebreak": 1,
+      "final_position": 3
     },
-    "1ª Divisão - Grupo B::Tradução": {
-      "event_id": 5,
-      "ranking_key": "1ª Divisão - Grupo B",
-      "team": "Tradução",
+    "1ª Divisão - Grupo A::Eng. Eletrónica e Telecomunicações": {
+      "event_id": 2,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "Eng. Eletrónica e Telecomunicações",
       "tie_type": "mini_league",
-      "tie_points": 2,
+      "tie_points": 4,
       "tied_teams": [
-        "Eng. Mecânica",
-        "Eng. de Materiais",
-        "Tradução",
-        "Medicina"
+        "Eng. Eletrónica e Telecomunicações",
+        "Bioquímica",
+        "Eng. Física"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -806,24 +561,336 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": 20,
+        "diferenca_golos": 6,
+        "pontos_h2h": 2,
+        "diferenca_golos_h2h": 2,
+        "golos_marcados_h2h": 9,
+        "golos_marcados": 34
+      },
+      "rank_in_tiebreak": 2,
+      "final_position": 4
+    },
+    "1ª Divisão - Grupo A::Bioquímica": {
+      "event_id": 2,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "Bioquímica",
+      "tie_type": "mini_league",
+      "tie_points": 4,
+      "tied_teams": [
+        "Eng. Eletrónica e Telecomunicações",
+        "Bioquímica",
+        "Eng. Física"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": -1,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": -5,
+        "golos_marcados_h2h": 4,
+        "golos_marcados": 21
+      },
+      "rank_in_tiebreak": 3,
+      "final_position": 5
+    },
+    "1ª Divisão - Grupo A::Contabilidade": {
+      "event_id": 3,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "Contabilidade",
+      "tie_type": "head_to_head",
+      "tie_points": 2,
+      "tied_teams": [
+        "Psicologia",
+        "Contabilidade"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": 3,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 30
+        "golos_marcados": 20
+      },
+      "rank_in_tiebreak": 1,
+      "final_position": 6
+    },
+    "1ª Divisão - Grupo A::Psicologia": {
+      "event_id": 3,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "Psicologia",
+      "tie_type": "head_to_head",
+      "tie_points": 2,
+      "tied_teams": [
+        "Psicologia",
+        "Contabilidade"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": -6,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 11
+      },
+      "rank_in_tiebreak": 2,
+      "final_position": 7
+    },
+    "1ª Divisão - Grupo A::MTC": {
+      "event_id": 4,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "MTC",
+      "tie_type": "mini_league",
+      "tie_points": 0,
+      "tied_teams": [
+        "Biologia",
+        "Biologia e Geologia",
+        "MTC"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": -9,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 13
+      },
+      "rank_in_tiebreak": 1,
+      "final_position": 8
+    },
+    "1ª Divisão - Grupo A::Biologia": {
+      "event_id": 4,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "Biologia",
+      "tie_type": "mini_league",
+      "tie_points": 0,
+      "tied_teams": [
+        "Biologia",
+        "Biologia e Geologia",
+        "MTC"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": -26,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 12
+      },
+      "rank_in_tiebreak": 2,
+      "final_position": 9
+    },
+    "1ª Divisão - Grupo A::Biologia e Geologia": {
+      "event_id": 4,
+      "ranking_key": "1ª Divisão - Grupo A",
+      "team": "Biologia e Geologia",
+      "tie_type": "mini_league",
+      "tie_points": 0,
+      "tied_teams": [
+        "Biologia",
+        "Biologia e Geologia",
+        "MTC"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": -45,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 5
+      },
+      "rank_in_tiebreak": 3,
+      "final_position": 10
+    },
+    "1ª Divisão - Grupo B::Design": {
+      "event_id": 5,
+      "ranking_key": "1ª Divisão - Grupo B",
+      "team": "Design",
+      "tie_type": "head_to_head",
+      "tie_points": 6,
+      "tied_teams": [
+        "Eng. Civil",
+        "Design"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": 17,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 31
+      },
+      "rank_in_tiebreak": 1,
+      "final_position": 1
+    },
+    "1ª Divisão - Grupo B::Eng. Civil": {
+      "event_id": 5,
+      "ranking_key": "1ª Divisão - Grupo B",
+      "team": "Eng. Civil",
+      "tie_type": "head_to_head",
+      "tie_points": 6,
+      "tied_teams": [
+        "Eng. Civil",
+        "Design"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": 13,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 28
+      },
+      "rank_in_tiebreak": 2,
+      "final_position": 2
+    },
+    "1ª Divisão - Grupo B::Eng. Mecânica": {
+      "event_id": 6,
+      "ranking_key": "1ª Divisão - Grupo B",
+      "team": "Eng. Mecânica",
+      "tie_type": "head_to_head",
+      "tie_points": 4,
+      "tied_teams": [
+        "Eng. Mecânica",
+        "Eng. de Materiais"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": 12,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 21
       },
       "rank_in_tiebreak": 1,
       "final_position": 3
     },
-    "1ª Divisão - Grupo B::Medicina": {
-      "event_id": 5,
+    "1ª Divisão - Grupo B::Eng. de Materiais": {
+      "event_id": 6,
       "ranking_key": "1ª Divisão - Grupo B",
-      "team": "Medicina",
-      "tie_type": "mini_league",
-      "tie_points": 2,
+      "team": "Eng. de Materiais",
+      "tie_type": "head_to_head",
+      "tie_points": 4,
       "tied_teams": [
         "Eng. Mecânica",
-        "Eng. de Materiais",
+        "Eng. de Materiais"
+      ],
+      "criteria_order": [
+        "faltas_comparencia",
+        "diferenca_golos",
+        "pontos_h2h",
+        "diferenca_golos_h2h",
+        "golos_marcados_h2h",
+        "golos_marcados"
+      ],
+      "deciding_criterion": "diferenca_golos",
+      "used_global_fallback": true,
+      "criteria_values": {
+        "faltas_comparencia": 0,
+        "diferenca_golos": 10,
+        "pontos_h2h": 0,
+        "diferenca_golos_h2h": 0,
+        "golos_marcados_h2h": 0,
+        "golos_marcados": 25
+      },
+      "rank_in_tiebreak": 2,
+      "final_position": 4
+    },
+    "1ª Divisão - Grupo B::Medicina": {
+      "event_id": 7,
+      "ranking_key": "1ª Divisão - Grupo B",
+      "team": "Medicina",
+      "tie_type": "head_to_head",
+      "tie_points": 2,
+      "tied_teams": [
         "Tradução",
         "Medicina"
       ],
@@ -845,51 +912,16 @@
         "golos_marcados_h2h": 0,
         "golos_marcados": 27
       },
-      "rank_in_tiebreak": 2,
-      "final_position": 4
-    },
-    "1ª Divisão - Grupo B::Eng. Mecânica": {
-      "event_id": 5,
-      "ranking_key": "1ª Divisão - Grupo B",
-      "team": "Eng. Mecânica",
-      "tie_type": "mini_league",
-      "tie_points": 2,
-      "tied_teams": [
-        "Eng. Mecânica",
-        "Eng. de Materiais",
-        "Tradução",
-        "Medicina"
-      ],
-      "criteria_order": [
-        "faltas_comparencia",
-        "diferenca_golos",
-        "pontos_h2h",
-        "diferenca_golos_h2h",
-        "golos_marcados_h2h",
-        "golos_marcados"
-      ],
-      "deciding_criterion": "diferenca_golos",
-      "used_global_fallback": true,
-      "criteria_values": {
-        "faltas_comparencia": 0,
-        "diferenca_golos": 11,
-        "pontos_h2h": 0,
-        "diferenca_golos_h2h": 0,
-        "golos_marcados_h2h": 0,
-        "golos_marcados": 14
-      },
-      "rank_in_tiebreak": 3,
+      "rank_in_tiebreak": 1,
       "final_position": 5
     },
-    "1ª Divisão - Grupo B::Eng. de Materiais": {
-      "event_id": 5,
+    "1ª Divisão - Grupo B::Tradução": {
+      "event_id": 7,
       "ranking_key": "1ª Divisão - Grupo B",
-      "team": "Eng. de Materiais",
-      "tie_type": "mini_league",
+      "team": "Tradução",
+      "tie_type": "head_to_head",
       "tie_points": 2,
       "tied_teams": [
-        "Eng. Mecânica",
-        "Eng. de Materiais",
         "Tradução",
         "Medicina"
       ],
@@ -905,25 +937,25 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": 6,
+        "diferenca_golos": 15,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 15
+        "golos_marcados": 36
       },
-      "rank_in_tiebreak": 4,
+      "rank_in_tiebreak": 2,
       "final_position": 6
     },
     "1ª Divisão - Grupo B::Administração Pública": {
-      "event_id": 6,
+      "event_id": 8,
       "ranking_key": "1ª Divisão - Grupo B",
       "team": "Administração Pública",
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
+        "Administração Pública",
         "Eng. Computadores e Telemática",
-        "Línguas e Relações Empresariais",
-        "Administração Pública"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -937,25 +969,25 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": -6,
+        "diferenca_golos": -7,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 3
+        "golos_marcados": 9
       },
       "rank_in_tiebreak": 1,
       "final_position": 7
     },
     "1ª Divisão - Grupo B::Eng. Computadores e Telemática": {
-      "event_id": 6,
+      "event_id": 8,
       "ranking_key": "1ª Divisão - Grupo B",
       "team": "Eng. Computadores e Telemática",
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
+        "Administração Pública",
         "Eng. Computadores e Telemática",
-        "Línguas e Relações Empresariais",
-        "Administração Pública"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -969,25 +1001,25 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": -23,
+        "diferenca_golos": -33,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 3
+        "golos_marcados": 5
       },
       "rank_in_tiebreak": 2,
       "final_position": 8
     },
     "1ª Divisão - Grupo B::Línguas e Relações Empresariais": {
-      "event_id": 6,
+      "event_id": 8,
       "ranking_key": "1ª Divisão - Grupo B",
       "team": "Línguas e Relações Empresariais",
       "tie_type": "mini_league",
       "tie_points": 0,
       "tied_teams": [
+        "Administração Pública",
         "Eng. Computadores e Telemática",
-        "Línguas e Relações Empresariais",
-        "Administração Pública"
+        "Línguas e Relações Empresariais"
       ],
       "criteria_order": [
         "faltas_comparencia",
@@ -1001,11 +1033,11 @@
       "used_global_fallback": true,
       "criteria_values": {
         "faltas_comparencia": 0,
-        "diferenca_golos": -42,
+        "diferenca_golos": -46,
         "pontos_h2h": 0,
         "diferenca_golos_h2h": 0,
         "golos_marcados_h2h": 0,
-        "golos_marcados": 0
+        "golos_marcados": 6
       },
       "rank_in_tiebreak": 3,
       "final_position": 9
