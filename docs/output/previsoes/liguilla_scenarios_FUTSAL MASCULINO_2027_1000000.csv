@@ -1,0 +1,31 @@
+﻿team,scenario_key,stage_game1,opponent_game1,p_win_game1,p_draw_game1,p_loss_game1,stage_game2,opponent_game2,p_win_game2,p_draw_game2,p_loss_game2,p_cenario,p_passa_cenario_cond
+Administração Pública,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,35.0082,18.7357,46.2562,LM,Eng. de Materiais,8.7171,7.4398,83.8431,27.3302,12.4972
+Administração Pública,LM:Matemática|LM:Eng. Informática,LM,Matemática,35.0226,18.7316,46.2458,LM,Eng. Informática,18.9493,12.1961,68.8546,15.8903,21.8183
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,53.5183,16.5622,29.9196,LM,Eng. de Materiais,17.6262,11.0773,71.2965,1.5789,22.9274
+Eng. Eletrónica e Telecomunicações,LM:Matemática|LM:Eng. Informática,LM,Matemática,54.7777,16.4692,28.7531,LM,Eng. Informática,31.6774,17.3171,51.0055,0.9199,37.9280
+Eng. Informática,LM:Administração Pública|LM:Matemática,LM,Administração Pública,68.8546,12.1961,18.9493,LM,Matemática,62.8893,13.1099,24.0008,15.8903,55.0946
+Eng. Informática,LM:Medicina|LM:Matemática,LM,Medicina,64.2093,13.6394,22.1513,LM,Matemática,62.0370,13.1811,24.7819,14.4222,53.6943
+Eng. Informática,LM:Gestão|LM:Matemática,LM,Gestão,62.7861,14.2894,22.9245,LM,Matemática,61.9078,13.3246,24.7676,3.1198,48.4935
+Eng. Informática,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,72.7095,11.4420,15.8485,LM,Matemática,62.9537,13.5186,23.5277,2.4078,54.5809
+Eng. Informática,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,51.0055,17.3171,31.6774,LM,Matemática,61.7785,12.9688,25.2527,0.9199,43.8526
+Eng. de Materiais,LM:Administração Pública|LM:Matemática,LM,Administração Pública,83.8431,7.4398,8.7171,LM,Matemática,79.9387,8.8166,11.2447,27.3302,75.2142
+Eng. de Materiais,LM:Medicina|LM:Matemática,LM,Medicina,81.3272,8.4927,10.1801,LM,Matemática,78.9771,9.0659,11.9570,24.8072,72.7035
+Eng. de Materiais,LM:Gestão|LM:Matemática,LM,Gestão,80.2889,8.6165,11.0946,LM,Matemática,78.7812,9.0478,12.1710,5.3792,68.8058
+Eng. de Materiais,LM:Línguas e Relações Empresariais|LM:Matemática,LM,Línguas e Relações Empresariais,87.2868,6.5267,6.1865,LM,Matemática,80.1134,8.6814,11.2052,4.1445,74.7497
+Eng. de Materiais,LM:Eng. Eletrónica e Telecomunicações|LM:Matemática,LM,Eng. Eletrónica e Telecomunicações,71.2965,11.0773,17.6262,LM,Matemática,77.4020,9.5953,13.0027,1.5789,65.0643
+Gestão,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,41.3054,20.2056,38.4890,LM,Eng. de Materiais,11.0946,8.6165,80.2889,5.3792,14.6007
+Gestão,LM:Matemática|LM:Eng. Informática,LM,Matemática,41.2334,20.2866,38.4800,LM,Eng. Informática,22.9245,14.2894,62.7861,3.1198,25.5722
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,32.5081,17.7657,49.7261,LM,Eng. de Materiais,6.1865,6.5267,87.2868,4.1445,8.2133
+Línguas e Relações Empresariais,LM:Matemática|LM:Eng. Informática,LM,Matemática,32.2784,17.9583,49.7633,LM,Eng. Informática,15.8485,11.4420,72.7095,2.4078,16.1309
+Matemática,LM:Administração Pública|LM:Eng. de Materiais,LM,Administração Pública,46.2562,18.7357,35.0082,LM,Eng. de Materiais,11.2447,8.8166,79.9387,27.3302,12.2886
+Matemática,LM:Medicina|LM:Eng. de Materiais,LM,Medicina,40.4193,18.8933,40.6874,LM,Eng. de Materiais,11.9570,9.0659,78.9771,24.8072,14.9848
+Matemática,LM:Administração Pública|LM:Eng. Informática,LM,Administração Pública,46.2458,18.7316,35.0226,LM,Eng. Informática,24.0008,13.1099,62.8893,15.8903,23.0870
+Matemática,LM:Medicina|LM:Eng. Informática,LM,Medicina,40.0840,19.1677,40.7483,LM,Eng. Informática,24.7819,13.1811,62.0370,14.4222,24.3839
+Matemática,LM:Gestão|LM:Eng. de Materiais,LM,Gestão,38.4890,20.2056,41.3054,LM,Eng. de Materiais,12.1710,9.0478,78.7812,5.3792,16.5935
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. de Materiais,LM,Línguas e Relações Empresariais,49.7261,17.7657,32.5081,LM,Eng. de Materiais,11.2052,8.6814,80.1134,4.1445,17.0370
+Matemática,LM:Gestão|LM:Eng. Informática,LM,Gestão,38.4800,20.2866,41.2334,LM,Eng. Informática,24.7676,13.3246,61.9078,3.1198,25.9344
+Matemática,LM:Línguas e Relações Empresariais|LM:Eng. Informática,LM,Línguas e Relações Empresariais,49.7633,17.9583,32.2784,LM,Eng. Informática,23.5277,13.5186,62.9537,2.4078,29.2881
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. de Materiais,LM,Eng. Eletrónica e Telecomunicações,29.9196,16.5622,53.5183,LM,Eng. de Materiais,13.0027,9.5953,77.4020,1.5789,12.0084
+Matemática,LM:Eng. Eletrónica e Telecomunicações|LM:Eng. Informática,LM,Eng. Eletrónica e Telecomunicações,28.7531,16.4692,54.7777,LM,Eng. Informática,25.2527,12.9688,61.7785,0.9199,18.2194
+Medicina,LM:Matemática|LM:Eng. de Materiais,LM,Matemática,40.6874,18.8933,40.4193,LM,Eng. de Materiais,10.1801,8.4927,81.3272,24.8072,12.3117
+Medicina,LM:Matemática|LM:Eng. Informática,LM,Matemática,40.7483,19.1677,40.0840,LM,Eng. Informática,22.1513,13.6394,64.2093,14.4222,21.9218
