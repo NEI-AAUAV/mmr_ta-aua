@@ -1,25 +1,25 @@
 {
   "ANDEBOL MISTO": {
     "sport_type": "andebol",
-    "base_goals": 20.123745819397993,
-    "base_goals_std": 6.984076826084443,
-    "dispersion_k": 14.133141452472792,
-    "base_draw_rate": 0.05351170568561873,
-    "draw_elo_sensitivity": 0.003161787848058291,
+    "base_goals": 20.118333333333332,
+    "base_goals_std": 6.983146178876364,
+    "dispersion_k": 14.129280714903057,
+    "base_draw_rate": 0.05333333333333334,
+    "draw_elo_sensitivity": 0.005672287383610293,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.4243481512100535,
-      "coef_linear": -0.003161787848058291,
-      "coef_quadratic": -4.6818437532731686e-06
+      "intercept": -2.4170398120684227,
+      "coef_linear": -0.005672287383610293,
+      "coef_quadratic": 8.897431986730316e-06
     },
-    "margin_elo_slope": 0.010251744823039739,
-    "margin_elo_intercept": 6.035527852176811,
+    "margin_elo_slope": 0.016306633706790682,
+    "margin_elo_intercept": 5.279072663696295,
     "elo_adjustment_limit": 0.45,
     "division_params": {
       "1": {
-        "base_goals": 21.81699346405229,
-        "dispersion_k": 17.574156996780825,
-        "base_draw_rate": 0.0718954248366013
+        "base_goals": 21.795454545454547,
+        "dispersion_k": 17.50758607936081,
+        "base_draw_rate": 0.07142857142857142
       },
       "2": {
         "base_goals": 18.34931506849315,
@@ -31,7 +31,7 @@
   "BASQUETEBOL FEMININO": {
     "sport_type": "basquete",
     "base_goals": 8.704,
-    "base_goals_std": 6.056433273800677,
+    "base_goals_std": 6.056433273800678,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -41,11 +41,11 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.012385640848682612,
-    "margin_elo_intercept": 6.717897080894203,
+    "margin_elo_slope": 0.01118281021334965,
+    "margin_elo_intercept": 6.7683902857283424,
     "elo_adjustment_limit": 0.5,
     "base_score": 8.704,
-    "sigma": 6.056433273800677,
+    "sigma": 6.056433273800678,
     "division_params": {
       "1": {
         "base_goals": 8.704,
@@ -56,9 +56,9 @@
   },
   "BASQUETEBOL MASCULINO": {
     "sport_type": "basquete",
-    "base_goals": 9.942073170731707,
-    "base_goals_std": 4.715665185420558,
-    "dispersion_k": 8.039154333526612,
+    "base_goals": 9.92878787878788,
+    "base_goals_std": 4.716131733821922,
+    "dispersion_k": 8.006167696231874,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
     "draw_multiplier": 1.0,
@@ -67,11 +67,11 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0017376755422471228,
-    "margin_elo_intercept": 5.387122503686319,
+    "margin_elo_slope": 0.0025415499272078024,
+    "margin_elo_intercept": 5.298021206766029,
     "elo_adjustment_limit": 0.5,
-    "base_score": 9.942073170731707,
-    "sigma": 4.715665185420558,
+    "base_score": 9.92878787878788,
+    "sigma": 4.716131733821922,
     "division_params": {
       "1": {
         "base_goals": 10.56081081081081,
@@ -79,33 +79,33 @@
         "base_draw_rate": 0.0
       },
       "2": {
-        "base_goals": 9.433333333333334,
-        "dispersion_k": 5.9497065596909575,
+        "base_goals": 9.414835164835164,
+        "dispersion_k": 5.933879817037093,
         "base_draw_rate": 0.0
       }
     }
   },
   "FUTEBOL DE 7 MASCULINO": {
     "sport_type": "futebol7",
-    "base_goals": 2.4871794871794872,
-    "base_goals_std": 2.2595585553864828,
+    "base_goals": 2.4856230031948883,
+    "base_goals_std": 2.258944099736165,
     "dispersion_k": 3.0,
-    "base_draw_rate": 0.10256410256410256,
-    "draw_elo_sensitivity": 0.007987321417058558,
+    "base_draw_rate": 0.10223642172523961,
+    "draw_elo_sensitivity": 0.007118630688991904,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -2.5047062469443797,
-      "coef_linear": 0.007987321417058558,
-      "coef_quadratic": -2.727471911838617e-05
+      "intercept": -2.5006994157593287,
+      "coef_linear": 0.007118630688991904,
+      "coef_quadratic": -2.2162256111293955e-05
     },
-    "margin_elo_slope": 0.0017001267225915193,
-    "margin_elo_intercept": 2.8913855351264552,
+    "margin_elo_slope": 0.0013501521211747543,
+    "margin_elo_intercept": 2.9443618139079124,
     "elo_adjustment_limit": 1.0,
     "division_params": {
       "1": {
-        "base_goals": 2.31875,
+        "base_goals": 2.3167701863354035,
         "dispersion_k": 3.0,
-        "base_draw_rate": 0.10625
+        "base_draw_rate": 0.10559006211180125
       },
       "2": {
         "base_goals": 2.664473684210526,
@@ -144,20 +144,20 @@
     "base_goals_std": 2.8172295833868786,
     "dispersion_k": 3.0,
     "base_draw_rate": 0.10044642857142858,
-    "draw_elo_sensitivity": 0.0026486822527708844,
+    "draw_elo_sensitivity": 0.008711252824650476,
     "draw_multiplier": 1.4,
     "draw_model": {
-      "intercept": -1.767074183139954,
-      "coef_linear": -0.0026486822527708844,
-      "coef_quadratic": -5.777104083218419e-06
+      "intercept": -2.3596838157780624,
+      "coef_linear": 0.008711252824650476,
+      "coef_quadratic": -4.058954557202502e-05
     },
-    "margin_elo_slope": 0.005878212716621901,
-    "margin_elo_intercept": 2.891904584892658,
+    "margin_elo_slope": 0.004977893620500174,
+    "margin_elo_intercept": 3.014699317622934,
     "elo_adjustment_limit": 1.2,
     "division_params": {
       "1": {
         "base_goals": 3.1040462427745665,
-        "dispersion_k": 3.9208805253783314,
+        "dispersion_k": 3.92088052537833,
         "base_draw_rate": 0.10404624277456648
       },
       "2": {
@@ -180,8 +180,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.0010081121577380843,
-    "margin_elo_intercept": 1.5970122118544239,
+    "margin_elo_slope": 0.0006844709736610381,
+    "margin_elo_intercept": 1.6269006742725627,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,
@@ -203,7 +203,7 @@
   "VOLEIBOL MASCULINO": {
     "sport_type": "volei",
     "base_goals": 1.1510791366906474,
-    "base_goals_std": 0.9088982108939159,
+    "base_goals_std": 0.9088982108939158,
     "dispersion_k": 10.0,
     "base_draw_rate": 0.0,
     "draw_elo_sensitivity": 0.0,
@@ -213,8 +213,8 @@
       "coef_linear": 0.0,
       "coef_quadratic": 0.0
     },
-    "margin_elo_slope": 0.00040451757886743084,
-    "margin_elo_intercept": 1.6384571879483754,
+    "margin_elo_slope": 0.000353635508433781,
+    "margin_elo_intercept": 1.6486702780575362,
     "elo_adjustment_limit": 0.5,
     "p_sweep_base": 0.5,
     "volei_sigma": 1.2,

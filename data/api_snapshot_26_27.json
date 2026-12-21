@@ -552,18 +552,18 @@
   ],
   "results": [
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 25,
+    "outcome_metadata": {},
     "participant_id": "e2ddc753-d7a0-4c9f-ac16-4c2b358b2e49",
     "position": null,
-    "score": null
+    "score": 25
    },
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 12,
+    "outcome_metadata": {},
     "participant_id": "428cf4fa-9ef4-40eb-b042-a2d79e826b6c",
     "position": null,
-    "score": null
+    "score": 12
    }
   ],
   "start_time": "2026-12-16T19:00:00Z",
@@ -596,65 +596,21 @@
   ],
   "results": [
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 3,
+    "outcome_metadata": {},
     "participant_id": "9227d869-db0d-423e-b1ad-4e7e2488fe88",
     "position": null,
-    "score": null
+    "score": 3
    },
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 12,
+    "outcome_metadata": {},
     "participant_id": "2d64b25d-7307-40d8-a145-5114532461de",
     "position": null,
-    "score": null
+    "score": 12
    }
   ],
   "start_time": "2026-12-15T23:20:00Z",
-  "status": "finished",
-  "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
-  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
- },
- {
-  "location": "PAH",
-  "match_id": "df7a7ca1-eafa-424a-b608-a05ea8ef609f",
-  "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
-  "modality_name": "Basquetebol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "354dd0b0-5cf8-4712-9f37-eaf474377873",
-    "competitor_id": "71670b51-e3de-4402-aab0-f930ca195607",
-    "participant_id": "41ae802f-e148-42ad-b892-1822bbc49fcd",
-    "participant_name": "MTC",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "c5b98ee3-8f97-4cbe-b5a9-9656f19a7f34",
-    "competitor_id": "c8aa34d4-75f7-4de8-84fc-538d4315c901",
-    "participant_id": "013d5100-732e-4e18-87f6-b1822e62f84b",
-    "participant_name": "Ciências do Mar",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": null,
-    "outcome_metadata": null,
-    "participant_id": "41ae802f-e148-42ad-b892-1822bbc49fcd",
-    "position": null,
-    "score": null
-   },
-   {
-    "outcome": null,
-    "outcome_metadata": null,
-    "participant_id": "013d5100-732e-4e18-87f6-b1822e62f84b",
-    "position": null,
-    "score": null
-   }
-  ],
-  "start_time": "2026-12-15T23:00:00Z",
   "status": "finished",
   "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
   "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
@@ -702,6 +658,50 @@
   "status": "finished",
   "tournament_id": "98839441-6dd3-4c34-8cc3-9eeb9f18090c",
   "tournament_name": "Basquetebol Feminino 1ª Divisão Grupo B"
+ },
+ {
+  "location": "PAH",
+  "match_id": "df7a7ca1-eafa-424a-b608-a05ea8ef609f",
+  "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
+  "modality_name": "Basquetebol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "354dd0b0-5cf8-4712-9f37-eaf474377873",
+    "competitor_id": "71670b51-e3de-4402-aab0-f930ca195607",
+    "participant_id": "41ae802f-e148-42ad-b892-1822bbc49fcd",
+    "participant_name": "MTC",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "c5b98ee3-8f97-4cbe-b5a9-9656f19a7f34",
+    "competitor_id": "c8aa34d4-75f7-4de8-84fc-538d4315c901",
+    "participant_id": "013d5100-732e-4e18-87f6-b1822e62f84b",
+    "participant_name": "Ciências do Mar",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 12,
+    "outcome_metadata": {},
+    "participant_id": "41ae802f-e148-42ad-b892-1822bbc49fcd",
+    "position": null,
+    "score": 12
+   },
+   {
+    "outcome": 4,
+    "outcome_metadata": {},
+    "participant_id": "013d5100-732e-4e18-87f6-b1822e62f84b",
+    "position": null,
+    "score": 4
+   }
+  ],
+  "start_time": "2026-12-15T23:00:00Z",
+  "status": "finished",
+  "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
+  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
  },
  {
   "location": "PAH",
@@ -1432,18 +1432,18 @@
   ],
   "results": [
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 0,
+    "outcome_metadata": {},
     "participant_id": "c4471d65-e4a1-4a09-996e-855011d8ad3d",
     "position": null,
-    "score": null
+    "score": 0
    },
    {
-    "outcome": null,
-    "outcome_metadata": null,
+    "outcome": 4,
+    "outcome_metadata": {},
     "participant_id": "24ed93d8-a5de-4108-9dd5-e123d4647471",
     "position": null,
-    "score": null
+    "score": 4
    }
   ],
   "start_time": "2026-12-15T20:30:00Z",
@@ -4687,40 +4687,28 @@
  },
  {
   "location": "PAH",
-  "match_id": "32bef72b-b2fb-4aca-811e-b09cf4a31045",
+  "match_id": "b7b86e8d-5a54-4d85-bc45-1902d1a0a757",
   "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
   "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
+  "occurrence_count": 1,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "59a33459-6492-4cf8-b6bd-ea636cd61587",
-    "competitor_id": "19c8ff74-0997-4b43-8723-1ef65edd1804",
-    "participant_id": "01101ce8-dc56-4514-8948-4bd6c4f80a6e",
-    "participant_name": "LRE",
+    "competitor_entity_id": "7086033f-94c3-40a3-b70d-b83b228da2b2",
+    "competitor_id": "4a8edc4c-4101-4489-9a1c-af6bdc25fd04",
+    "participant_id": "d80d3053-cadb-456e-b00d-88ea7b297d45",
+    "participant_name": "EGI",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "9219df42-6baa-487a-858f-efd62f261a0d",
-    "competitor_id": "e45936e0-88b1-40f1-aa40-d7e37faed141",
-    "participant_id": "2573fafc-4001-486e-b999-c7c1e3caf68d",
-    "participant_name": "Ciências do Mar",
+    "competitor_entity_id": "7ce7f96d-feb0-4016-b0b3-8771f1462946",
+    "competitor_id": "574d38fb-25a6-4c1e-8366-31a8966f2803",
+    "participant_id": "ab3393e2-ef0f-43c9-9508-e9957aa1dcc7",
+    "participant_name": "Contabilidade",
     "participant_type": "team"
    }
   ],
   "results": [
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      10,
-      18
-     ]
-    },
-    "participant_id": "01101ce8-dc56-4514-8948-4bd6c4f80a6e",
-    "position": null,
-    "score": 0
-   },
    {
     "outcome": 2,
     "outcome_metadata": {
@@ -4729,9 +4717,21 @@
       25
      ]
     },
-    "participant_id": "2573fafc-4001-486e-b999-c7c1e3caf68d",
+    "participant_id": "d80d3053-cadb-456e-b00d-88ea7b297d45",
     "position": null,
     "score": 2
+   },
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      0,
+      0
+     ]
+    },
+    "participant_id": "ab3393e2-ef0f-43c9-9508-e9957aa1dcc7",
+    "position": null,
+    "score": 0
    }
   ],
   "start_time": "2026-12-01T20:15:00Z",
@@ -4795,6 +4795,60 @@
  },
  {
   "location": "PAH",
+  "match_id": "4505e28f-dc4e-4bf4-b297-39ff02f7943d",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "e8e7cd9a-d8ca-41aa-b6da-a1a9ac99d541",
+    "competitor_id": "962018b0-7329-4088-995f-de35520a06ef",
+    "participant_id": "fedf5551-57dc-40fe-a12a-34f2daf8b45f",
+    "participant_name": "Eng. Informática B",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "a15194e8-e64f-4fa1-9f8b-c68ba0a35510",
+    "competitor_id": "6fa5a367-6321-45ae-a589-e302d4d46c8c",
+    "participant_id": "c7a3e236-fefe-46aa-a586-f2cd46a977bf",
+    "participant_name": "Bioquímica",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      8,
+      21
+     ]
+    },
+    "participant_id": "fedf5551-57dc-40fe-a12a-34f2daf8b45f",
+    "position": null,
+    "score": 0
+   },
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "c7a3e236-fefe-46aa-a586-f2cd46a977bf",
+    "position": null,
+    "score": 2
+   }
+  ],
+  "start_time": "2026-12-01T19:15:00Z",
+  "status": "finished",
+  "tournament_id": "a9cd2905-44cc-4bb1-9d7b-99a7224c2979",
+  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
+ },
+ {
+  "location": "PAH",
   "match_id": "cbccfa1e-0e7d-4bfa-a54a-68dbbc0bf3cb",
   "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
   "modality_name": "Voleibol Masculino",
@@ -4842,60 +4896,6 @@
     "participant_id": "3c688894-de99-4d0d-a2d4-5e90fcf770c6",
     "position": null,
     "score": 1
-   }
-  ],
-  "start_time": "2026-12-01T19:15:00Z",
-  "status": "finished",
-  "tournament_id": "a9cd2905-44cc-4bb1-9d7b-99a7224c2979",
-  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
- },
- {
-  "location": "PAH",
-  "match_id": "4505e28f-dc4e-4bf4-b297-39ff02f7943d",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "e8e7cd9a-d8ca-41aa-b6da-a1a9ac99d541",
-    "competitor_id": "962018b0-7329-4088-995f-de35520a06ef",
-    "participant_id": "fedf5551-57dc-40fe-a12a-34f2daf8b45f",
-    "participant_name": "Eng. Informática B",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "a15194e8-e64f-4fa1-9f8b-c68ba0a35510",
-    "competitor_id": "6fa5a367-6321-45ae-a589-e302d4d46c8c",
-    "participant_id": "c7a3e236-fefe-46aa-a586-f2cd46a977bf",
-    "participant_name": "Bioquímica",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      8,
-      21
-     ]
-    },
-    "participant_id": "fedf5551-57dc-40fe-a12a-34f2daf8b45f",
-    "position": null,
-    "score": 0
-   },
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      25
-     ]
-    },
-    "participant_id": "c7a3e236-fefe-46aa-a586-f2cd46a977bf",
-    "position": null,
-    "score": 2
    }
   ],
   "start_time": "2026-12-01T19:15:00Z",
@@ -5013,6 +5013,60 @@
  },
  {
   "location": "PAH",
+  "match_id": "074e7d89-e3bb-4795-b7bc-980a26ca1992",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "eeec394f-d090-48c5-b84a-eccf63b6963d",
+    "competitor_id": "fb84368e-4e66-4faa-a9fa-e40011732dd3",
+    "participant_id": "c3327b3e-ee59-4511-a36e-e38917255bf1",
+    "participant_name": "Gestão Comercial",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "98408b46-aa27-4983-a7d8-554beaa5d6cd",
+    "competitor_id": "65b61b93-45cf-4ca5-b826-45f66b86bb05",
+    "participant_id": "7e8a61d3-e711-4a31-af63-702780f9a81f",
+    "participant_name": "Medicina",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "c3327b3e-ee59-4511-a36e-e38917255bf1",
+    "position": null,
+    "score": 2
+   },
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      13,
+      22
+     ]
+    },
+    "participant_id": "7e8a61d3-e711-4a31-af63-702780f9a81f",
+    "position": null,
+    "score": 0
+   }
+  ],
+  "start_time": "2026-12-01T18:15:00Z",
+  "status": "finished",
+  "tournament_id": "7009c505-e8bc-4482-bb00-f0e920c1df61",
+  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
+ },
+ {
+  "location": "PAH",
   "match_id": "56b57bab-d7a9-4aa5-85de-4a34513a798d",
   "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
   "modality_name": "Voleibol Masculino",
@@ -5067,24 +5121,24 @@
  },
  {
   "location": "PAH",
-  "match_id": "074e7d89-e3bb-4795-b7bc-980a26ca1992",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
+  "match_id": "7e3dc400-d679-4bb5-862f-47451aee7b32",
+  "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
+  "modality_name": "Voleibol Feminino",
   "occurrence_count": 0,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "eeec394f-d090-48c5-b84a-eccf63b6963d",
-    "competitor_id": "fb84368e-4e66-4faa-a9fa-e40011732dd3",
-    "participant_id": "c3327b3e-ee59-4511-a36e-e38917255bf1",
-    "participant_name": "Gestão Comercial",
+    "competitor_entity_id": "7a7b2a4c-f089-40e1-a248-1b1dc0848696",
+    "competitor_id": "80e4e4e7-55fd-4b17-992f-3b4f98db0d97",
+    "participant_id": "4789d1a1-eae7-490b-a3f9-06ba4264c556",
+    "participant_name": "MTC",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "98408b46-aa27-4983-a7d8-554beaa5d6cd",
-    "competitor_id": "65b61b93-45cf-4ca5-b826-45f66b86bb05",
-    "participant_id": "7e8a61d3-e711-4a31-af63-702780f9a81f",
-    "participant_name": "Medicina",
+    "competitor_entity_id": "11b05295-6e9f-4cf2-91e9-7d335765c92b",
+    "competitor_id": "b97b5333-0e93-435b-ab38-cce49703b5da",
+    "participant_id": "2f853f51-5107-4380-8a5a-3224510c0105",
+    "participant_name": "Geologia",
     "participant_type": "team"
    }
   ],
@@ -5093,31 +5147,33 @@
     "outcome": 2,
     "outcome_metadata": {
      "sets": [
+      19,
       25,
-      25
+      15
      ]
     },
-    "participant_id": "c3327b3e-ee59-4511-a36e-e38917255bf1",
+    "participant_id": "4789d1a1-eae7-490b-a3f9-06ba4264c556",
     "position": null,
     "score": 2
    },
    {
-    "outcome": 0,
+    "outcome": 1,
     "outcome_metadata": {
      "sets": [
-      13,
-      22
+      25,
+      16,
+      12
      ]
     },
-    "participant_id": "7e8a61d3-e711-4a31-af63-702780f9a81f",
+    "participant_id": "2f853f51-5107-4380-8a5a-3224510c0105",
     "position": null,
-    "score": 0
+    "score": 1
    }
   ],
-  "start_time": "2026-12-01T18:15:00Z",
+  "start_time": "2026-11-30T23:15:00Z",
   "status": "finished",
-  "tournament_id": "7009c505-e8bc-4482-bb00-f0e920c1df61",
-  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
+  "tournament_id": "a443a1d2-b385-447b-a225-7752c079d123",
+  "tournament_name": "Voleibol Feminino 2ª Divisão Grupo B"
  },
  {
   "location": "PAH",
@@ -5229,80 +5285,24 @@
  },
  {
   "location": "PAH",
-  "match_id": "7e3dc400-d679-4bb5-862f-47451aee7b32",
+  "match_id": "fa39ef2f-65b5-498f-91b5-b536f3fced0a",
   "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
   "modality_name": "Voleibol Feminino",
-  "occurrence_count": 0,
+  "occurrence_count": 1,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "7a7b2a4c-f089-40e1-a248-1b1dc0848696",
-    "competitor_id": "80e4e4e7-55fd-4b17-992f-3b4f98db0d97",
-    "participant_id": "4789d1a1-eae7-490b-a3f9-06ba4264c556",
-    "participant_name": "MTC",
+    "competitor_entity_id": "5af263dd-173e-4b21-bc51-7cbbb841a0ac",
+    "competitor_id": "f80b8fd0-bb98-4ce8-a2a3-76ed421b2ed2",
+    "participant_id": "4572ace5-e752-42f9-8fa3-b177f163e10f",
+    "participant_name": "CBM A",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "11b05295-6e9f-4cf2-91e9-7d335765c92b",
-    "competitor_id": "b97b5333-0e93-435b-ab38-cce49703b5da",
-    "participant_id": "2f853f51-5107-4380-8a5a-3224510c0105",
-    "participant_name": "Geologia",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      19,
-      25,
-      15
-     ]
-    },
-    "participant_id": "4789d1a1-eae7-490b-a3f9-06ba4264c556",
-    "position": null,
-    "score": 2
-   },
-   {
-    "outcome": 1,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      16,
-      12
-     ]
-    },
-    "participant_id": "2f853f51-5107-4380-8a5a-3224510c0105",
-    "position": null,
-    "score": 1
-   }
-  ],
-  "start_time": "2026-11-30T23:15:00Z",
-  "status": "finished",
-  "tournament_id": "a443a1d2-b385-447b-a225-7752c079d123",
-  "tournament_name": "Voleibol Feminino 2ª Divisão Grupo B"
- },
- {
-  "location": "PAH",
-  "match_id": "316e70f5-26a3-4c86-adc6-ca026fc88bf7",
-  "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
-  "modality_name": "Voleibol Feminino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "111dafbf-e4b7-4901-b2ac-10cd209d20d5",
-    "competitor_id": "c09ac9d4-b2ee-4c71-b090-366e7da3a3b8",
-    "participant_id": "909bd604-8d33-45ad-a9ea-b78d059a2a64",
-    "participant_name": "EGI",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "a11a774d-a69a-4d5b-8e71-ca890258a44c",
-    "competitor_id": "d52aa7e4-2b86-45d7-a7ad-067c8219be52",
-    "participant_id": "201b4be3-6339-4240-a513-213ecb1e196d",
-    "participant_name": "Biologia",
+    "competitor_entity_id": "6614895f-4d08-4782-a8eb-9e823541a54e",
+    "competitor_id": "b81d8da7-0004-4619-8882-2c5e8991a826",
+    "participant_id": "62ce335a-b307-4bee-8eea-fc5287b6d86f",
+    "participant_name": "Eng. Civil",
     "participant_type": "team"
    }
   ],
@@ -5315,7 +5315,7 @@
       25
      ]
     },
-    "participant_id": "909bd604-8d33-45ad-a9ea-b78d059a2a64",
+    "participant_id": "4572ace5-e752-42f9-8fa3-b177f163e10f",
     "position": null,
     "score": 2
    },
@@ -5323,11 +5323,11 @@
     "outcome": 0,
     "outcome_metadata": {
      "sets": [
-      7,
-      16
+      0,
+      0
      ]
     },
-    "participant_id": "201b4be3-6339-4240-a513-213ecb1e196d",
+    "participant_id": "62ce335a-b307-4bee-8eea-fc5287b6d86f",
     "position": null,
     "score": 0
    }
@@ -5395,94 +5395,28 @@
  },
  {
   "location": "PAH",
-  "match_id": "fa39ef2f-65b5-498f-91b5-b536f3fced0a",
-  "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
-  "modality_name": "Voleibol Feminino",
-  "occurrence_count": 1,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "5af263dd-173e-4b21-bc51-7cbbb841a0ac",
-    "competitor_id": "f80b8fd0-bb98-4ce8-a2a3-76ed421b2ed2",
-    "participant_id": "4572ace5-e752-42f9-8fa3-b177f163e10f",
-    "participant_name": "CBM A",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "6614895f-4d08-4782-a8eb-9e823541a54e",
-    "competitor_id": "b81d8da7-0004-4619-8882-2c5e8991a826",
-    "participant_id": "62ce335a-b307-4bee-8eea-fc5287b6d86f",
-    "participant_name": "Eng. Civil",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      25
-     ]
-    },
-    "participant_id": "4572ace5-e752-42f9-8fa3-b177f163e10f",
-    "position": null,
-    "score": 2
-   },
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      0,
-      0
-     ]
-    },
-    "participant_id": "62ce335a-b307-4bee-8eea-fc5287b6d86f",
-    "position": null,
-    "score": 0
-   }
-  ],
-  "start_time": "2026-11-30T22:15:00Z",
-  "status": "finished",
-  "tournament_id": "1d4ca276-cc00-49d3-8fde-727ad3d6cc48",
-  "tournament_name": "Voleibol Feminino 1ª Divisão"
- },
- {
-  "location": "PAH",
-  "match_id": "e039439c-86b9-40de-bf30-cd6870a5218a",
+  "match_id": "316e70f5-26a3-4c86-adc6-ca026fc88bf7",
   "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
   "modality_name": "Voleibol Feminino",
   "occurrence_count": 0,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "ce220ed5-ca62-485b-a70c-382a6ef45dca",
-    "competitor_id": "ddfacdca-5c8f-4016-82c5-da76d2b8ead0",
-    "participant_id": "e267425e-3282-40a3-9fea-96fb00e7d285",
-    "participant_name": "GPT",
+    "competitor_entity_id": "111dafbf-e4b7-4901-b2ac-10cd209d20d5",
+    "competitor_id": "c09ac9d4-b2ee-4c71-b090-366e7da3a3b8",
+    "participant_id": "909bd604-8d33-45ad-a9ea-b78d059a2a64",
+    "participant_name": "EGI",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "a54e6b7d-54a6-4e55-a4e7-af32e3fd3a6f",
-    "competitor_id": "a904243b-e5df-43bc-9c75-646a8526510d",
-    "participant_id": "c7a84f07-fe6f-4708-b9e4-d8f57e29f924",
-    "participant_name": "Gestão",
+    "competitor_entity_id": "a11a774d-a69a-4d5b-8e71-ca890258a44c",
+    "competitor_id": "d52aa7e4-2b86-45d7-a7ad-067c8219be52",
+    "participant_id": "201b4be3-6339-4240-a513-213ecb1e196d",
+    "participant_name": "Biologia",
     "participant_type": "team"
    }
   ],
   "results": [
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      15,
-      20
-     ]
-    },
-    "participant_id": "e267425e-3282-40a3-9fea-96fb00e7d285",
-    "position": null,
-    "score": 0
-   },
    {
     "outcome": 2,
     "outcome_metadata": {
@@ -5491,12 +5425,24 @@
       25
      ]
     },
-    "participant_id": "c7a84f07-fe6f-4708-b9e4-d8f57e29f924",
+    "participant_id": "909bd604-8d33-45ad-a9ea-b78d059a2a64",
     "position": null,
     "score": 2
+   },
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      7,
+      16
+     ]
+    },
+    "participant_id": "201b4be3-6339-4240-a513-213ecb1e196d",
+    "position": null,
+    "score": 0
    }
   ],
-  "start_time": "2026-11-30T21:15:00Z",
+  "start_time": "2026-11-30T22:15:00Z",
   "status": "finished",
   "tournament_id": "1d4ca276-cc00-49d3-8fde-727ad3d6cc48",
   "tournament_name": "Voleibol Feminino 1ª Divisão"
@@ -5613,6 +5559,114 @@
  },
  {
   "location": "PAH",
+  "match_id": "e039439c-86b9-40de-bf30-cd6870a5218a",
+  "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
+  "modality_name": "Voleibol Feminino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "ce220ed5-ca62-485b-a70c-382a6ef45dca",
+    "competitor_id": "ddfacdca-5c8f-4016-82c5-da76d2b8ead0",
+    "participant_id": "e267425e-3282-40a3-9fea-96fb00e7d285",
+    "participant_name": "GPT",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "a54e6b7d-54a6-4e55-a4e7-af32e3fd3a6f",
+    "competitor_id": "a904243b-e5df-43bc-9c75-646a8526510d",
+    "participant_id": "c7a84f07-fe6f-4708-b9e4-d8f57e29f924",
+    "participant_name": "Gestão",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      15,
+      20
+     ]
+    },
+    "participant_id": "e267425e-3282-40a3-9fea-96fb00e7d285",
+    "position": null,
+    "score": 0
+   },
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "c7a84f07-fe6f-4708-b9e4-d8f57e29f924",
+    "position": null,
+    "score": 2
+   }
+  ],
+  "start_time": "2026-11-30T21:15:00Z",
+  "status": "finished",
+  "tournament_id": "1d4ca276-cc00-49d3-8fde-727ad3d6cc48",
+  "tournament_name": "Voleibol Feminino 1ª Divisão"
+ },
+ {
+  "location": "PAH",
+  "match_id": "b08140a1-9bee-4fde-bca5-9232804fe1e4",
+  "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
+  "modality_name": "Voleibol Feminino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "fb9cd13f-771e-41d8-88d1-d2ac49a9650d",
+    "competitor_id": "5c6fce1c-17c6-4810-ba67-f247d311d4ab",
+    "participant_id": "53b44ed7-3a61-4ff8-b45f-1096a641883d",
+    "participant_name": "Eng. Ambiente",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "5af263dd-173e-4b21-bc51-7cbbb841a0ac",
+    "competitor_id": "f80b8fd0-bb98-4ce8-a2a3-76ed421b2ed2",
+    "participant_id": "b28832ce-9216-4f08-8c46-f8c5433d168a",
+    "participant_name": "CBM A",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      20
+     ]
+    },
+    "participant_id": "53b44ed7-3a61-4ff8-b45f-1096a641883d",
+    "position": null,
+    "score": 2
+   },
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      20,
+      8
+     ]
+    },
+    "participant_id": "b28832ce-9216-4f08-8c46-f8c5433d168a",
+    "position": null,
+    "score": 0
+   }
+  ],
+  "start_time": "2026-11-30T20:15:00Z",
+  "status": "finished",
+  "tournament_id": "1d4ca276-cc00-49d3-8fde-727ad3d6cc48",
+  "tournament_name": "Voleibol Feminino 1ª Divisão"
+ },
+ {
+  "location": "PAH",
   "match_id": "a3e66b37-20c9-44a4-95e5-0c040f6c27f9",
   "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
   "modality_name": "Voleibol Feminino",
@@ -5710,60 +5764,6 @@
      ]
     },
     "participant_id": "c023be67-a079-4236-bf39-b0d4f5a9d3fe",
-    "position": null,
-    "score": 0
-   }
-  ],
-  "start_time": "2026-11-30T20:15:00Z",
-  "status": "finished",
-  "tournament_id": "1d4ca276-cc00-49d3-8fde-727ad3d6cc48",
-  "tournament_name": "Voleibol Feminino 1ª Divisão"
- },
- {
-  "location": "PAH",
-  "match_id": "b08140a1-9bee-4fde-bca5-9232804fe1e4",
-  "modality_id": "07f1605d-d0ca-439e-85bc-6586e8da96f6",
-  "modality_name": "Voleibol Feminino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "fb9cd13f-771e-41d8-88d1-d2ac49a9650d",
-    "competitor_id": "5c6fce1c-17c6-4810-ba67-f247d311d4ab",
-    "participant_id": "53b44ed7-3a61-4ff8-b45f-1096a641883d",
-    "participant_name": "Eng. Ambiente",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "5af263dd-173e-4b21-bc51-7cbbb841a0ac",
-    "competitor_id": "f80b8fd0-bb98-4ce8-a2a3-76ed421b2ed2",
-    "participant_id": "b28832ce-9216-4f08-8c46-f8c5433d168a",
-    "participant_name": "CBM A",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      20
-     ]
-    },
-    "participant_id": "53b44ed7-3a61-4ff8-b45f-1096a641883d",
-    "position": null,
-    "score": 2
-   },
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      20,
-      8
-     ]
-    },
-    "participant_id": "b28832ce-9216-4f08-8c46-f8c5433d168a",
     "position": null,
     "score": 0
    }
@@ -6039,50 +6039,6 @@
  },
  {
   "location": "PAH",
-  "match_id": "c20a21a4-0fe6-4acd-af13-5078574922f8",
-  "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
-  "modality_name": "Basquetebol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "0a07163b-35c3-466b-8398-f8636eb86d1e",
-    "competitor_id": "f1b243f0-ae5a-491f-abb4-1f298cec7677",
-    "participant_id": "bba1f00a-742d-46cf-a740-cd7103ba0575",
-    "participant_name": "Fisioterapia",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "354dd0b0-5cf8-4712-9f37-eaf474377873",
-    "competitor_id": "71670b51-e3de-4402-aab0-f930ca195607",
-    "participant_id": "e39f3189-24d9-4e90-90b4-796356a7b116",
-    "participant_name": "MTC",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 10,
-    "outcome_metadata": {},
-    "participant_id": "bba1f00a-742d-46cf-a740-cd7103ba0575",
-    "position": null,
-    "score": 10
-   },
-   {
-    "outcome": 9,
-    "outcome_metadata": {},
-    "participant_id": "e39f3189-24d9-4e90-90b4-796356a7b116",
-    "position": null,
-    "score": 9
-   }
-  ],
-  "start_time": "2026-11-25T23:20:00Z",
-  "status": "finished",
-  "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
-  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
- },
- {
-  "location": "PAH",
   "match_id": "78be3101-2e30-4e44-9b0c-334dd63c28a6",
   "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
   "modality_name": "Basquetebol Masculino",
@@ -6127,47 +6083,47 @@
  },
  {
   "location": "PAH",
-  "match_id": "3a6138d0-6d39-46ad-b5fe-f8a04a0095d9",
+  "match_id": "c20a21a4-0fe6-4acd-af13-5078574922f8",
   "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
   "modality_name": "Basquetebol Masculino",
   "occurrence_count": 0,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "5a3514b6-e7ec-445e-8089-66314ae65a61",
-    "competitor_id": "699c5f99-5ebb-4d20-82e3-6b3cde134e5a",
-    "participant_id": "e956f325-1912-4511-8a64-758312079440",
-    "participant_name": "Medicina",
+    "competitor_entity_id": "0a07163b-35c3-466b-8398-f8636eb86d1e",
+    "competitor_id": "f1b243f0-ae5a-491f-abb4-1f298cec7677",
+    "participant_id": "bba1f00a-742d-46cf-a740-cd7103ba0575",
+    "participant_name": "Fisioterapia",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "1cbe5ba8-e5a2-4ecb-93b6-859b5f853cb4",
-    "competitor_id": "d7231ba9-83f7-4cdc-8e9e-ae581abe9fe1",
-    "participant_id": "e742bb20-f3dd-4155-9615-fb8419cf52e8",
-    "participant_name": "Psicologia",
+    "competitor_entity_id": "354dd0b0-5cf8-4712-9f37-eaf474377873",
+    "competitor_id": "71670b51-e3de-4402-aab0-f930ca195607",
+    "participant_id": "e39f3189-24d9-4e90-90b4-796356a7b116",
+    "participant_name": "MTC",
     "participant_type": "team"
    }
   ],
   "results": [
    {
-    "outcome": 15,
+    "outcome": 10,
     "outcome_metadata": {},
-    "participant_id": "e956f325-1912-4511-8a64-758312079440",
+    "participant_id": "bba1f00a-742d-46cf-a740-cd7103ba0575",
     "position": null,
-    "score": 15
+    "score": 10
    },
    {
-    "outcome": 13,
+    "outcome": 9,
     "outcome_metadata": {},
-    "participant_id": "e742bb20-f3dd-4155-9615-fb8419cf52e8",
+    "participant_id": "e39f3189-24d9-4e90-90b4-796356a7b116",
     "position": null,
-    "score": 13
+    "score": 9
    }
   ],
-  "start_time": "2026-11-25T23:00:00Z",
+  "start_time": "2026-11-25T23:20:00Z",
   "status": "finished",
-  "tournament_id": "01f70b3e-8ab9-401a-8fe4-27508a9afcd7",
-  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo B"
+  "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
+  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
  },
  {
   "location": "PAH",
@@ -6212,6 +6168,50 @@
   "status": "finished",
   "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
   "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
+ },
+ {
+  "location": "PAH",
+  "match_id": "3a6138d0-6d39-46ad-b5fe-f8a04a0095d9",
+  "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
+  "modality_name": "Basquetebol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "5a3514b6-e7ec-445e-8089-66314ae65a61",
+    "competitor_id": "699c5f99-5ebb-4d20-82e3-6b3cde134e5a",
+    "participant_id": "e956f325-1912-4511-8a64-758312079440",
+    "participant_name": "Medicina",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "1cbe5ba8-e5a2-4ecb-93b6-859b5f853cb4",
+    "competitor_id": "d7231ba9-83f7-4cdc-8e9e-ae581abe9fe1",
+    "participant_id": "e742bb20-f3dd-4155-9615-fb8419cf52e8",
+    "participant_name": "Psicologia",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 15,
+    "outcome_metadata": {},
+    "participant_id": "e956f325-1912-4511-8a64-758312079440",
+    "position": null,
+    "score": 15
+   },
+   {
+    "outcome": 13,
+    "outcome_metadata": {},
+    "participant_id": "e742bb20-f3dd-4155-9615-fb8419cf52e8",
+    "position": null,
+    "score": 13
+   }
+  ],
+  "start_time": "2026-11-25T23:00:00Z",
+  "status": "finished",
+  "tournament_id": "01f70b3e-8ab9-401a-8fe4-27508a9afcd7",
+  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo B"
  },
  {
   "location": "PAH",
@@ -6303,50 +6303,6 @@
  },
  {
   "location": "PAH",
-  "match_id": "ca6f863d-71c4-4a2d-8346-bf7aab3199fd",
-  "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
-  "modality_name": "Basquetebol Masculino",
-  "occurrence_count": 1,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "e0faee09-21ae-446a-842d-9e25cce63a27",
-    "competitor_id": "ea5f9661-c0b2-4411-90ce-aaae50a50a70",
-    "participant_id": "6ad4607c-53a4-4e8b-8354-07531f3ab0b4",
-    "participant_name": "LLC",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "4239969e-42c8-42d5-9b92-9f40cd410728",
-    "competitor_id": "446a497b-2059-4156-bbf4-eb5cfd0b86eb",
-    "participant_id": "af2b83b9-d5b5-48d8-8764-864cd2822bcc",
-    "participant_name": "LRE",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 21,
-    "outcome_metadata": {},
-    "participant_id": "6ad4607c-53a4-4e8b-8354-07531f3ab0b4",
-    "position": null,
-    "score": 21
-   },
-   {
-    "outcome": 0,
-    "outcome_metadata": {},
-    "participant_id": "af2b83b9-d5b5-48d8-8764-864cd2822bcc",
-    "position": null,
-    "score": 0
-   }
-  ],
-  "start_time": "2026-11-25T22:20:00Z",
-  "status": "finished",
-  "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
-  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
- },
- {
-  "location": "PAH",
   "match_id": "7f4c8cd3-6517-4141-924e-c17056cff457",
   "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
   "modality_name": "Basquetebol Masculino",
@@ -6391,47 +6347,47 @@
  },
  {
   "location": "PAH",
-  "match_id": "68f64740-765b-4b43-8fa9-20883b85dc82",
+  "match_id": "ca6f863d-71c4-4a2d-8346-bf7aab3199fd",
   "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
   "modality_name": "Basquetebol Masculino",
-  "occurrence_count": 0,
+  "occurrence_count": 1,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "c43bc190-281b-40e6-adac-765eede5ea86",
-    "competitor_id": "9ae927c3-e9a5-4708-a5e1-c540aa9edbde",
-    "participant_id": "afc1bfd9-04a7-49c1-9061-25ad2a50a63b",
-    "participant_name": "GPT",
+    "competitor_entity_id": "e0faee09-21ae-446a-842d-9e25cce63a27",
+    "competitor_id": "ea5f9661-c0b2-4411-90ce-aaae50a50a70",
+    "participant_id": "6ad4607c-53a4-4e8b-8354-07531f3ab0b4",
+    "participant_name": "LLC",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "1cbe5ba8-e5a2-4ecb-93b6-859b5f853cb4",
-    "competitor_id": "d7231ba9-83f7-4cdc-8e9e-ae581abe9fe1",
-    "participant_id": "97f4e74f-0a18-4349-b2af-cfebcbd415cc",
-    "participant_name": "Psicologia",
+    "competitor_entity_id": "4239969e-42c8-42d5-9b92-9f40cd410728",
+    "competitor_id": "446a497b-2059-4156-bbf4-eb5cfd0b86eb",
+    "participant_id": "af2b83b9-d5b5-48d8-8764-864cd2822bcc",
+    "participant_name": "LRE",
     "participant_type": "team"
    }
   ],
   "results": [
    {
-    "outcome": 17,
+    "outcome": 21,
     "outcome_metadata": {},
-    "participant_id": "afc1bfd9-04a7-49c1-9061-25ad2a50a63b",
+    "participant_id": "6ad4607c-53a4-4e8b-8354-07531f3ab0b4",
     "position": null,
-    "score": 17
+    "score": 21
    },
    {
-    "outcome": 5,
+    "outcome": 0,
     "outcome_metadata": {},
-    "participant_id": "97f4e74f-0a18-4349-b2af-cfebcbd415cc",
+    "participant_id": "af2b83b9-d5b5-48d8-8764-864cd2822bcc",
     "position": null,
-    "score": 5
+    "score": 0
    }
   ],
-  "start_time": "2026-11-25T22:00:00Z",
+  "start_time": "2026-11-25T22:20:00Z",
   "status": "finished",
-  "tournament_id": "01f70b3e-8ab9-401a-8fe4-27508a9afcd7",
-  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo B"
+  "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
+  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
  },
  {
   "location": "PAH",
@@ -6479,47 +6435,47 @@
  },
  {
   "location": "PAH",
-  "match_id": "c60bddfa-893b-4a37-b2be-321ab7214ccf",
-  "modality_id": "8a15a481-26d8-4000-b533-5e664a1a806b",
-  "modality_name": "Basquetebol Feminino",
+  "match_id": "68f64740-765b-4b43-8fa9-20883b85dc82",
+  "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
+  "modality_name": "Basquetebol Masculino",
   "occurrence_count": 0,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "6924c365-c747-4ed0-92ea-f5c89122486c",
-    "competitor_id": "3d0b9378-ad18-4e73-b0e5-28e0f26c29e5",
-    "participant_id": "d4e875aa-7670-4c63-a146-4391b603e6ad",
-    "participant_name": "Eng. Civil",
+    "competitor_entity_id": "c43bc190-281b-40e6-adac-765eede5ea86",
+    "competitor_id": "9ae927c3-e9a5-4708-a5e1-c540aa9edbde",
+    "participant_id": "afc1bfd9-04a7-49c1-9061-25ad2a50a63b",
+    "participant_name": "GPT",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "c46592e4-1994-48e3-bb33-0d3b7040dcfe",
-    "competitor_id": "61c5b175-3e00-4d7e-80b3-4e7588565cd4",
-    "participant_id": "8fee0b47-1698-4aa9-a1a6-041d30d9aca0",
-    "participant_name": "Medicina",
+    "competitor_entity_id": "1cbe5ba8-e5a2-4ecb-93b6-859b5f853cb4",
+    "competitor_id": "d7231ba9-83f7-4cdc-8e9e-ae581abe9fe1",
+    "participant_id": "97f4e74f-0a18-4349-b2af-cfebcbd415cc",
+    "participant_name": "Psicologia",
     "participant_type": "team"
    }
   ],
   "results": [
    {
-    "outcome": 8,
+    "outcome": 17,
     "outcome_metadata": {},
-    "participant_id": "d4e875aa-7670-4c63-a146-4391b603e6ad",
+    "participant_id": "afc1bfd9-04a7-49c1-9061-25ad2a50a63b",
     "position": null,
-    "score": 8
+    "score": 17
    },
    {
-    "outcome": 6,
+    "outcome": 5,
     "outcome_metadata": {},
-    "participant_id": "8fee0b47-1698-4aa9-a1a6-041d30d9aca0",
+    "participant_id": "97f4e74f-0a18-4349-b2af-cfebcbd415cc",
     "position": null,
-    "score": 6
+    "score": 5
    }
   ],
-  "start_time": "2026-11-25T21:40:00Z",
+  "start_time": "2026-11-25T22:00:00Z",
   "status": "finished",
-  "tournament_id": "98839441-6dd3-4c34-8cc3-9eeb9f18090c",
-  "tournament_name": "Basquetebol Feminino 1ª Divisão Grupo B"
+  "tournament_id": "01f70b3e-8ab9-401a-8fe4-27508a9afcd7",
+  "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo B"
  },
  {
   "location": "PAH",
@@ -6564,6 +6520,50 @@
   "status": "finished",
   "tournament_id": "01f70b3e-8ab9-401a-8fe4-27508a9afcd7",
   "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo B"
+ },
+ {
+  "location": "PAH",
+  "match_id": "c60bddfa-893b-4a37-b2be-321ab7214ccf",
+  "modality_id": "8a15a481-26d8-4000-b533-5e664a1a806b",
+  "modality_name": "Basquetebol Feminino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "6924c365-c747-4ed0-92ea-f5c89122486c",
+    "competitor_id": "3d0b9378-ad18-4e73-b0e5-28e0f26c29e5",
+    "participant_id": "d4e875aa-7670-4c63-a146-4391b603e6ad",
+    "participant_name": "Eng. Civil",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "c46592e4-1994-48e3-bb33-0d3b7040dcfe",
+    "competitor_id": "61c5b175-3e00-4d7e-80b3-4e7588565cd4",
+    "participant_id": "8fee0b47-1698-4aa9-a1a6-041d30d9aca0",
+    "participant_name": "Medicina",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 8,
+    "outcome_metadata": {},
+    "participant_id": "d4e875aa-7670-4c63-a146-4391b603e6ad",
+    "position": null,
+    "score": 8
+   },
+   {
+    "outcome": 6,
+    "outcome_metadata": {},
+    "participant_id": "8fee0b47-1698-4aa9-a1a6-041d30d9aca0",
+    "position": null,
+    "score": 6
+   }
+  ],
+  "start_time": "2026-11-25T21:40:00Z",
+  "status": "finished",
+  "tournament_id": "98839441-6dd3-4c34-8cc3-9eeb9f18090c",
+  "tournament_name": "Basquetebol Feminino 1ª Divisão Grupo B"
  },
  {
   "location": "PAH",
@@ -6919,50 +6919,6 @@
  },
  {
   "location": "PAH",
-  "match_id": "fc9aeaf5-a95d-4e30-968f-5060d727f403",
-  "modality_id": "8a15a481-26d8-4000-b533-5e664a1a806b",
-  "modality_name": "Basquetebol Feminino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "6924c365-c747-4ed0-92ea-f5c89122486c",
-    "competitor_id": "3d0b9378-ad18-4e73-b0e5-28e0f26c29e5",
-    "participant_id": "8a1110c0-5dad-4d5b-ae89-101cfcabfbfb",
-    "participant_name": "Eng. Civil",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "611f177e-01bd-4fe4-b879-aaef0e994628",
-    "competitor_id": "f990a5f7-f573-4795-8349-ba8fec4e7d28",
-    "participant_id": "0528396d-c3a8-4779-81a4-7845232b7ed0",
-    "participant_name": "Administração Pública",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 9,
-    "outcome_metadata": {},
-    "participant_id": "8a1110c0-5dad-4d5b-ae89-101cfcabfbfb",
-    "position": null,
-    "score": 9
-   },
-   {
-    "outcome": 3,
-    "outcome_metadata": {},
-    "participant_id": "0528396d-c3a8-4779-81a4-7845232b7ed0",
-    "position": null,
-    "score": 3
-   }
-  ],
-  "start_time": "2026-11-25T20:00:00Z",
-  "status": "finished",
-  "tournament_id": "98839441-6dd3-4c34-8cc3-9eeb9f18090c",
-  "tournament_name": "Basquetebol Feminino 1ª Divisão Grupo B"
- },
- {
-  "location": "PAH",
   "match_id": "e06dd29c-a9e4-4621-9c0a-db3e34377435",
   "modality_id": "5430b759-1205-4e55-acb3-7396c957c50d",
   "modality_name": "Basquetebol Masculino",
@@ -7004,6 +6960,50 @@
   "status": "finished",
   "tournament_id": "08122be6-c4b5-4371-99ea-02c405b0f4da",
   "tournament_name": "Basquetebol Masculino 2ª Divisão Grupo A"
+ },
+ {
+  "location": "PAH",
+  "match_id": "fc9aeaf5-a95d-4e30-968f-5060d727f403",
+  "modality_id": "8a15a481-26d8-4000-b533-5e664a1a806b",
+  "modality_name": "Basquetebol Feminino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "6924c365-c747-4ed0-92ea-f5c89122486c",
+    "competitor_id": "3d0b9378-ad18-4e73-b0e5-28e0f26c29e5",
+    "participant_id": "8a1110c0-5dad-4d5b-ae89-101cfcabfbfb",
+    "participant_name": "Eng. Civil",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "611f177e-01bd-4fe4-b879-aaef0e994628",
+    "competitor_id": "f990a5f7-f573-4795-8349-ba8fec4e7d28",
+    "participant_id": "0528396d-c3a8-4779-81a4-7845232b7ed0",
+    "participant_name": "Administração Pública",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 9,
+    "outcome_metadata": {},
+    "participant_id": "8a1110c0-5dad-4d5b-ae89-101cfcabfbfb",
+    "position": null,
+    "score": 9
+   },
+   {
+    "outcome": 3,
+    "outcome_metadata": {},
+    "participant_id": "0528396d-c3a8-4779-81a4-7845232b7ed0",
+    "position": null,
+    "score": 3
+   }
+  ],
+  "start_time": "2026-11-25T20:00:00Z",
+  "status": "finished",
+  "tournament_id": "98839441-6dd3-4c34-8cc3-9eeb9f18090c",
+  "tournament_name": "Basquetebol Feminino 1ª Divisão Grupo B"
  },
  {
   "location": "PAH",
@@ -7092,6 +7092,60 @@
   "status": "finished",
   "tournament_id": "98839441-6dd3-4c34-8cc3-9eeb9f18090c",
   "tournament_name": "Basquetebol Feminino 1ª Divisão Grupo B"
+ },
+ {
+  "location": "PAH",
+  "match_id": "5fb7a89b-33d9-4c2d-b199-f227b2f876de",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "07f0d645-f986-4413-9110-92049478dcf4",
+    "competitor_id": "1ff44eaa-4ec4-4720-97aa-97c5b8a5d8fe",
+    "participant_id": "107c021f-e357-452a-a0d8-859e6f1f742d",
+    "participant_name": "EET B",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "16d4e2a3-2f2e-4f82-87e8-7653eda1c579",
+    "competitor_id": "597d3c17-e82f-4bd7-aa7f-6038bbf53065",
+    "participant_id": "efd108d4-6312-487b-9d96-137fbae8a007",
+    "participant_name": "Eng. Física",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      17,
+      23
+     ]
+    },
+    "participant_id": "107c021f-e357-452a-a0d8-859e6f1f742d",
+    "position": null,
+    "score": 0
+   },
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "efd108d4-6312-487b-9d96-137fbae8a007",
+    "position": null,
+    "score": 2
+   }
+  ],
+  "start_time": "2026-11-24T23:15:00Z",
+  "status": "finished",
+  "tournament_id": "a9cd2905-44cc-4bb1-9d7b-99a7224c2979",
+  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
  },
  {
   "location": "PAH",
@@ -7203,60 +7257,6 @@
  },
  {
   "location": "PAH",
-  "match_id": "5fb7a89b-33d9-4c2d-b199-f227b2f876de",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "07f0d645-f986-4413-9110-92049478dcf4",
-    "competitor_id": "1ff44eaa-4ec4-4720-97aa-97c5b8a5d8fe",
-    "participant_id": "107c021f-e357-452a-a0d8-859e6f1f742d",
-    "participant_name": "EET B",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "16d4e2a3-2f2e-4f82-87e8-7653eda1c579",
-    "competitor_id": "597d3c17-e82f-4bd7-aa7f-6038bbf53065",
-    "participant_id": "efd108d4-6312-487b-9d96-137fbae8a007",
-    "participant_name": "Eng. Física",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      17,
-      23
-     ]
-    },
-    "participant_id": "107c021f-e357-452a-a0d8-859e6f1f742d",
-    "position": null,
-    "score": 0
-   },
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      25
-     ]
-    },
-    "participant_id": "efd108d4-6312-487b-9d96-137fbae8a007",
-    "position": null,
-    "score": 2
-   }
-  ],
-  "start_time": "2026-11-24T23:15:00Z",
-  "status": "finished",
-  "tournament_id": "a9cd2905-44cc-4bb1-9d7b-99a7224c2979",
-  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
- },
- {
-  "location": "PAH",
   "match_id": "dab2b831-4905-4f0c-87d5-65ecf5fc461f",
   "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
   "modality_name": "Voleibol Masculino",
@@ -7302,60 +7302,6 @@
      ]
     },
     "participant_id": "b59cebaf-f917-43ad-a730-5b07ce65c085",
-    "position": null,
-    "score": 2
-   }
-  ],
-  "start_time": "2026-11-24T22:15:00Z",
-  "status": "finished",
-  "tournament_id": "a9cd2905-44cc-4bb1-9d7b-99a7224c2979",
-  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
- },
- {
-  "location": "PAH",
-  "match_id": "18fd7b29-c2fa-4bae-9abe-c4affb993fff",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "d653579c-8119-4823-a249-fc96dc00df33",
-    "competitor_id": "5dcf17cf-998e-4b9c-b3f0-f84c75a73686",
-    "participant_id": "1b06c51c-a4b9-4e46-ba2f-2b77c1abfd2c",
-    "participant_name": "Eng. Ambiente",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "16d4e2a3-2f2e-4f82-87e8-7653eda1c579",
-    "competitor_id": "597d3c17-e82f-4bd7-aa7f-6038bbf53065",
-    "participant_id": "259fcca8-3c0b-4eb6-b6b7-298f822bfc8b",
-    "participant_name": "Eng. Física",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      20,
-      15
-     ]
-    },
-    "participant_id": "1b06c51c-a4b9-4e46-ba2f-2b77c1abfd2c",
-    "position": null,
-    "score": 0
-   },
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      25
-     ]
-    },
-    "participant_id": "259fcca8-3c0b-4eb6-b6b7-298f822bfc8b",
     "position": null,
     "score": 2
    }
@@ -7422,6 +7368,60 @@
   "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
  },
  {
+  "location": "PAH",
+  "match_id": "18fd7b29-c2fa-4bae-9abe-c4affb993fff",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "d653579c-8119-4823-a249-fc96dc00df33",
+    "competitor_id": "5dcf17cf-998e-4b9c-b3f0-f84c75a73686",
+    "participant_id": "1b06c51c-a4b9-4e46-ba2f-2b77c1abfd2c",
+    "participant_name": "Eng. Ambiente",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "16d4e2a3-2f2e-4f82-87e8-7653eda1c579",
+    "competitor_id": "597d3c17-e82f-4bd7-aa7f-6038bbf53065",
+    "participant_id": "259fcca8-3c0b-4eb6-b6b7-298f822bfc8b",
+    "participant_name": "Eng. Física",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      20,
+      15
+     ]
+    },
+    "participant_id": "1b06c51c-a4b9-4e46-ba2f-2b77c1abfd2c",
+    "position": null,
+    "score": 0
+   },
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "259fcca8-3c0b-4eb6-b6b7-298f822bfc8b",
+    "position": null,
+    "score": 2
+   }
+  ],
+  "start_time": "2026-11-24T22:15:00Z",
+  "status": "finished",
+  "tournament_id": "a9cd2905-44cc-4bb1-9d7b-99a7224c2979",
+  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo B"
+ },
+ {
   "location": "Sintético (Crasto)",
   "match_id": "db822dd0-f2fe-46f2-b591-655223f0276f",
   "modality_id": "fb11566f-c7b6-409e-8ad1-f4c50704837f",
@@ -7464,60 +7464,6 @@
   "status": "finished",
   "tournament_id": "4d94ec08-7e1a-4aa4-8590-6ef720d53148",
   "tournament_name": "Futebol 7 Masculino 1ª Divisão"
- },
- {
-  "location": "PAH",
-  "match_id": "6a946766-764f-4649-922f-a40d9488aec3",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "850f5a04-a9b0-4fef-a00a-8f34f0b0a3da",
-    "competitor_id": "10d4607d-11d1-4fbb-b490-71f61667354e",
-    "participant_id": "c03460e2-60ea-491a-8b1d-21974758e1e6",
-    "participant_name": "Biologia",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "756621e6-9016-4775-a192-7da8648798df",
-    "competitor_id": "c4f18449-7c81-4b89-8f6d-952fdc24377f",
-    "participant_id": "a9aefba7-2aa6-498e-8a51-7cb246b628c2",
-    "participant_name": "Biotecnologia",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      25
-     ]
-    },
-    "participant_id": "c03460e2-60ea-491a-8b1d-21974758e1e6",
-    "position": null,
-    "score": 2
-   },
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      12,
-      17
-     ]
-    },
-    "participant_id": "a9aefba7-2aa6-498e-8a51-7cb246b628c2",
-    "position": null,
-    "score": 0
-   }
-  ],
-  "start_time": "2026-11-24T21:15:00Z",
-  "status": "finished",
-  "tournament_id": "7009c505-e8bc-4482-bb00-f0e920c1df61",
-  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
  },
  {
   "location": "PAH",
@@ -7630,6 +7576,60 @@
   "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
  },
  {
+  "location": "PAH",
+  "match_id": "6a946766-764f-4649-922f-a40d9488aec3",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "850f5a04-a9b0-4fef-a00a-8f34f0b0a3da",
+    "competitor_id": "10d4607d-11d1-4fbb-b490-71f61667354e",
+    "participant_id": "c03460e2-60ea-491a-8b1d-21974758e1e6",
+    "participant_name": "Biologia",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "756621e6-9016-4775-a192-7da8648798df",
+    "competitor_id": "c4f18449-7c81-4b89-8f6d-952fdc24377f",
+    "participant_id": "a9aefba7-2aa6-498e-8a51-7cb246b628c2",
+    "participant_name": "Biotecnologia",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "c03460e2-60ea-491a-8b1d-21974758e1e6",
+    "position": null,
+    "score": 2
+   },
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      12,
+      17
+     ]
+    },
+    "participant_id": "a9aefba7-2aa6-498e-8a51-7cb246b628c2",
+    "position": null,
+    "score": 0
+   }
+  ],
+  "start_time": "2026-11-24T21:15:00Z",
+  "status": "finished",
+  "tournament_id": "7009c505-e8bc-4482-bb00-f0e920c1df61",
+  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
+ },
+ {
   "location": "Sintético (Crasto)",
   "match_id": "876fefed-b4b0-42a9-8e9a-24a101eb2e4b",
   "modality_id": "fb11566f-c7b6-409e-8ad1-f4c50704837f",
@@ -7672,62 +7672,6 @@
   "status": "finished",
   "tournament_id": "4d94ec08-7e1a-4aa4-8590-6ef720d53148",
   "tournament_name": "Futebol 7 Masculino 1ª Divisão"
- },
- {
-  "location": "PAH",
-  "match_id": "f43dddfc-fa28-4ae5-9b57-5585afb1427a",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "756621e6-9016-4775-a192-7da8648798df",
-    "competitor_id": "c4f18449-7c81-4b89-8f6d-952fdc24377f",
-    "participant_id": "41ecce9a-cc1a-4cae-829b-d2fc5dd7728a",
-    "participant_name": "Biotecnologia",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "ed2f3de3-ec16-4008-a939-81d2b3f5bc1a",
-    "competitor_id": "1fbd7e7e-5a13-4d3e-acac-19860949430b",
-    "participant_id": "56aa36ce-ef40-4fe3-a7a1-e014c7035c3b",
-    "participant_name": "Matemática",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      12,
-      25,
-      15
-     ]
-    },
-    "participant_id": "41ecce9a-cc1a-4cae-829b-d2fc5dd7728a",
-    "position": null,
-    "score": 2
-   },
-   {
-    "outcome": 1,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      17,
-      10
-     ]
-    },
-    "participant_id": "56aa36ce-ef40-4fe3-a7a1-e014c7035c3b",
-    "position": null,
-    "score": 1
-   }
-  ],
-  "start_time": "2026-11-24T20:15:00Z",
-  "status": "finished",
-  "tournament_id": "7009c505-e8bc-4482-bb00-f0e920c1df61",
-  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
  },
  {
   "location": "PAH",
@@ -7832,6 +7776,62 @@
     "participant_id": "7e9a3a45-812a-44a4-8963-6fecda75a8bc",
     "position": null,
     "score": 2
+   }
+  ],
+  "start_time": "2026-11-24T20:15:00Z",
+  "status": "finished",
+  "tournament_id": "7009c505-e8bc-4482-bb00-f0e920c1df61",
+  "tournament_name": "Voleibol Masculino 2ª Divisão Grupo A"
+ },
+ {
+  "location": "PAH",
+  "match_id": "f43dddfc-fa28-4ae5-9b57-5585afb1427a",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "756621e6-9016-4775-a192-7da8648798df",
+    "competitor_id": "c4f18449-7c81-4b89-8f6d-952fdc24377f",
+    "participant_id": "41ecce9a-cc1a-4cae-829b-d2fc5dd7728a",
+    "participant_name": "Biotecnologia",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "ed2f3de3-ec16-4008-a939-81d2b3f5bc1a",
+    "competitor_id": "1fbd7e7e-5a13-4d3e-acac-19860949430b",
+    "participant_id": "56aa36ce-ef40-4fe3-a7a1-e014c7035c3b",
+    "participant_name": "Matemática",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      12,
+      25,
+      15
+     ]
+    },
+    "participant_id": "41ecce9a-cc1a-4cae-829b-d2fc5dd7728a",
+    "position": null,
+    "score": 2
+   },
+   {
+    "outcome": 1,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      17,
+      10
+     ]
+    },
+    "participant_id": "56aa36ce-ef40-4fe3-a7a1-e014c7035c3b",
+    "position": null,
+    "score": 1
    }
   ],
   "start_time": "2026-11-24T20:15:00Z",
@@ -7951,24 +7951,24 @@
  },
  {
   "location": "PAH",
-  "match_id": "c892758a-3cc3-4f94-bafa-3969642fc42a",
+  "match_id": "f2e2b7e0-b26e-451b-9c82-e19a18c8d0fb",
   "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
   "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
+  "occurrence_count": 1,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "27ddd833-e0e8-48fe-b982-218fecfc08df",
-    "competitor_id": "4e3bb947-e543-4226-9f46-00e64a073cd0",
-    "participant_id": "956cedce-cee4-4678-ba63-3abda208f34a",
-    "participant_name": "Administração Pública",
+    "competitor_entity_id": "e96e818e-f324-4b6d-bb4e-7169c874d56d",
+    "competitor_id": "0fb8ea63-0bc6-4e1f-b7ec-310a7e31c31c",
+    "participant_id": "47faa7f9-d1b9-47cd-876b-209f50ab9765",
+    "participant_name": "Eng. Informática",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "9219df42-6baa-487a-858f-efd62f261a0d",
-    "competitor_id": "e45936e0-88b1-40f1-aa40-d7e37faed141",
-    "participant_id": "561d7a60-2fa4-4d9a-8e31-2c0826f4ab21",
-    "participant_name": "Ciências do Mar",
+    "competitor_entity_id": "7ce7f96d-feb0-4016-b0b3-8771f1462946",
+    "competitor_id": "574d38fb-25a6-4c1e-8366-31a8966f2803",
+    "participant_id": "3a488539-1bc1-42d8-903e-db716433b4be",
+    "participant_name": "Contabilidade",
     "participant_type": "team"
    }
   ],
@@ -7978,26 +7978,24 @@
     "outcome_metadata": {
      "sets": [
       25,
-      14,
-      15
+      25
      ]
     },
-    "participant_id": "956cedce-cee4-4678-ba63-3abda208f34a",
+    "participant_id": "47faa7f9-d1b9-47cd-876b-209f50ab9765",
     "position": null,
     "score": 2
    },
    {
-    "outcome": 1,
+    "outcome": 0,
     "outcome_metadata": {
      "sets": [
-      13,
-      15,
-      13
+      11,
+      24
      ]
     },
-    "participant_id": "561d7a60-2fa4-4d9a-8e31-2c0826f4ab21",
+    "participant_id": "3a488539-1bc1-42d8-903e-db716433b4be",
     "position": null,
-    "score": 1
+    "score": 0
    }
   ],
   "start_time": "2026-11-23T22:15:00Z",
@@ -8105,24 +8103,24 @@
  },
  {
   "location": "PAH",
-  "match_id": "f2e2b7e0-b26e-451b-9c82-e19a18c8d0fb",
+  "match_id": "c892758a-3cc3-4f94-bafa-3969642fc42a",
   "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
   "modality_name": "Voleibol Masculino",
-  "occurrence_count": 1,
+  "occurrence_count": 0,
   "participant_count": 2,
   "participants": [
    {
-    "competitor_entity_id": "e96e818e-f324-4b6d-bb4e-7169c874d56d",
-    "competitor_id": "0fb8ea63-0bc6-4e1f-b7ec-310a7e31c31c",
-    "participant_id": "47faa7f9-d1b9-47cd-876b-209f50ab9765",
-    "participant_name": "Eng. Informática",
+    "competitor_entity_id": "27ddd833-e0e8-48fe-b982-218fecfc08df",
+    "competitor_id": "4e3bb947-e543-4226-9f46-00e64a073cd0",
+    "participant_id": "956cedce-cee4-4678-ba63-3abda208f34a",
+    "participant_name": "Administração Pública",
     "participant_type": "team"
    },
    {
-    "competitor_entity_id": "7ce7f96d-feb0-4016-b0b3-8771f1462946",
-    "competitor_id": "574d38fb-25a6-4c1e-8366-31a8966f2803",
-    "participant_id": "3a488539-1bc1-42d8-903e-db716433b4be",
-    "participant_name": "Contabilidade",
+    "competitor_entity_id": "9219df42-6baa-487a-858f-efd62f261a0d",
+    "competitor_id": "e45936e0-88b1-40f1-aa40-d7e37faed141",
+    "participant_id": "561d7a60-2fa4-4d9a-8e31-2c0826f4ab21",
+    "participant_name": "Ciências do Mar",
     "participant_type": "team"
    }
   ],
@@ -8132,24 +8130,26 @@
     "outcome_metadata": {
      "sets": [
       25,
-      25
+      14,
+      15
      ]
     },
-    "participant_id": "47faa7f9-d1b9-47cd-876b-209f50ab9765",
+    "participant_id": "956cedce-cee4-4678-ba63-3abda208f34a",
     "position": null,
     "score": 2
    },
    {
-    "outcome": 0,
+    "outcome": 1,
     "outcome_metadata": {
      "sets": [
-      11,
-      24
+      13,
+      15,
+      13
      ]
     },
-    "participant_id": "3a488539-1bc1-42d8-903e-db716433b4be",
+    "participant_id": "561d7a60-2fa4-4d9a-8e31-2c0826f4ab21",
     "position": null,
-    "score": 0
+    "score": 1
    }
   ],
   "start_time": "2026-11-23T22:15:00Z",
@@ -8206,60 +8206,6 @@
     "participant_id": "11f75fb7-b737-4102-841d-13ccb05c710a",
     "position": null,
     "score": 2
-   }
-  ],
-  "start_time": "2026-11-23T21:15:00Z",
-  "status": "finished",
-  "tournament_id": "a36d3b5f-40e6-43f0-9fd3-3bbcbcbd98c0",
-  "tournament_name": "Voleibol Masculino 1ª Divisão"
- },
- {
-  "location": "PAH",
-  "match_id": "e7a8dffb-d306-47f6-a03b-5f949792d668",
-  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
-  "modality_name": "Voleibol Masculino",
-  "occurrence_count": 0,
-  "participant_count": 2,
-  "participants": [
-   {
-    "competitor_entity_id": "b58e0b0b-5b2e-422e-a304-4ee03981d2d9",
-    "competitor_id": "6c2cc8dd-9418-442e-9173-f43d99393f7c",
-    "participant_id": "5638aaa7-2ee0-4ca4-9f73-e1a1f874ccc0",
-    "participant_name": "ECT",
-    "participant_type": "team"
-   },
-   {
-    "competitor_entity_id": "59a33459-6492-4cf8-b6bd-ea636cd61587",
-    "competitor_id": "19c8ff74-0997-4b43-8723-1ef65edd1804",
-    "participant_id": "63b27f26-6687-4e66-8fbc-b4d905f35094",
-    "participant_name": "LRE",
-    "participant_type": "team"
-   }
-  ],
-  "results": [
-   {
-    "outcome": 2,
-    "outcome_metadata": {
-     "sets": [
-      25,
-      25
-     ]
-    },
-    "participant_id": "5638aaa7-2ee0-4ca4-9f73-e1a1f874ccc0",
-    "position": null,
-    "score": 2
-   },
-   {
-    "outcome": 0,
-    "outcome_metadata": {
-     "sets": [
-      15,
-      15
-     ]
-    },
-    "participant_id": "63b27f26-6687-4e66-8fbc-b4d905f35094",
-    "position": null,
-    "score": 0
    }
   ],
   "start_time": "2026-11-23T21:15:00Z",
@@ -8364,6 +8310,60 @@
   "status": "finished",
   "tournament_id": "4d94ec08-7e1a-4aa4-8590-6ef720d53148",
   "tournament_name": "Futebol 7 Masculino 1ª Divisão"
+ },
+ {
+  "location": "PAH",
+  "match_id": "e7a8dffb-d306-47f6-a03b-5f949792d668",
+  "modality_id": "cf955e77-6c6d-4998-ae98-5d72720adc87",
+  "modality_name": "Voleibol Masculino",
+  "occurrence_count": 0,
+  "participant_count": 2,
+  "participants": [
+   {
+    "competitor_entity_id": "b58e0b0b-5b2e-422e-a304-4ee03981d2d9",
+    "competitor_id": "6c2cc8dd-9418-442e-9173-f43d99393f7c",
+    "participant_id": "5638aaa7-2ee0-4ca4-9f73-e1a1f874ccc0",
+    "participant_name": "ECT",
+    "participant_type": "team"
+   },
+   {
+    "competitor_entity_id": "59a33459-6492-4cf8-b6bd-ea636cd61587",
+    "competitor_id": "19c8ff74-0997-4b43-8723-1ef65edd1804",
+    "participant_id": "63b27f26-6687-4e66-8fbc-b4d905f35094",
+    "participant_name": "LRE",
+    "participant_type": "team"
+   }
+  ],
+  "results": [
+   {
+    "outcome": 2,
+    "outcome_metadata": {
+     "sets": [
+      25,
+      25
+     ]
+    },
+    "participant_id": "5638aaa7-2ee0-4ca4-9f73-e1a1f874ccc0",
+    "position": null,
+    "score": 2
+   },
+   {
+    "outcome": 0,
+    "outcome_metadata": {
+     "sets": [
+      15,
+      15
+     ]
+    },
+    "participant_id": "63b27f26-6687-4e66-8fbc-b4d905f35094",
+    "position": null,
+    "score": 0
+   }
+  ],
+  "start_time": "2026-11-23T21:15:00Z",
+  "status": "finished",
+  "tournament_id": "a36d3b5f-40e6-43f0-9fd3-3bbcbcbd98c0",
+  "tournament_name": "Voleibol Masculino 1ª Divisão"
  },
  {
   "location": "PAH",
